@@ -41,7 +41,7 @@ The input, `webscrape_output/all_products.json`, lists each product's category, 
 
 1. **Rank photos.** Gemini (`gemini-3.1-pro-preview`) compares all of the product's photos and picks the one that best shows the whole object in its normal configuration, with the least obstruction and the most visible faces.
 2. **Write prompts.** Gemini (`gemini-3.1-flash-lite-preview`) returns a positive prompt naming the product (e.g. `couch.`) and a negative prompt listing objects resting on or covering it (e.g. `pillow. blanket.`).
-3. **Segment.** Grounding DINO and SAM 2 locate the product and the covering objects. The photo is cropped to the product, and a composite is built with the product's pixels kept, covering objects painted white, and the background black.
+3. **Segment.** Grounding DINO and SAM 2 locate the product and the covering objects. The photo is cropped to the product, and a composite is built with the product's pixels kept, the covering objects' boxes painted white, and the background black.
 4. **Inpaint.** Gemini's image model (`gemini-3-pro-image-preview`) fills in the hidden parts of the product and places it alone on a white background.
 
 Steps 1–2 live in [WebScrape_Processing/](WebScrape_Processing/), step 3 in [Image_Processing/](Image_Processing/), and step 4 in [Impaint_Processing/](Impaint_Processing/). Each result is saved as `outputs_preprocessing/impainted_images/<name>.png`.

@@ -31,8 +31,11 @@ index_json = impaint_main(
 2. **Detect and segment** (`Grounded_SAM2_Run.py`). `run_pos_neg_and_write` runs Grounding DINO (box threshold 0.4, text threshold 0.3) and then SAM 2 on the detected boxes, once for the positive prompt and once for the negative prompt.
 3. **Build composites** (`Generate_Impainting_Images.py`). For each positive detection (a "target"), `generate_impainting_images`:
    - crops the photo to the target's box, plus `crop_pad` pixels;
-   - builds the **inpaint mask** from the negative boxes inside the crop, each shrunk by 12 px, keeping only the part within the target's mask dilated by 20 px, so that only objects on the product are marked;
-   - writes the **final composite**: original pixels inside the target mask but outside the inpaint mask, white inside the inpaint mask, and black everywhere else.
+   - builds the **inpaint mask** from the negative boxes inside the crop, each shrunk by 12 px on every side;
+   - writes the **final composite**: white inside the inpaint mask, original pixels in the rest of the target mask, and black everywhere else;
+   - trims the inpaint mask to the target's mask dilated by 20 px, so that only objects on the product are marked, then saves the masks, previews, and `target.json`.
+
+   The trim happens after `final_composite.png` is written, so it doesn't reach the image sent to Gemini: there, each negative box inside the crop is painted white in full, even where it lies off the product. The trim shows up only in `inpaint_mask.png`, `final_mask.png`, `preview_whited.png`, `final_overlay.jpg`, and the inpaint and final masks in `target.json`.
 
 ## Output
 
@@ -47,7 +50,7 @@ sam_outputs/
     └── target_000/
         ├── crop.jpg            photo cropped to the target
         ├── positive_mask.png   target mask
-        ├── inpaint_mask.png    area for Gemini to fill
+        ├── inpaint_mask.png    inpaint mask, after the trim
         ├── final_mask.png      target mask minus inpaint mask
         ├── final_composite.png image sent to Gemini
         ├── preview_whited.png  crop with the inpaint area painted white
