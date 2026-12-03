@@ -1,0 +1,418 @@
+<div class="wrap">
+  <header>
+    <span class="label">PreviewAR · second view · Gemini's front and side views with Hunyuan3D-2mv · run 3's 50 products</span>
+    <h1 id="title"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="facts" id="facts"></div>
+  </header>
+
+  <section aria-labelledby="h-answer">
+    <div class="sec-head">
+      <span class="label">1 · The short answer</span>
+      <h2 id="h-answer">What a second view did to the mean</h2>
+    </div>
+    <div class="prose" id="answer-prose"></div>
+    <div class="panel">
+      <h3>Change in mean RRMSE against run 7, same 50 products and same seed</h3>
+      <div class="legend" id="lg-arms"></div>
+      <div class="chart" id="ch-arms"></div>
+      <p class="note" id="arms-note"></p>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-arms"></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-why">
+    <div class="sec-head">
+      <span class="label">2 · Where the change comes from</span>
+      <h2 id="h-why"></h2>
+    </div>
+    <div class="prose" id="why-prose"></div>
+    <div class="panel">
+      <h3>One change at a time, at the pipeline's seed</h3>
+      <div class="legend" id="lg-steps"></div>
+      <div class="chart" id="ch-steps"></div>
+      <p class="note" id="steps-note"></p>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-steps"></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-real">
+    <div class="sec-head">
+      <span class="label">3 · Real side views</span>
+      <h2 id="h-real">Only two of the 50 listings show the product from the side</h2>
+    </div>
+    <div class="prose" id="real-prose"></div>
+    <div class="stack">
+      <div class="panel">
+        <h3>The real views, cut out of the listings' dimension graphics</h3>
+        <div class="strip" id="real-imgs"></div>
+        <p class="note" id="realimgs-note"></p>
+      </div>
+      <div class="panel">
+        <h3>RRMSE from each input</h3>
+        <div class="table-wrap" id="tb-real"></div>
+        <p class="note" id="real-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-views">
+    <div class="sec-head">
+      <span class="label">4 · Gemini's views</span>
+      <h2 id="h-views">What Gemini drew</h2>
+    </div>
+    <div class="prose" id="views-prose"></div>
+    <div class="panel">
+      <h3>Run 7's input, then Gemini's front and side views, for all 50 products</h3>
+      <div class="picks" id="cards"></div>
+      <p class="note" id="cards-note"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cats">
+    <div class="sec-head">
+      <span class="label">5 · By category and product</span>
+      <h2 id="h-cats"></h2>
+    </div>
+    <div class="prose" id="cats-prose"></div>
+    <div class="panel">
+      <h3>Mean RRMSE by category, at the pipeline's seed</h3>
+      <div class="legend" id="lg-cats"></div>
+      <div class="chart" id="ch-cats"></div>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-cats"></div></details>
+    </div>
+    <div class="panel">
+      <h3>Every product, at the pipeline's seed, ordered by the change</h3>
+      <div class="legend" id="lg-prods"></div>
+      <div class="chart" id="ch-prods"></div>
+      <p class="note" id="prods-note"></p>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-prods"></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-3d">
+    <div class="sec-head">
+      <span class="label">6 · The meshes</span>
+      <h2 id="h-3d">Every product in 3D</h2>
+    </div>
+    <div class="prose" id="bench-prose"></div>
+    <div class="bench" id="bench">
+      <nav class="picker" id="picker" aria-label="Products"></nav>
+      <article class="detail panel" id="detail" aria-live="polite">
+        <div class="detail-head"><h3 id="d-name"></h3><span class="meta" id="d-meta"></span></div>
+        <div class="meshes">
+          <div class="inputs">
+            <img id="d-in" alt=""><span class="figcap">Run 7's input</span>
+            <img id="d-front" alt=""><span class="figcap">Gemini's front view</span>
+            <img id="d-side" alt=""><span class="figcap" id="d-side-cap">Gemini's side view</span>
+          </div>
+          <div class="mesh"><div class="stage" id="st-a" role="img" aria-label="Run 7 mesh"><span class="stage-msg">Loading 3D…</span></div><span class="figcap" id="cap-a"></span></div>
+          <div class="mesh"><div class="stage" id="st-b" role="img" aria-label="Mesh from the front and side views"><span class="stage-msg">Loading 3D…</span></div><span class="figcap" id="cap-b"></span></div>
+        </div>
+        <div class="tools">
+          <label><input type="checkbox" id="link" checked> Move both views together</label>
+          <label><input type="checkbox" id="bbox" checked> Show bounding box</label>
+          <label><input type="checkbox" id="untex"> Hide texture</label>
+          <button type="button" id="reset">Reset view</button>
+          <span>Drag to orbit, scroll or pinch to zoom.</span>
+        </div>
+        <div class="table-wrap" id="d-table"></div>
+      </article>
+    </div>
+    <p class="note" id="bench-note"></p>
+  </section>
+
+  <section aria-labelledby="h-next">
+    <div class="sec-head">
+      <span class="label">7 · Next steps</span>
+      <h2 id="h-next">What to try next</h2>
+    </div>
+    <ol class="recs" id="recs"></ol>
+  </section>
+
+  <section aria-labelledby="h-files">
+    <div class="sec-head">
+      <span class="label">8 · Files</span>
+      <h2 id="h-files">Where everything is saved</h2>
+    </div>
+    <ul class="files" id="files"></ul>
+  </section>
+  <footer id="footer"></footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+<style>
+/* second-view additions */
+.pickcard .imgs.three, .minilabels.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pickcard .flag { font-size: 11.5px; color: var(--warn); }
+.strip.real { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+</style>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = id => document.getElementById(id);
+  const NS = "http://www.w3.org/2000/svg";
+  const pct = v => v == null ? "–" : v.toFixed(2) + "%";
+  const pts = v => Math.abs(v) < 0.005 ? "0.00" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function txt(parent, x, y, s, attrs) { const t = el("text", Object.assign({ x, y }, attrs || {}), parent); t.textContent = s; return t; }
+  const tip = $("tip");
+  function showTip(html, ev) {
+    tip.innerHTML = html; tip.hidden = false;
+    const r = tip.getBoundingClientRect();
+    let x, y;
+    if (ev && ev.clientX != null && ev.type !== "focus") { x = ev.clientX + 14; y = ev.clientY + 14; }
+    else { const b = ev.target.getBoundingClientRect(); x = b.right + 8; y = b.top; }
+    if (x + r.width > innerWidth - 8) x = Math.max(8, x - r.width - 28);
+    if (y + r.height > innerHeight - 8) y = Math.max(8, innerHeight - r.height - 8);
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+  function hover(node, html) {
+    node.setAttribute("tabindex", "0");
+    node.addEventListener("mousemove", e => showTip(html(), e));
+    node.addEventListener("mouseleave", hideTip);
+    node.addEventListener("focus", e => showTip(html(), e));
+    node.addEventListener("blur", hideTip);
+  }
+  function mount(container, draw) {
+    let last = 0, raf = 0;
+    const go = () => { raf = 0; const w = Math.round(container.clientWidth); if (!w || w === last) return; last = w; container.innerHTML = ""; container.appendChild(draw(Math.max(280, w))); };
+    new ResizeObserver(() => { if (!raf) raf = requestAnimationFrame(go); }).observe(container);
+    go();
+  }
+  const prose = (id, arr) => { if ($(id)) $(id).innerHTML = (arr || []).map(p => `<p>${p}</p>`).join(""); };
+  function table(id, head, rows, num) {
+    const isNum = i => num ? num[i] : i > 0;
+    $(id).innerHTML = `<table><thead><tr>${head.map((h, i) => `<th class="${isNum(i) ? "" : "txt"}">${h}</th>`).join("")}</tr></thead><tbody>` +
+      rows.map(r => `<tr>${r.map((c, i) => `<td class="${isNum(i) ? "num" : "txt"}">${c === "" ? "–" : c}</td>`).join("")}</tr>`).join("") + `</tbody></table>`;
+  }
+  const cls = d => d < -0.25 ? "good" : d > 0.25 ? "bad" : "flat";
+  const T = D.text;
+
+  // ---------- header and prose
+  $("title").textContent = T.title;
+  $("lede").innerHTML = T.lede;
+  $("h-why").textContent = T.h_why; $("h-cats").textContent = T.h_cats;
+  $("facts").innerHTML = D.facts.map(f => `<div class="fact"><span class="label">${f.label}</span><span class="value">${f.value}</span><p>${f.note}</p></div>`).join("");
+  for (const k of ["answer", "why", "real", "views", "cats", "bench"]) prose(k + "-prose", T[k]);
+  for (const k of ["arms", "steps", "realimgs", "real", "cards", "prods", "bench"]) if ($(k + "-note")) $(k + "-note").innerHTML = T[k + "_note"] || "";
+  $("recs").innerHTML = T.recs.map(r => `<li>${r}</li>`).join("");
+  $("files").innerHTML = T.files.map(f => `<li>${f}</li>`).join("");
+  $("footer").innerHTML = T.footer.map(p => `<p>${p}</p>`).join("");
+
+  // ---------- change in mean RRMSE with 95% intervals
+  function ciChart(id, rows, aria, baseLabel) {
+    mount($("ch-" + id), W => {
+      const narrow = W < 560;
+      const rowH = narrow ? 44 : 30, top = 30, left = narrow ? 12 : 330, right = narrow ? 12 : 150, H = top + rows.length * rowH + 24;
+      const lo = Math.min(-1, ...rows.map(r => r.lo)), hi = Math.max(0.5, ...rows.map(r => r.hi));
+      const xMin = Math.floor(lo * 2) / 2, xMax = Math.ceil(hi * 2) / 2;
+      const x = v => left + (W - left - right) * (v - xMin) / (xMax - xMin);
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": aria });
+      const step = (xMax - xMin) > 4 ? 1 : 0.5;
+      for (let v = xMin; v <= xMax + 1e-9; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 8, y2: H - 6, class: Math.abs(v) < 1e-9 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 16, (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(step < 1 ? 1 : 0), { "text-anchor": "middle", class: "t-data" });
+      }
+      txt(svg, x(0) - 6, H - 2, "← lower error", { "text-anchor": "end", class: "" });
+      rows.forEach((r, i) => {
+        const y0 = top + i * rowH, y = narrow ? y0 + 30 : y0 + rowH / 2;
+        const g = el("g", { class: "ci-row" }, svg);
+        el("rect", { x: 0, y: y0 + 1, width: W, height: rowH - 2, class: "hl", fill: "transparent", rx: 3 }, g);
+        const label = r.label + (r.seed_label ? " · " + r.seed_label : "");
+        if (narrow) txt(g, left, y0 + 14, label, { "text-anchor": "start", class: "t-ink" });
+        else txt(g, left - 12, y + 4, label, { "text-anchor": "end", class: "t-ink" });
+        const col = r.ref ? "var(--faint)" : "var(--s1)";
+        el("line", { x1: x(r.lo), x2: x(r.hi), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 3, "stroke-linecap": "round" }, g);
+        el("circle", { cx: x(r.diff), cy: y, r: 5.5, fill: col, stroke: "var(--surface)", "stroke-width": 2 }, g);
+        if (!narrow) txt(g, W - right + 12, y + 4, `${pts(r.diff)} [${pts(r.lo)}, ${pts(r.hi)}]`, { "text-anchor": "start", class: "t-data" });
+        hover(g, () => `<b>${esc(r.label)}</b>${r.seed_label ? " · " + esc(r.seed_label) : ""}<br>Mean RRMSE <span class="num">${pct(r.a)}</span> vs <span class="num">${pct(r.b)}</span> ${esc(r.base || baseLabel)}<br>` +
+          `Change <span class="num">${pts(r.diff)}</span> points, 95% interval <span class="num">[${pts(r.lo)}, ${pts(r.hi)}]</span>` +
+          (r.better != null ? `<br><span class="muted">${r.better} products better and ${r.worse} worse by more than 0.25 points</span>` : ""));
+      });
+      return svg;
+    });
+  }
+  const ciLegend = ref => `<span class="k"><span class="dot" style="background:var(--s1)"></span>change in the mean (50 products)</span>` +
+    `<span class="k"><span class="bar" style="background:var(--axis);height:3px"></span>95% interval (bootstrap over products)</span>` +
+    (ref ? `<span class="k"><span class="dot" style="background:var(--faint)"></span>reference: a different seed, nothing else changed</span>` : "");
+  $("lg-arms").innerHTML = ciLegend(true);
+  ciChart("arms", D.arms, "Change in mean RRMSE against run 7 for each test, with 95% intervals", "for run 7 at the same seed");
+  table("tb-arms", ["Test", "Seed", "Mean RRMSE", "Run 7, same seed", "Change (points)", "95% interval", "Better / worse"],
+    D.arms.map(r => [esc(r.label), r.seed_label, pct(r.a), pct(r.b), `<span class="${cls(r.diff)}">${pts(r.diff)}</span>`, `${pts(r.lo)} to ${pts(r.hi)}`, r.better != null ? `${r.better} / ${r.worse}` : "–"]));
+  $("lg-steps").innerHTML = ciLegend(false);
+  ciChart("steps", D.steps, "The change from each step, with 95% intervals", "");
+  table("tb-steps", ["Change", "Before", "After", "Change (points)", "95% interval", "Better / worse"],
+    D.steps.map(r => [esc(r.label), pct(r.b), pct(r.a), `<span class="${cls(r.diff)}">${pts(r.diff)}</span>`, `${pts(r.lo)} to ${pts(r.hi)}`, `${r.better} / ${r.worse}`]), [false, true, true, true, true, true]);
+
+  // ---------- real side views
+  $("real-imgs").innerHTML = D.realimgs.map(i => `<figure><img src="${i.src}" alt="${esc(i.alt)}" loading="lazy"><figcaption><b>${esc(i.name)}</b> ${esc(i.cap)}</figcaption></figure>`).join("");
+  table("tb-real", ["Product", "Seed", "Run 7", "2.1, front", "2mv, front", "2mv, front + side"],
+    D.real.map(r => [esc(r.name), r.seed_label, pct(r.run7), pct(r.l21), pct(r.lmv1), `<span class="${cls(r.lmv - r.run7)}">${pct(r.lmv)}</span>`]), [false, false, true, true, true, true]);
+
+  // ---------- Gemini's views
+  $("cards").innerHTML = D.cards.map(c => {
+    const d = c.mvA - c.r7A;
+    return `<figure class="pickcard"><div class="head"><b>${esc(c.name)}</b><span class="nums"><span class="${cls(d)}">${pct(c.r7A)} → ${pct(c.mvA)}</span></span></div>` +
+      `<div class="minilabels three"><span>Run 7</span><span>Front</span><span>Side</span></div>` +
+      `<div class="imgs three"><img src="${c.input}" alt="${esc(c.name)}, run 7's input" loading="lazy"><img src="${c.front}" alt="${esc(c.name)}, Gemini's front view" loading="lazy"><img src="${c.side}" alt="${esc(c.name)}, Gemini's side view" loading="lazy"></div>` +
+      (c.flag ? `<figcaption class="flag">${esc(c.flag)}</figcaption>` : "") + `</figure>`;
+  }).join("");
+
+  // ---------- dumbbell: rows with two values (a = orange, b = blue)
+  function dumbbell(id, rows, A, B, tipFn, opts) {
+    opts = opts || {};
+    $("lg-" + id).innerHTML = `<span class="k"><span class="dot" style="background:var(--s2)"></span>${A}</span>` +
+      `<span class="k"><span class="dot" style="background:var(--s1)"></span>${B}</span>`;
+    mount($("ch-" + id), W => {
+      const rowH = opts.rowH || 17, top = 26, left = opts.left || 92, right = 22, H = top + rows.length * rowH + 10;
+      const maxV = Math.max(...rows.map(r => Math.max(r.a, r.b ?? 0)));
+      const xMax = Math.max(5, Math.ceil(maxV / 5) * 5);
+      const x = v => left + (W - left - right) * v / xMax;
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `RRMSE, ${A} and ${B}` });
+      const step = W < 520 && xMax > 10 ? 10 : (xMax > 10 ? 5 : 1);
+      for (let v = 0; v <= xMax; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 6, y2: H - 6, class: v === 0 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 14, v + "%", { "text-anchor": "middle", class: "t-data" });
+      }
+      rows.forEach((r, i) => {
+        const y = top + i * rowH + rowH / 2;
+        const g = el("g", { class: "row" }, svg);
+        el("rect", { x: 0, y: y - rowH / 2, width: W, height: rowH, class: "hl", fill: "transparent", rx: 3 }, g);
+        txt(g, left - 10, y + 4, r.name, { "text-anchor": "end", class: "t-ink" });
+        if (r.b != null) el("line", { x1: x(Math.min(r.a, r.b)), x2: x(Math.max(r.a, r.b)), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 2, "stroke-linecap": "round" }, g);
+        el("circle", { cx: x(r.a), cy: y, r: 4.5, fill: "var(--s2)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        if (r.b != null) el("circle", { cx: x(r.b), cy: y, r: 4.5, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        hover(g, () => tipFn(r));
+      });
+      return svg;
+    });
+  }
+  const LA = "Run 7", LB = "Gemini front + side, Hunyuan3D-2mv";
+  dumbbell("cats", D.cats.slice().sort((a, b) => b.r7A - a.r7A).map(c => ({ name: c.name, a: c.r7A, b: c.mvA, c })), LA, LB, r =>
+    `<b>${esc(r.c.name)}</b> · 5 products<br>Seed A: <span class="num">${pct(r.c.r7A)} → ${pct(r.c.mvA)}</span><br>Seed B: <span class="num">${pct(r.c.r7B)} → ${pct(r.c.mvB)}</span>`, { rowH: 26, left: 92 });
+  table("tb-cats", ["Category", "Run 7, A", "Front + side, A", "Run 7, B", "Front + side, B", "2mv front only, A", "2.1 front only, A"],
+    D.cats.map(c => [esc(c.name), pct(c.r7A), pct(c.mvA), pct(c.r7B), pct(c.mvB), pct(c.mv1A), pct(c.g21A)]));
+  dumbbell("prods", D.prods.slice().sort((x, y) => (x.mvA - x.r7A) - (y.mvA - y.r7A)).map(p => ({ name: p.name, a: p.r7A, b: p.mvA, p })), LA, LB, r =>
+    `<b>${esc(r.p.name)}</b><br>Seed A: <span class="num">${pct(r.p.r7A)} → ${pct(r.p.mvA)}</span><br>Seed B: <span class="num">${pct(r.p.r7B)} → ${pct(r.p.mvB)}</span>` +
+    (r.p.threeq ? `<br><span class="muted">Gemini's side view is partly three-quarter</span>` : "") + (r.p.mismatch ? `<br><span class="muted">Listing doesn't describe the photo</span>` : ""), { rowH: 18, left: 96 });
+  table("tb-prods", ["Product", "Run 7, A", "Front + side, A", "Run 7, B", "Front + side, B", "2mv front only, A", "2.1 front only, A"],
+    D.prods.map(p => [esc(p.name), pct(p.r7A), pct(p.mvA), pct(p.r7B), pct(p.mvB), pct(p.mv1A), pct(p.g21A)]), [false, true, true, true, true, true, true]);
+
+  // ---------- the 3D bench
+  const has3D = !!(window.THREE && THREE.OrbitControls);
+  const meshCache = new Map();
+  function b64(s) { const bin = atob(s); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function fetchMesh(url) {
+    if (!meshCache.has(url)) meshCache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    return meshCache.get(url);
+  }
+  function makeViewer(stage) {
+    const msg = stage.querySelector(".stage-msg");
+    if (!has3D) { msg.textContent = "3D needs WebGL and three.js, which didn't load here."; return null; }
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    stage.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 0.95));
+    const key = new THREE.DirectionalLight(0xffffff, 0.85); key.position.set(-2, 3, 2.5); scene.add(key);
+    const fill = new THREE.DirectionalLight(0xffffff, 0.3); fill.position.set(2.5, 1, -1.5); scene.add(fill);
+    const camera = new THREE.PerspectiveCamera(30, 4 / 3, 0.01, 100);
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.dampingFactor = 0.12;
+    const v = { renderer, scene, camera, controls, msg, mesh: null, box: null, center: new THREE.Vector3(), radius: 1, token: 0, stage, texMat: null, plainMat: null };
+    new ResizeObserver(() => { const w = stage.clientWidth, h = stage.clientHeight; if (w && h) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); } }).observe(stage);
+    (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+    return v;
+  }
+  function frame(v) {
+    const th = THREE.MathUtils.degToRad(-30), ph = THREE.MathUtils.degToRad(72);
+    const dist = v.radius / Math.sin(THREE.MathUtils.degToRad(v.camera.fov) / 2) * 1.05;
+    v.controls.target.copy(v.center);
+    v.camera.position.set(v.center.x + dist * Math.sin(ph) * Math.sin(th), v.center.y + dist * Math.cos(ph), v.center.z + dist * Math.sin(ph) * Math.cos(th));
+    v.camera.near = dist / 100; v.camera.far = dist * 10; v.camera.updateProjectionMatrix(); v.controls.update();
+  }
+  async function show(v, url) {
+    if (!v) return;
+    const token = ++v.token;
+    v.msg.textContent = "Loading 3D…"; v.msg.hidden = false;
+    if (v.mesh) { v.scene.remove(v.mesh); v.mesh.geometry.dispose(); if (v.texMat) { if (v.texMat.map) v.texMat.map.dispose(); v.texMat.dispose(); } if (v.plainMat) v.plainMat.dispose(); v.mesh = null; v.texMat = null; }
+    if (v.box) { v.scene.remove(v.box); v.box = null; }
+    if (!url) { v.msg.textContent = "No mesh for this view."; return; }
+    try {
+      const m = await fetchMesh(url);
+      const tex = m.tex ? await new Promise((res, rej) => new THREE.TextureLoader().load(m.tex, res, undefined, rej)) : null;
+      if (token !== v.token) return;
+      const q = new Uint16Array(b64(m.pos.b64).buffer), lo = m.pos.min, hi = m.pos.max;
+      const pos = new Float32Array(q.length);
+      for (let i = 0; i < q.length; i++) { const c = i % 3; pos[i] = lo[c] + (hi[c] - lo[c]) * q[i] / 65535; }
+      const n8 = new Int8Array(b64(m.nrm).buffer), nrm = new Float32Array(n8.length);
+      for (let i = 0; i < n8.length; i++) nrm[i] = n8[i] / 127;
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      g.setAttribute("normal", new THREE.BufferAttribute(nrm, 3));
+      if (m.uv) { const u16 = new Uint16Array(b64(m.uv).buffer), uv = new Float32Array(u16.length); for (let i = 0; i < u16.length; i++) uv[i] = u16[i] / 65535; g.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); }
+      const ib = b64(m.idx).buffer;
+      g.setIndex(new THREE.BufferAttribute(m.idx32 ? new Uint32Array(ib) : new Uint16Array(ib), 1));
+      v.plainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x8c959f).convertSRGBToLinear(), roughness: 0.9, metalness: 0 });
+      if (tex) { tex.flipY = false; tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 4; v.texMat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85, metalness: 0 }); }
+      v.mesh = new THREE.Mesh(g, (v.texMat && !$("untex").checked) ? v.texMat : v.plainMat);
+      v.scene.add(v.mesh);
+      g.computeBoundingBox(); g.computeBoundingSphere();
+      g.boundingBox.getCenter(v.center); v.radius = g.boundingSphere.radius;
+      const bh = new THREE.Box3Helper(g.boundingBox, 0x8a939d); bh.material.transparent = true; bh.material.opacity = $("bbox").checked ? 0.7 : 0; v.box = bh; v.scene.add(bh);
+      v.msg.hidden = true;
+      frame(v);
+    } catch (e) {
+      if (token === v.token) { v.msg.textContent = "This mesh couldn't be loaded."; v.msg.hidden = false; }
+    }
+  }
+  let linking = false;
+  function follow(src, dst) {
+    src.controls.addEventListener("change", () => {
+      if (linking || !$("link").checked || !dst.mesh || !src.mesh) return;
+      linking = true;
+      const s = new THREE.Spherical().setFromVector3(src.camera.position.clone().sub(src.controls.target));
+      const d = new THREE.Spherical().setFromVector3(dst.camera.position.clone().sub(dst.controls.target));
+      d.theta = s.theta; d.phi = s.phi; d.radius = s.radius * dst.radius / src.radius;
+      dst.camera.position.copy(dst.controls.target).add(new THREE.Vector3().setFromSpherical(d));
+      dst.controls.update();
+      linking = false;
+    });
+  }
+  const va = makeViewer($("st-a")), vb = makeViewer($("st-b"));
+  if (va && vb) { follow(va, vb); follow(vb, va); }
+  $("reset").addEventListener("click", () => { for (const v of [va, vb]) if (v && v.mesh) frame(v); });
+  $("bbox").addEventListener("change", e => { for (const v of [va, vb]) if (v && v.box) v.box.material.opacity = e.target.checked ? 0.7 : 0; });
+  $("untex").addEventListener("change", e => { for (const v of [va, vb]) if (v && v.mesh) v.mesh.material = (v.texMat && !e.target.checked) ? v.texMat : v.plainMat; });
+  const items = D.items;
+  const order = items.slice().sort((x, y) => (x.mv.rrmse - x.r7.rrmse) - (y.mv.rrmse - y.r7.rrmse));
+  $("picker").innerHTML = order.map(p => {
+    const d = p.mv.rrmse - p.r7.rrmse;
+    return `<button type="button" class="pick" data-slug="${p.slug}" aria-pressed="false"><span class="name">${esc(p.name)}</span>` +
+      `<span class="delta ${cls(d)}">${pts(d)} pts</span><span class="sub">${pct(p.r7.rrmse)} → ${pct(p.mv.rrmse)}</span></button>`;
+  }).join("");
+  function select(slug) {
+    const p = items.find(i => i.slug === slug); if (!p) return;
+    $("picker").querySelectorAll(".pick").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.slug === slug)));
+    $("d-name").textContent = p.name;
+    $("d-meta").textContent = `listing ${p.listing.join(" × ")} in` + (p.mismatch ? " · listing doesn't describe the photo" : "");
+    $("d-in").src = p.input; $("d-in").alt = `${p.name}, run 7's input`;
+    $("d-front").src = p.front; $("d-front").alt = `${p.name}, Gemini's front view`;
+    $("d-side").src = p.side; $("d-side").alt = `${p.name}, Gemini's side view`;
+    $("d-side-cap").textContent = "Gemini's side view" + (p.threeq ? " (partly three-quarter)" : "");
+    $("cap-a").innerHTML = `<span class="tag r4b">Run 7</span><span class="num">RRMSE ${pct(p.r7.rrmse)}</span> <span class="muted">· Hunyuan3D-2.1, textured</span>`;
+    $("cap-b").innerHTML = `<span class="tag r6">Front + side</span><span class="num">RRMSE ${pct(p.mv.rrmse)}</span> <span class="muted">· Hunyuan3D-2mv, shape only</span>`;
+    const row = (label, rel, err) => `<tr><td>${label}</td>${rel.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}<td class="num">${err}</td></tr>`;
+    $("d-table").innerHTML = `<table><thead><tr><th>Bounding box, largest = 1</th><th>Longest</th><th>Middle</th><th>Shortest</th><th>RRMSE</th></tr></thead><tbody>` +
+      row("Listing", p.truth_rel, "–") + row("Run 7", p.r7.rel, pct(p.r7.rrmse)) + row("Front + side (2mv)", p.mv.rel, pct(p.mv.rrmse)) +
+      row("Front only (2mv)", p.mv1.rel, pct(p.mv1.rrmse)) + row("Front only (2.1)", p.g21.rel, pct(p.g21.rrmse)) + `</tbody></table>`;
+    show(va, p.r7.mesh); show(vb, p.mv.mesh);
+  }
+  $("picker").addEventListener("click", e => { const b = e.target.closest(".pick"); if (b) select(b.dataset.slug); });
+  select(order[0].slug);
+})();
+</script>

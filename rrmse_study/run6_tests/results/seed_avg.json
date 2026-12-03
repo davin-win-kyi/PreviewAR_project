@@ -1,0 +1,11 @@
+{
+ "n": 50,
+ "one_seed": 4.356,
+ "avg_of_2": 4.32,
+ "avg_of_3": 4.308,
+ "median_of_3": 4.308,
+ "spread_median_pts": 1.58,
+ "spread_mean_pts": 2.08,
+ "spread_max_pts": 7.65,
+ "seeds": "11, 22 and run 3's seed, DiT v2.0, run 4's prepared images (run5_tests)"
+}

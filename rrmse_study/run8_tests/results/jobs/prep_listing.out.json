@@ -1,0 +1,48 @@
+{
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-3_front.png": {
+  "status": "ok",
+  "drawing": true,
+  "strokes_erased_share": 0.0008,
+  "mask_source": "sam",
+  "dropped_pieces_share": 0.0,
+  "keyed_pixels_dropped": 0.0331,
+  "object_aspect_wh": 0.6181,
+  "touches_edge": [
+   "bottom"
+  ]
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-3_side.png": {
+  "status": "ok",
+  "drawing": true,
+  "strokes_erased_share": 0.0366,
+  "mask_source": "sam",
+  "dropped_pieces_share": 0.0,
+  "keyed_pixels_dropped": 0.0496,
+  "object_aspect_wh": 0.6076,
+  "touches_edge": [
+   "bottom"
+  ]
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-2_front.png": {
+  "status": "ok",
+  "drawing": true,
+  "strokes_erased_share": 0.0424,
+  "mask_source": "sam",
+  "dropped_pieces_share": 0.0,
+  "keyed_pixels_dropped": 0.0203,
+  "object_aspect_wh": 0.6983,
+  "touches_edge": [
+   "right"
+  ]
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-2_side.png": {
+  "status": "ok",
+  "drawing": true,
+  "strokes_erased_share": 0.0933,
+  "mask_source": "sam",
+  "dropped_pieces_share": 0.0,
+  "keyed_pixels_dropped": 0.0798,
+  "object_aspect_wh": 0.6094,
+  "touches_edge": []
+ }
+}

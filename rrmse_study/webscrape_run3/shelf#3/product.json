@@ -1,0 +1,43 @@
+{
+  "name": "shelf#3",
+  "url": "https://www.amazon.com/dp/B0F213BBJY",
+  "object_type": "shelf",
+  "site": "amazon",
+  "page_title": "Amazon.com: Custom Sized 4-Cube Cubby; Choose color, width, depth, and height. Units are 3/4 inch thick premium grade melamine for strong, solid unit. Easy assembly. Place on the floor or mount on a wall. : Office Products",
+  "scraped_at": "2026-11-28T12:23:34",
+  "runtime_seconds": 5.25,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/41DEvdJjgML._AC_SL1080_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/21qrTOKqQmL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41kKQ1e+8aL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41SoMvIwaNL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/31pIohyeeFL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/31XhbBPQ1PL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41R+N1kE0lL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41ETNvYGt4L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_08.jpg"
+    }
+  ]
+}

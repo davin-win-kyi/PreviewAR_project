@@ -1,0 +1,39 @@
+{
+  "name": "bed#5",
+  "url": "https://www.ikea.com/us/en/p/tonstad-bed-frame-with-storage-oak-veneer-10489146/",
+  "object_type": "bed",
+  "site": "ikea",
+  "page_title": "TONSTAD bed frame with storage, oak veneer, Queen - IKEA",
+  "scraped_at": "2026-11-28T12:21:39",
+  "runtime_seconds": 4.89,
+  "images": [
+    {
+      "url": "https://www.ikea.com/us/en/images/products/tonstad-bed-frame-with-storage-oak-veneer__1320919_pe941443_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_01.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/anneland-hybrid-mattress-firm-white__1578075_pe1033764_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_02.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/anneland-hybrid-mattress-plush-white__1578075_pe1033764_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_03.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/luroey-slatted-bed-base__0268303_pe406267_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_04.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/tonstad-bed-frame-oak-veneer__1419004_pe976809_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_05.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/malm-high-bed-frame-2-storage-boxes__1364758_pe956003_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_06.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/tonstad-nightstand-oak-veneer__1247217_pe922597_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_07.jpg"
+    }
+  ]
+}

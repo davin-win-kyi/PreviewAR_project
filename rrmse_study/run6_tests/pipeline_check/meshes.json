@@ -1,0 +1,36 @@
+{
+  "meshes": [
+    {
+      "object_type": "bed",
+      "name": "bed#5",
+      "standardized_dimensions": {
+        "l": 83.125,
+        "w": 63.375,
+        "h": 45.625
+      },
+      "path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r6/smoke_out/glbs/bed__bed#5.glb",
+      "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#5.png",
+      "hunyuan_remove_background": false,
+      "seed": 6007071,
+      "shape_model": "2.1",
+      "floor_removed": false,
+      "status": "ok"
+    },
+    {
+      "object_type": "couch",
+      "name": "couch#3",
+      "standardized_dimensions": {
+        "l": 32.3,
+        "w": 66.1,
+        "h": 30.7
+      },
+      "path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r6/smoke_out/glbs/couch__couch#3.glb",
+      "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#3.png",
+      "hunyuan_remove_background": false,
+      "seed": 6007071,
+      "shape_model": "2.1",
+      "floor_removed": true,
+      "status": "ok"
+    }
+  ]
+}

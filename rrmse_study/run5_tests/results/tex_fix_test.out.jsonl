@@ -1,0 +1,5 @@
+{"id": "bed#1|T3", "pose_elev": -2.0, "pose_iou": 0.6705, "pose_azim": 334.0, "projected": false, "sec_views": 18.1, "sec_sr": 0.1, "sec": 39.0}
+{"id": "cabinet#1|T3", "pose_elev": 8.0, "pose_iou": 0.9509, "pose_azim": 354.0, "pose_candidates": [[354.0, 0.94, 0.4522], [6.0, 0.944, 0.4711]], "projected": true, "sec_views": 21.6, "sec_sr": 0.1, "sec": 36.0}
+{"id": "desk#2|T3", "pose_elev": 15.0, "pose_iou": 0.8874, "pose_azim": 39.0, "pose_candidates": [[39.0, 0.87, null]], "projected": true, "sec_views": 17.6, "sec_sr": 0.1, "sec": 29.8}
+{"id": "shelf#1|T3", "pose_elev": 3.0, "pose_iou": 0.9888, "pose_azim": 330.0, "pose_candidates": [[330.0, 0.988, 0.4151], [30.0, 0.987, 0.449]], "projected": true, "sec_views": 17.3, "sec_sr": 0.1, "sec": 52.1}
+{"id": "wardrobe#4|T3", "pose_elev": 8.0, "pose_iou": 0.9667, "pose_azim": 21.0, "pose_candidates": [[21.0, 0.964, 0.3432], [339.0, 0.957, 0.5181]], "projected": true, "sec_views": 22.6, "sec_sr": 0.1, "sec": 35.8}

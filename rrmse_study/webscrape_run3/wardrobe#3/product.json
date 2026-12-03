@@ -1,0 +1,43 @@
+{
+  "name": "wardrobe#3",
+  "url": "https://www.amazon.com/dp/B098KC4QWF",
+  "object_type": "wardrobe",
+  "site": "amazon",
+  "page_title": "Amazon.com: Bush Home Key West Tall Storage Cabinet with Doors in Washed Gray : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:23:55",
+  "runtime_seconds": 7.07,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/61SeMBJzi0L._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41b0+R4BkOL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41u0+rlSy3L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41xsD7JgW+L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41t9aTE4i3L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51ejiuGMbcL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51WSb2T3RQL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51VqPr9UjPL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_08.jpg"
+    }
+  ]
+}

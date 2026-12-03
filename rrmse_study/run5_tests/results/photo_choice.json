@@ -1,0 +1,158 @@
+{
+ "chair#3": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "chair#4": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "couch#5": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "cabinet#1": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-1/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 2,
+   "mask_source": "sam"
+  }
+ },
+ "cabinet#2": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "cabinet#3": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/05.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_06.jpg",
+  "k": 5,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "lamp#3": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/lamp-3/04.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_05.jpg",
+  "k": 4,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "desk#5": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "shelf#5": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "stool#1": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 0,
+   "mask_source": "sam"
+  }
+ },
+ "stool#2": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 4,
+   "mask_source": "sam"
+  }
+ },
+ "stool#3": {
+  "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/00.png",
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_01.jpg",
+  "k": 0,
+  "check": {
+   "clean": true,
+   "reasons": [],
+   "touches_edge": [],
+   "main_piece_share": 1.0,
+   "marks_near_product": 2,
+   "mask_source": "sam"
+  }
+ }
+}

@@ -1,0 +1,2946 @@
+{
+ "runs": [
+  {
+   "key": "run3",
+   "label": "Run 3",
+   "what": "The paper's last run: Gemini's redraw of the chosen photo, Hunyuan3D-2's own background removal, the Hunyuan3D-2 app.",
+   "A": 4.40568,
+   "A_nm": 3.8543404255319147
+  },
+  {
+   "key": "run4",
+   "label": "Run 4",
+   "what": "The repository's pipeline as it stood: stage 1's own cutout of Gemini's redraw, the Hunyuan3D-2 app, Blender measurement.",
+   "A": 4.521036199027164,
+   "A_nm": 3.880083997290875
+  },
+  {
+   "key": "run5",
+   "label": "Run 5",
+   "what": "The listing photo instead of Gemini's redraw for 12 clean product shots, and stage 2's direct backend with floater removal, a finer grid and 100,000 faces.",
+   "A": 4.343438048096331,
+   "A_nm": 3.6931864985814356,
+   "B": 4.0488,
+   "B_nm": 3.4869574468085105
+  },
+  {
+   "key": "run6",
+   "label": "Run 6",
+   "what": "Hunyuan3D-2.1's shape model, with floor slabs removed.",
+   "A": 3.5016000000000003,
+   "A_nm": 3.232276595744681,
+   "B": 3.37218,
+   "B_nm": 3.0992978723404256
+  },
+  {
+   "key": "run7",
+   "label": "Run 7 (final)",
+   "what": "Depth-first photo choice for beds: three beds use their listing's dimension drawing.",
+   "A": 3.32192,
+   "A_nm": 3.041127659574468,
+   "B": 3.15454,
+   "B_nm": 2.8677659574468084
+  }
+ ],
+ "steps": [
+  {
+   "frm": "run3",
+   "to": "run4",
+   "seed": "A",
+   "diff": 0.11535619902716432,
+   "lo": -0.4333424880858539,
+   "hi": 0.6392874764730346,
+   "better": 14,
+   "worse": 15,
+   "n": 50
+  },
+  {
+   "frm": "run4",
+   "to": "run5",
+   "seed": "A",
+   "diff": -0.17759815093083278,
+   "lo": -0.49006671625175213,
+   "hi": 0.011137718772294665,
+   "better": 4,
+   "worse": 3,
+   "n": 50
+  },
+  {
+   "frm": "run5",
+   "to": "run6",
+   "seed": "A",
+   "diff": -0.8418380480963316,
+   "lo": -1.8499584233554147,
+   "hi": -0.07911878390457565,
+   "better": 22,
+   "worse": 17,
+   "n": 50
+  },
+  {
+   "frm": "run5",
+   "to": "run6",
+   "seed": "B",
+   "diff": -0.6766199999999999,
+   "lo": -1.4773999999999998,
+   "hi": -0.037839999999999874,
+   "better": 24,
+   "worse": 16,
+   "n": 50
+  },
+  {
+   "frm": "run6",
+   "to": "run7",
+   "seed": "A",
+   "diff": -0.17968,
+   "lo": -0.72932,
+   "hi": 0.28252000000000005,
+   "better": 2,
+   "worse": 1,
+   "n": 50
+  },
+  {
+   "frm": "run6",
+   "to": "run7",
+   "seed": "B",
+   "diff": -0.21764000000000003,
+   "lo": -0.7573400000000001,
+   "hi": 0.20007999999999995,
+   "better": 2,
+   "worse": 1,
+   "n": 50
+  }
+ ],
+ "overall": {
+  "run3_to_run7": {
+   "diff": -1.08376,
+   "lo": -2.0764,
+   "hi": -0.21463999999999994,
+   "better": 21,
+   "worse": 16,
+   "n": 50
+  },
+  "run4_to_run7": {
+   "diff": -1.1991161990271642,
+   "lo": -2.3850419857701666,
+   "hi": -0.22388624881413452,
+   "better": 26,
+   "worse": 15,
+   "n": 50
+  },
+  "seedB_vs_A_run7": {
+   "diff": -0.16738,
+   "lo": -0.41725999999999996,
+   "hi": 0.07333999999999996,
+   "better": 17,
+   "worse": 11,
+   "n": 50
+  }
+ },
+ "distribution": {
+  "run3": {
+   "under3": 22,
+   "b3_5": 15,
+   "b5_10": 9,
+   "over10": 4,
+   "median": 3.1235,
+   "worst10_share": 0.5249087541537288,
+   "mismatch_share": 0.17763432659657533
+  },
+  "run4": {
+   "under3": 24,
+   "b3_5": 14,
+   "b5_10": 6,
+   "over10": 6,
+   "median": 3.0332315339196367,
+   "worst10_share": 0.5636566191204997,
+   "mismatch_share": 0.19326481875145268
+  },
+  "run7A": {
+   "under3": 27,
+   "b3_5": 14,
+   "b5_10": 7,
+   "over10": 2,
+   "median": 2.752,
+   "worst10_share": 0.492347798863308,
+   "mismatch_share": 0.13945549561699258
+  },
+  "run7B": {
+   "under3": 30,
+   "b3_5": 11,
+   "b5_10": 8,
+   "over10": 1,
+   "median": 2.1485,
+   "worst10_share": 0.5088665859364598,
+   "mismatch_share": 0.14545385381069822
+  }
+ },
+ "cats": {
+  "bed": {
+   "run3": 11.7524,
+   "run4": 14.710357179894766,
+   "run5A": 14.597078740677915,
+   "run6A": 7.945,
+   "run7A": 6.1482,
+   "run7B": 5.9146,
+   "n": 5
+  },
+  "cabinet": {
+   "run3": 2.6954000000000002,
+   "run4": 2.422865495813574,
+   "run5A": 2.512056827842615,
+   "run6A": 1.6402,
+   "run7A": 1.6402,
+   "run7B": 1.4806000000000001,
+   "n": 5
+  },
+  "chair": {
+   "run3": 2.8532,
+   "run4": 2.200480819979341,
+   "run5A": 2.1505880659391052,
+   "run6A": 2.4238,
+   "run7A": 2.4238,
+   "run7B": 2.0698,
+   "n": 5
+  },
+  "couch": {
+   "run3": 3.2362,
+   "run4": 3.2189234039096952,
+   "run5A": 1.7620934376455988,
+   "run6A": 2.2858,
+   "run7A": 2.2858,
+   "run7B": 2.306,
+   "n": 5
+  },
+  "desk": {
+   "run3": 2.2004,
+   "run4": 2.5076586374315157,
+   "run5A": 2.5808978611888227,
+   "run6A": 2.8576,
+   "run7A": 2.8576,
+   "run7B": 2.456,
+   "n": 5
+  },
+  "lamp": {
+   "run3": 2.0591999999999997,
+   "run4": 1.8057125530712832,
+   "run5A": 1.7784439641304406,
+   "run6A": 1.7974,
+   "run7A": 1.7974,
+   "run7B": 1.627,
+   "n": 5
+  },
+  "shelf": {
+   "run3": 4.1373999999999995,
+   "run4": 4.140079039493299,
+   "run5A": 4.100288770965032,
+   "run6A": 4.1874,
+   "run7A": 4.1874,
+   "run7B": 4.160200000000001,
+   "n": 5
+  },
+  "stool": {
+   "run3": 3.6079999999999997,
+   "run4": 4.847800905680948,
+   "run5A": 4.573042293295211,
+   "run6A": 4.2164,
+   "run7A": 4.2164,
+   "run7B": 4.1457999999999995,
+   "n": 5
+  },
+  "table": {
+   "run3": 7.9026,
+   "run4": 6.979118451618142,
+   "run5A": 7.031063807115449,
+   "run6A": 5.9296,
+   "run7A": 5.9296,
+   "run7B": 5.5892,
+   "n": 5
+  },
+  "wardrobe": {
+   "run3": 3.6119999999999997,
+   "run4": 2.377365503379079,
+   "run5A": 2.348826712163123,
+   "run6A": 1.7328,
+   "run7A": 1.7328,
+   "run7B": 1.7962,
+   "n": 5
+  }
+ },
+ "products": [
+  {
+   "name": "bed#1",
+   "slug": "bed-1",
+   "cat": "bed",
+   "mismatch": false,
+   "listing": [
+    79.9,
+    57.1,
+    35.4
+   ],
+   "truth_rel": [
+    1.0,
+    0.7146,
+    0.4431
+   ],
+   "kind": "drawing",
+   "run3": 13.213,
+   "run4": 13.119538874220552,
+   "run5A": 12.84457410521655,
+   "run5B": 12.187,
+   "run6A": 12.785,
+   "run6B": 11.791,
+   "run7A": 2.167,
+   "run7B": 2.006,
+   "run7_pipeline": 2.1671260275250384,
+   "rel7": [
+    1.0,
+    0.7498,
+    0.4562
+   ],
+   "mesh_in": [
+    78.4,
+    58.8,
+    35.8
+   ]
+  },
+  {
+   "name": "bed#2",
+   "slug": "bed-2",
+   "cat": "bed",
+   "mismatch": true,
+   "listing": [
+    77.5,
+    39.8,
+    39.3
+   ],
+   "truth_rel": [
+    1.0,
+    0.5135,
+    0.5071
+   ],
+   "kind": "gemini",
+   "run3": 23.619,
+   "run4": 28.853798447248508,
+   "run5A": 28.8085868388852,
+   "run5B": 24.022,
+   "run6A": 8.902,
+   "run6B": 8.707,
+   "run7A": 8.902,
+   "run7B": 8.707,
+   "run7_pipeline": 8.902053568960872,
+   "rel7": [
+    1.0,
+    0.6578,
+    0.4528
+   ],
+   "mesh_in": [
+    78.6,
+    51.7,
+    35.6
+   ]
+  },
+  {
+   "name": "bed#3",
+   "slug": "bed-3",
+   "cat": "bed",
+   "mismatch": false,
+   "listing": [
+    78.23,
+    57.17,
+    45.08
+   ],
+   "truth_rel": [
+    1.0,
+    0.7308,
+    0.5762
+   ],
+   "kind": "drawing",
+   "run3": 8.364,
+   "run4": 13.051466803462928,
+   "run5A": 12.885715571222484,
+   "run5B": 11.826,
+   "run6A": 7.355,
+   "run6B": 8.826,
+   "run7A": 2.743,
+   "run7B": 2.727,
+   "run7_pipeline": 2.7428381550482306,
+   "rel7": [
+    1.0,
+    0.7342,
+    0.5289
+   ],
+   "mesh_in": [
+    78.6,
+    57.7,
+    41.6
+   ]
+  },
+  {
+   "name": "bed#4",
+   "slug": "bed-4",
+   "cat": "bed",
+   "mismatch": false,
+   "listing": [
+    81.69,
+    59.45,
+    47.2
+   ],
+   "truth_rel": [
+    1.0,
+    0.7278,
+    0.5778
+   ],
+   "kind": "drawing",
+   "run3": 4.88,
+   "run4": 4.967149339476934,
+   "run5A": 5.055964014987172,
+   "run5B": 4.293,
+   "run6A": 5.02,
+   "run6B": 4.605,
+   "run7A": 11.266,
+   "run7B": 9.607,
+   "run7_pipeline": 11.265601216399872,
+   "rel7": [
+    1.0,
+    0.9047,
+    0.66
+   ],
+   "mesh_in": [
+    78.6,
+    71.1,
+    51.8
+   ]
+  },
+  {
+   "name": "bed#5",
+   "slug": "bed-5",
+   "cat": "bed",
+   "mismatch": false,
+   "listing": [
+    83.125,
+    63.375,
+    45.625
+   ],
+   "truth_rel": [
+    1.0,
+    0.7624,
+    0.5489
+   ],
+   "kind": "gemini",
+   "run3": 8.686,
+   "run4": 13.559832435064903,
+   "run5A": 13.390553173078176,
+   "run5B": 9.698,
+   "run6A": 5.663,
+   "run6B": 6.526,
+   "run7A": 5.663,
+   "run7B": 6.526,
+   "run7_pipeline": 5.663339561821241,
+   "rel7": [
+    1.0,
+    0.679,
+    0.4972
+   ],
+   "mesh_in": [
+    78.6,
+    53.3,
+    39.1
+   ]
+  },
+  {
+   "name": "cabinet#1",
+   "slug": "cabinet-1",
+   "cat": "cabinet",
+   "mismatch": false,
+   "listing": [
+    11.8,
+    38.9,
+    20.6
+   ],
+   "truth_rel": [
+    1.0,
+    0.5296,
+    0.3033
+   ],
+   "kind": "photo",
+   "run3": 4.445,
+   "run4": 3.303911545171384,
+   "run5A": 3.642401923196542,
+   "run5B": 2.982,
+   "run6A": 2.403,
+   "run6B": 3.103,
+   "run7A": 2.403,
+   "run7B": 3.103,
+   "run7_pipeline": 2.402619373027839,
+   "rel7": [
+    1.0,
+    0.5444,
+    0.3422
+   ],
+   "mesh_in": [
+    78.5,
+    42.8,
+    26.9
+   ]
+  },
+  {
+   "name": "cabinet#2",
+   "slug": "cabinet-2",
+   "cat": "cabinet",
+   "mismatch": false,
+   "listing": [
+    11.8,
+    23.6,
+    31.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.7492,
+    0.3746
+   ],
+   "kind": "photo",
+   "run3": 1.809,
+   "run4": 1.4934571023591956,
+   "run5A": 1.829713556406236,
+   "run5B": 1.846,
+   "run6A": 0.199,
+   "run6B": 0.484,
+   "run7A": 0.199,
+   "run7B": 0.484,
+   "run7_pipeline": 0.19934906834268856,
+   "rel7": [
+    1.0,
+    0.749,
+    0.3781
+   ],
+   "mesh_in": [
+    78.5,
+    58.8,
+    29.7
+   ]
+  },
+  {
+   "name": "cabinet#3",
+   "slug": "cabinet-3",
+   "cat": "cabinet",
+   "mismatch": false,
+   "listing": [
+    15.75,
+    31.5,
+    31.7
+   ],
+   "truth_rel": [
+    1.0,
+    0.9937,
+    0.4968
+   ],
+   "kind": "photo",
+   "run3": 1.025,
+   "run4": 0.8094374131788167,
+   "run5A": 0.6953056149151323,
+   "run5B": 1.271,
+   "run6A": 0.916,
+   "run6B": 0.97,
+   "run7A": 0.916,
+   "run7B": 0.97,
+   "run7_pipeline": 0.9164220347849292,
+   "rel7": [
+    1.0,
+    0.9815,
+    0.4867
+   ],
+   "mesh_in": [
+    78.6,
+    77.1,
+    38.2
+   ]
+  },
+  {
+   "name": "cabinet#4",
+   "slug": "cabinet-4",
+   "cat": "cabinet",
+   "mismatch": false,
+   "listing": [
+    14.9,
+    30.0,
+    31.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.9677,
+    0.4806
+   ],
+   "kind": "gemini",
+   "run3": 3.056,
+   "run4": 3.23151673196202,
+   "run5A": 3.2104338802158288,
+   "run5B": 3.597,
+   "run6A": 3.093,
+   "run6B": 1.638,
+   "run7A": 3.093,
+   "run7B": 1.638,
+   "run7_pipeline": 3.0922680987099596,
+   "rel7": [
+    1.0,
+    0.9964,
+    0.5259
+   ],
+   "mesh_in": [
+    78.5,
+    78.2,
+    41.3
+   ]
+  },
+  {
+   "name": "cabinet#5",
+   "slug": "cabinet-5",
+   "cat": "cabinet",
+   "mismatch": false,
+   "listing": [
+    19.625,
+    40.125,
+    39.625
+   ],
+   "truth_rel": [
+    1.0,
+    0.9875,
+    0.4891
+   ],
+   "kind": "gemini",
+   "run3": 3.142,
+   "run4": 3.2760046863964556,
+   "run5A": 3.1824291644793377,
+   "run5B": 3.016,
+   "run6A": 1.59,
+   "run6B": 1.208,
+   "run7A": 1.59,
+   "run7B": 1.208,
+   "run7_pipeline": 1.5900225749302281,
+   "rel7": [
+    1.0,
+    0.9955,
+    0.5155
+   ],
+   "mesh_in": [
+    78.5,
+    78.2,
+    40.5
+   ]
+  },
+  {
+   "name": "chair#1",
+   "slug": "chair-1",
+   "cat": "chair",
+   "mismatch": false,
+   "listing": [
+    29.0,
+    24.0,
+    34.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.8529,
+    0.7059
+   ],
+   "kind": "gemini",
+   "run3": 3.344,
+   "run4": 0.8866388143761941,
+   "run5A": 0.9690202730198555,
+   "run5B": 1.119,
+   "run6A": 1.574,
+   "run6B": 1.052,
+   "run7A": 1.574,
+   "run7B": 1.052,
+   "run7_pipeline": 1.5742085934378562,
+   "rel7": [
+    1.0,
+    0.8338,
+    0.7253
+   ],
+   "mesh_in": [
+    78.5,
+    65.4,
+    56.9
+   ]
+  },
+  {
+   "name": "chair#2",
+   "slug": "chair-2",
+   "cat": "chair",
+   "mismatch": false,
+   "listing": [
+    21.7,
+    21.1,
+    33.1
+   ],
+   "truth_rel": [
+    1.0,
+    0.6556,
+    0.6375
+   ],
+   "kind": "gemini",
+   "run3": 0.982,
+   "run4": 0.7697761641896337,
+   "run5A": 0.7997836734945175,
+   "run5B": 1.052,
+   "run6A": 2.079,
+   "run6B": 1.315,
+   "run7A": 2.079,
+   "run7B": 1.315,
+   "run7_pipeline": 2.079426463718467,
+   "rel7": [
+    1.0,
+    0.6912,
+    0.6323
+   ],
+   "mesh_in": [
+    78.5,
+    54.3,
+    49.6
+   ]
+  },
+  {
+   "name": "chair#3",
+   "slug": "chair-3",
+   "cat": "chair",
+   "mismatch": false,
+   "listing": [
+    22.8,
+    22.2,
+    40.4
+   ],
+   "truth_rel": [
+    1.0,
+    0.5644,
+    0.5495
+   ],
+   "kind": "photo",
+   "run3": 5.248,
+   "run4": 6.059752332349595,
+   "run5A": 5.403019527314966,
+   "run5B": 5.424,
+   "run6A": 6.137,
+   "run6B": 5.897,
+   "run7A": 6.137,
+   "run7B": 5.897,
+   "run7_pipeline": 6.1367255168650034,
+   "rel7": [
+    1.0,
+    0.6513,
+    0.6107
+   ],
+   "mesh_in": [
+    78.5,
+    51.1,
+    47.9
+   ]
+  },
+  {
+   "name": "chair#4",
+   "slug": "chair-4",
+   "cat": "chair",
+   "mismatch": false,
+   "listing": [
+    17.9,
+    18.3,
+    30.4
+   ],
+   "truth_rel": [
+    1.0,
+    0.602,
+    0.5888
+   ],
+   "kind": "photo",
+   "run3": 0.657,
+   "run4": 0.2566535032251312,
+   "run5A": 0.5030888982561718,
+   "run5B": 0.61,
+   "run6A": 1.38,
+   "run6B": 1.15,
+   "run7A": 1.38,
+   "run7B": 1.15,
+   "run7_pipeline": 1.3795612676137674,
+   "rel7": [
+    1.0,
+    0.5989,
+    0.5651
+   ],
+   "mesh_in": [
+    78.4,
+    47.0,
+    44.3
+   ]
+  },
+  {
+   "name": "chair#5",
+   "slug": "chair-5",
+   "cat": "chair",
+   "mismatch": false,
+   "listing": [
+    21.625,
+    19.25,
+    31.875
+   ],
+   "truth_rel": [
+    1.0,
+    0.6784,
+    0.6039
+   ],
+   "kind": "gemini",
+   "run3": 4.035,
+   "run4": 3.029583285756152,
+   "run5A": 3.0780279576100154,
+   "run5B": 3.104,
+   "run6A": 0.949,
+   "run6B": 0.935,
+   "run7A": 0.949,
+   "run7B": 0.935,
+   "run7_pipeline": 0.9486783617974359,
+   "rel7": [
+    1.0,
+    0.687,
+    0.5899
+   ],
+   "mesh_in": [
+    78.4,
+    53.8,
+    46.2
+   ]
+  },
+  {
+   "name": "couch#1",
+   "slug": "couch-1",
+   "cat": "couch",
+   "mismatch": false,
+   "listing": [
+    30.0,
+    68.0,
+    35.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.5147,
+    0.4412
+   ],
+   "kind": "gemini",
+   "run3": 2.005,
+   "run4": 2.1627682827461028,
+   "run5A": 2.029908856982586,
+   "run5B": 2.868,
+   "run6A": 0.862,
+   "run6B": 1.625,
+   "run7A": 0.862,
+   "run7B": 1.625,
+   "run7_pipeline": 0.8620130068827053,
+   "rel7": [
+    1.0,
+    0.5076,
+    0.4543
+   ],
+   "mesh_in": [
+    78.5,
+    39.8,
+    35.7
+   ]
+  },
+  {
+   "name": "couch#2",
+   "slug": "couch-2",
+   "cat": "couch",
+   "mismatch": false,
+   "listing": [
+    31.0,
+    62.0,
+    33.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.5323,
+    0.5
+   ],
+   "kind": "gemini",
+   "run3": 3.23,
+   "run4": 3.762819358673677,
+   "run5A": 3.6721246510688843,
+   "run5B": 1.784,
+   "run6A": 3.016,
+   "run6B": 6.257,
+   "run7A": 3.016,
+   "run7B": 6.257,
+   "run7_pipeline": 3.0160681337367072,
+   "rel7": [
+    1.0,
+    0.5828,
+    0.5131
+   ],
+   "mesh_in": [
+    78.3,
+    45.6,
+    40.2
+   ]
+  },
+  {
+   "name": "couch#3",
+   "slug": "couch-3",
+   "cat": "couch",
+   "mismatch": false,
+   "listing": [
+    32.3,
+    66.1,
+    30.7
+   ],
+   "truth_rel": [
+    1.0,
+    0.4887,
+    0.4644
+   ],
+   "kind": "gemini",
+   "run3": 1.21,
+   "run4": 0.9903282607610061,
+   "run5A": 0.8849729801114304,
+   "run5B": 0.258,
+   "run6A": 5.291,
+   "run6B": 1.248,
+   "run7A": 5.291,
+   "run7B": 1.248,
+   "run7_pipeline": 5.291276543170832,
+   "rel7": [
+    1.0,
+    0.4627,
+    0.3765
+   ],
+   "mesh_in": [
+    56.2,
+    26.0,
+    21.2
+   ]
+  },
+  {
+   "name": "couch#4",
+   "slug": "couch-4",
+   "cat": "couch",
+   "mismatch": false,
+   "listing": [
+    100.5,
+    29.5,
+    33.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.3333,
+    0.2935
+   ],
+   "kind": "gemini",
+   "run3": 1.573,
+   "run4": 1.1828004233958243,
+   "run5A": 1.1532277698087932,
+   "run5B": 1.552,
+   "run6A": 0.524,
+   "run6B": 0.918,
+   "run7A": 0.524,
+   "run7B": 0.918,
+   "run7_pipeline": 0.52364785283667,
+   "rel7": [
+    1.0,
+    0.3332,
+    0.3026
+   ],
+   "mesh_in": [
+    78.5,
+    26.2,
+    23.8
+   ]
+  },
+  {
+   "name": "couch#5",
+   "slug": "couch-5",
+   "cat": "couch",
+   "mismatch": false,
+   "listing": [
+    31.125,
+    57.875,
+    30.375
+   ],
+   "truth_rel": [
+    1.0,
+    0.5378,
+    0.5248
+   ],
+   "kind": "photo",
+   "run3": 8.163,
+   "run4": 7.995900693971865,
+   "run5A": 1.070232930256301,
+   "run5B": 1.962,
+   "run6A": 1.736,
+   "run6B": 1.482,
+   "run7A": 1.736,
+   "run7B": 1.482,
+   "run7_pipeline": 1.7363330122232303,
+   "rel7": [
+    1.0,
+    0.5633,
+    0.5089
+   ],
+   "mesh_in": [
+    78.5,
+    44.2,
+    39.9
+   ]
+  },
+  {
+   "name": "desk#1",
+   "slug": "desk-1",
+   "cat": "desk",
+   "mismatch": false,
+   "listing": [
+    19.7,
+    39.3,
+    30.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.7634,
+    0.5013
+   ],
+   "kind": "gemini",
+   "run3": 3.187,
+   "run4": 2.352212236898829,
+   "run5A": 2.4247089522400573,
+   "run5B": 2.768,
+   "run6A": 3.121,
+   "run6B": 3.045,
+   "run7A": 3.121,
+   "run7B": 3.045,
+   "run7_pipeline": 3.121219952208577,
+   "rel7": [
+    1.0,
+    0.7103,
+    0.5115
+   ],
+   "mesh_in": [
+    78.5,
+    55.8,
+    40.2
+   ]
+  },
+  {
+   "name": "desk#2",
+   "slug": "desk-2",
+   "cat": "desk",
+   "mismatch": false,
+   "listing": [
+    24.0,
+    48.0,
+    28.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.5833,
+    0.5
+   ],
+   "kind": "gemini",
+   "run3": 1.282,
+   "run4": 3.6669734546812305,
+   "run5A": 3.734570192574903,
+   "run5B": 3.512,
+   "run6A": 3.537,
+   "run6B": 2.761,
+   "run7A": 3.537,
+   "run7B": 2.761,
+   "run7_pipeline": 3.5373320221913254,
+   "rel7": [
+    1.0,
+    0.5594,
+    0.4436
+   ],
+   "mesh_in": [
+    78.5,
+    43.9,
+    34.8
+   ]
+  },
+  {
+   "name": "desk#3",
+   "slug": "desk-3",
+   "cat": "desk",
+   "mismatch": false,
+   "listing": [
+    46.0,
+    23.5,
+    29.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.6413,
+    0.5109
+   ],
+   "kind": "gemini",
+   "run3": 0.679,
+   "run4": 1.9777243414013534,
+   "run5A": 1.8564484122522051,
+   "run5B": 1.502,
+   "run6A": 1.073,
+   "run6B": 0.458,
+   "run7A": 1.073,
+   "run7B": 0.458,
+   "run7_pipeline": 1.0728939383488794,
+   "rel7": [
+    1.0,
+    0.6519,
+    0.5261
+   ],
+   "mesh_in": [
+    78.6,
+    51.2,
+    41.3
+   ]
+  },
+  {
+   "name": "desk#4",
+   "slug": "desk-4",
+   "cat": "desk",
+   "mismatch": false,
+   "listing": [
+    63.0,
+    31.5,
+    29.52
+   ],
+   "truth_rel": [
+    1.0,
+    0.5,
+    0.4686
+   ],
+   "kind": "gemini",
+   "run3": 3.239,
+   "run4": 3.1317587871609702,
+   "run5A": 3.0657461267531825,
+   "run5B": 1.581,
+   "run6A": 3.796,
+   "run6B": 3.725,
+   "run7A": 3.796,
+   "run7B": 3.725,
+   "run7_pipeline": 3.7960829241479552,
+   "rel7": [
+    1.0,
+    0.5603,
+    0.4423
+   ],
+   "mesh_in": [
+    78.5,
+    44.0,
+    34.7
+   ]
+  },
+  {
+   "name": "desk#5",
+   "slug": "desk-5",
+   "cat": "desk",
+   "mismatch": false,
+   "listing": [
+    55.125,
+    23.625,
+    28.75
+   ],
+   "truth_rel": [
+    1.0,
+    0.5215,
+    0.4286
+   ],
+   "kind": "photo",
+   "run3": 2.615,
+   "run4": 1.4096243670151938,
+   "run5A": 1.8230156221237674,
+   "run5B": 1.302,
+   "run6A": 2.761,
+   "run6B": 2.291,
+   "run7A": 2.761,
+   "run7B": 2.291,
+   "run7_pipeline": 2.761146392968193,
+   "rel7": [
+    1.0,
+    0.5419,
+    0.4718
+   ],
+   "mesh_in": [
+    78.6,
+    42.6,
+    37.1
+   ]
+  },
+  {
+   "name": "lamp#1",
+   "slug": "lamp-1",
+   "cat": "lamp",
+   "mismatch": false,
+   "listing": [
+    4.5,
+    4.5,
+    9.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "kind": "gemini",
+   "run3": 0.881,
+   "run4": 0.8120885230618814,
+   "run5A": 0.6783741550624853,
+   "run5B": 1.123,
+   "run6A": 0.793,
+   "run6B": 1.246,
+   "run7A": 0.793,
+   "run7B": 1.246,
+   "run7_pipeline": 0.7925793448905255,
+   "rel7": [
+    1.0,
+    0.4907,
+    0.4899
+   ],
+   "mesh_in": [
+    78.4,
+    38.5,
+    38.4
+   ]
+  },
+  {
+   "name": "lamp#2",
+   "slug": "lamp-2",
+   "cat": "lamp",
+   "mismatch": false,
+   "listing": [
+    7.87,
+    7.87,
+    14.2
+   ],
+   "truth_rel": [
+    1.0,
+    0.5542,
+    0.5542
+   ],
+   "kind": "gemini",
+   "run3": 0.948,
+   "run4": 1.0585604467632774,
+   "run5A": 0.9962642625639185,
+   "run5B": 0.502,
+   "run6A": 1.319,
+   "run6B": 1.009,
+   "run7A": 1.319,
+   "run7B": 1.009,
+   "run7_pipeline": 1.319225160971005,
+   "rel7": [
+    1.0,
+    0.5394,
+    0.5368
+   ],
+   "mesh_in": [
+    78.5,
+    42.3,
+    42.1
+   ]
+  },
+  {
+   "name": "lamp#3",
+   "slug": "lamp-3",
+   "cat": "lamp",
+   "mismatch": false,
+   "listing": [
+    5.9,
+    5.9,
+    9.6
+   ],
+   "truth_rel": [
+    1.0,
+    0.6146,
+    0.6146
+   ],
+   "kind": "photo",
+   "run3": 0.355,
+   "run4": 0.3808891396860562,
+   "run5A": 0.5755444063716713,
+   "run5B": 0.241,
+   "run6A": 1.924,
+   "run6B": 1.01,
+   "run7A": 1.924,
+   "run7B": 1.01,
+   "run7_pipeline": 1.9237605494889485,
+   "rel7": [
+    1.0,
+    0.5921,
+    0.59
+   ],
+   "mesh_in": [
+    78.6,
+    46.5,
+    46.3
+   ]
+  },
+  {
+   "name": "lamp#4",
+   "slug": "lamp-4",
+   "cat": "lamp",
+   "mismatch": true,
+   "listing": [
+    13.0,
+    13.0,
+    60.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.2149,
+    0.2149
+   ],
+   "kind": "gemini",
+   "run3": 5.76,
+   "run4": 5.765051219668314,
+   "run5A": 5.757933766751607,
+   "run5B": 5.67,
+   "run6A": 4.701,
+   "run6B": 4.415,
+   "run7A": 4.701,
+   "run7B": 4.415,
+   "run7_pipeline": 4.701192984267301,
+   "rel7": [
+    1.0,
+    0.2961,
+    0.2209
+   ],
+   "mesh_in": [
+    78.4,
+    23.2,
+    17.3
+   ]
+  },
+  {
+   "name": "lamp#5",
+   "slug": "lamp-5",
+   "cat": "lamp",
+   "mismatch": false,
+   "listing": [
+    9.0,
+    9.0,
+    22.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.4091,
+    0.4091
+   ],
+   "kind": "gemini",
+   "run3": 2.352,
+   "run4": 1.0119734361768868,
+   "run5A": 0.884103229902522,
+   "run5B": 1.527,
+   "run6A": 0.25,
+   "run6B": 0.455,
+   "run7A": 0.25,
+   "run7B": 0.455,
+   "run7_pipeline": 0.24997155762834347,
+   "rel7": [
+    1.0,
+    0.413,
+    0.411
+   ],
+   "mesh_in": [
+    78.4,
+    32.4,
+    32.2
+   ]
+  },
+  {
+   "name": "shelf#1",
+   "slug": "shelf-1",
+   "cat": "shelf",
+   "mismatch": false,
+   "listing": [
+    9.3,
+    23.6,
+    70.9
+   ],
+   "truth_rel": [
+    1.0,
+    0.3329,
+    0.1312
+   ],
+   "kind": "gemini",
+   "run3": 4.678,
+   "run4": 4.616846685559835,
+   "run5A": 4.567070528231003,
+   "run5B": 4.447,
+   "run6A": 4.538,
+   "run6B": 4.296,
+   "run7A": 4.538,
+   "run7B": 4.296,
+   "run7_pipeline": 4.538400834793765,
+   "rel7": [
+    1.0,
+    0.4103,
+    0.1447
+   ],
+   "mesh_in": [
+    78.5,
+    32.2,
+    11.4
+   ]
+  },
+  {
+   "name": "shelf#2",
+   "slug": "shelf-2",
+   "cat": "shelf",
+   "mismatch": false,
+   "listing": [
+    10.2,
+    23.6,
+    63.4
+   ],
+   "truth_rel": [
+    1.0,
+    0.3722,
+    0.1609
+   ],
+   "kind": "gemini",
+   "run3": 4.132,
+   "run4": 4.2294541682096485,
+   "run5A": 4.194554958815967,
+   "run5B": 4.321,
+   "run6A": 3.946,
+   "run6B": 3.959,
+   "run7A": 3.946,
+   "run7B": 3.959,
+   "run7_pipeline": 3.946312327148169,
+   "rel7": [
+    1.0,
+    0.395,
+    0.2253
+   ],
+   "mesh_in": [
+    78.5,
+    31.0,
+    17.7
+   ]
+  },
+  {
+   "name": "shelf#3",
+   "slug": "shelf-3",
+   "cat": "shelf",
+   "mismatch": true,
+   "listing": [
+    6.0,
+    8.0,
+    42.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.1905,
+    0.1429
+   ],
+   "kind": "gemini",
+   "run3": 9.751,
+   "run4": 9.069012411770254,
+   "run5A": 9.025616365852272,
+   "run5B": 8.861,
+   "run6A": 9.56,
+   "run6B": 9.82,
+   "run7A": 9.56,
+   "run7B": 9.82,
+   "run7_pipeline": 9.55971124117175,
+   "rel7": [
+    1.0,
+    0.3165,
+    0.2503
+   ],
+   "mesh_in": [
+    78.5,
+    24.8,
+    19.7
+   ]
+  },
+  {
+   "name": "shelf#4",
+   "slug": "shelf-4",
+   "cat": "shelf",
+   "mismatch": false,
+   "listing": [
+    35.2,
+    12.5,
+    69.9
+   ],
+   "truth_rel": [
+    1.0,
+    0.5036,
+    0.1788
+   ],
+   "kind": "gemini",
+   "run3": 1.465,
+   "run4": 1.8704449842168256,
+   "run5A": 1.8127330025196846,
+   "run5B": 1.58,
+   "run6A": 1.768,
+   "run6B": 1.651,
+   "run7A": 1.768,
+   "run7B": 1.651,
+   "run7_pipeline": 1.768219580982483,
+   "rel7": [
+    1.0,
+    0.5113,
+    0.2085
+   ],
+   "mesh_in": [
+    78.5,
+    40.1,
+    16.4
+   ]
+  },
+  {
+   "name": "shelf#5",
+   "slug": "shelf-5",
+   "cat": "shelf",
+   "mismatch": false,
+   "listing": [
+    9.125,
+    14.5,
+    39.625
+   ],
+   "truth_rel": [
+    1.0,
+    0.3659,
+    0.2303
+   ],
+   "kind": "photo",
+   "run3": 0.661,
+   "run4": 0.9146369477099326,
+   "run5A": 0.901468999406233,
+   "run5B": 1.099,
+   "run6A": 1.125,
+   "run6B": 1.075,
+   "run7A": 1.125,
+   "run7B": 1.075,
+   "run7_pipeline": 1.124531307096397,
+   "rel7": [
+    1.0,
+    0.3851,
+    0.2336
+   ],
+   "mesh_in": [
+    78.5,
+    30.2,
+    18.3
+   ]
+  },
+  {
+   "name": "stool#1",
+   "slug": "stool-1",
+   "cat": "stool",
+   "mismatch": false,
+   "listing": [
+    9.3,
+    9.3,
+    9.3
+   ],
+   "truth_rel": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "kind": "photo",
+   "run3": 0.272,
+   "run4": 2.043634767622412,
+   "run5A": 0.5738156715174706,
+   "run5B": 1.316,
+   "run6A": 0.893,
+   "run6B": 0.497,
+   "run7A": 0.893,
+   "run7B": 0.497,
+   "run7_pipeline": 0.8926408972274689,
+   "rel7": [
+    1.0,
+    0.9998,
+    0.9845
+   ],
+   "mesh_in": [
+    78.5,
+    78.5,
+    77.3
+   ]
+  },
+  {
+   "name": "stool#2",
+   "slug": "stool-2",
+   "cat": "stool",
+   "mismatch": false,
+   "listing": [
+    10.5,
+    13.0,
+    11.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.8462,
+    0.8077
+   ],
+   "kind": "photo",
+   "run3": 4.431,
+   "run4": 4.881167044090217,
+   "run5A": 4.914663427675128,
+   "run5B": 4.885,
+   "run6A": 3.347,
+   "run6B": 3.716,
+   "run7A": 3.347,
+   "run7B": 3.716,
+   "run7_pipeline": 3.346175826615477,
+   "rel7": [
+    1.0,
+    0.9002,
+    0.8286
+   ],
+   "mesh_in": [
+    78.5,
+    70.7,
+    65.1
+   ]
+  },
+  {
+   "name": "stool#3",
+   "slug": "stool-3",
+   "cat": "stool",
+   "mismatch": false,
+   "listing": [
+    11.4,
+    17.7,
+    17.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.9887,
+    0.6441
+   ],
+   "kind": "photo",
+   "run3": 3.105,
+   "run4": 3.0490328429258717,
+   "run5A": 3.174088114868335,
+   "run5B": 2.83,
+   "run6A": 4.018,
+   "run6B": 3.616,
+   "run7A": 4.018,
+   "run7B": 3.616,
+   "run7_pipeline": 4.01770172416614,
+   "rel7": [
+    1.0,
+    0.995,
+    0.7134
+   ],
+   "mesh_in": [
+    78.5,
+    78.1,
+    56.0
+   ]
+  },
+  {
+   "name": "stool#4",
+   "slug": "stool-4",
+   "cat": "stool",
+   "mismatch": false,
+   "listing": [
+    11.8,
+    11.8,
+    27.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.4291,
+    0.4291
+   ],
+   "kind": "gemini",
+   "run3": 8.958,
+   "run4": 9.406145418056093,
+   "run5A": 9.339278800721381,
+   "run5B": 8.598,
+   "run6A": 8.978,
+   "run6B": 8.814,
+   "run7A": 8.978,
+   "run7B": 8.814,
+   "run7_pipeline": 8.97793554480051,
+   "rel7": [
+    1.0,
+    0.5396,
+    0.5385
+   ],
+   "mesh_in": [
+    78.5,
+    42.4,
+    42.3
+   ]
+  },
+  {
+   "name": "stool#5",
+   "slug": "stool-5",
+   "cat": "stool",
+   "mismatch": false,
+   "listing": [
+    10.625,
+    10.625,
+    11.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.9659,
+    0.9659
+   ],
+   "kind": "gemini",
+   "run3": 1.274,
+   "run4": 4.8590244557101485,
+   "run5A": 4.863365451693742,
+   "run5B": 3.52,
+   "run6A": 3.846,
+   "run6B": 4.086,
+   "run7A": 3.846,
+   "run7B": 4.086,
+   "run7_pipeline": 3.8463784709191997,
+   "rel7": [
+    1.0,
+    0.9417,
+    0.9038
+   ],
+   "mesh_in": [
+    78.5,
+    73.9,
+    70.9
+   ]
+  },
+  {
+   "name": "table#1",
+   "slug": "table-1",
+   "cat": "table",
+   "mismatch": false,
+   "listing": [
+    23.62,
+    39.4,
+    29.53
+   ],
+   "truth_rel": [
+    1.0,
+    0.7495,
+    0.5995
+   ],
+   "kind": "gemini",
+   "run3": 12.085,
+   "run4": 11.61642285068466,
+   "run5A": 11.759295326926091,
+   "run5B": 10.827,
+   "run6A": 8.874,
+   "run6B": 8.721,
+   "run7A": 8.874,
+   "run7B": 8.721,
+   "run7_pipeline": 8.873966358723248,
+   "rel7": [
+    1.0,
+    0.6024,
+    0.5549
+   ],
+   "mesh_in": [
+    78.5,
+    47.3,
+    43.6
+   ]
+  },
+  {
+   "name": "table#2",
+   "slug": "table-2",
+   "cat": "table",
+   "mismatch": false,
+   "listing": [
+    23.6,
+    63.0,
+    30.0
+   ],
+   "truth_rel": [
+    1.0,
+    0.4762,
+    0.3746
+   ],
+   "kind": "gemini",
+   "run3": 2.649,
+   "run4": 2.691842813964174,
+   "run5A": 2.7415513786028725,
+   "run5B": 1.554,
+   "run6A": 4.433,
+   "run6B": 4.247,
+   "run7A": 4.433,
+   "run7B": 4.247,
+   "run7_pipeline": 4.4332392308751,
+   "rel7": [
+    1.0,
+    0.4015,
+    0.3568
+   ],
+   "mesh_in": [
+    78.5,
+    31.5,
+    28.0
+   ]
+  },
+  {
+   "name": "table#3",
+   "slug": "table-3",
+   "cat": "table",
+   "mismatch": false,
+   "listing": [
+    63.0,
+    23.6,
+    29.5
+   ],
+   "truth_rel": [
+    1.0,
+    0.4683,
+    0.3746
+   ],
+   "kind": "gemini",
+   "run3": 7.267,
+   "run4": 3.0368797820831213,
+   "run5A": 3.0448854531688543,
+   "run5B": 3.141,
+   "run6A": 3.482,
+   "run6B": 2.995,
+   "run7A": 3.482,
+   "run7B": 2.995,
+   "run7_pipeline": 3.4819369216170277,
+   "rel7": [
+    1.0,
+    0.485,
+    0.4325
+   ],
+   "mesh_in": [
+    78.5,
+    38.1,
+    34.0
+   ]
+  },
+  {
+   "name": "table#4",
+   "slug": "table-4",
+   "cat": "table",
+   "mismatch": false,
+   "listing": [
+    19.0,
+    15.0,
+    19.25
+   ],
+   "truth_rel": [
+    1.0,
+    0.987,
+    0.7792
+   ],
+   "kind": "gemini",
+   "run3": 14.703,
+   "run4": 14.683728676422927,
+   "run5A": 14.840717757435213,
+   "run5B": 17.596,
+   "run6A": 12.405,
+   "run6B": 11.498,
+   "run7A": 12.405,
+   "run7B": 11.498,
+   "run7_pipeline": 12.404944525501795,
+   "rel7": [
+    1.0,
+    0.9977,
+    0.9938
+   ],
+   "mesh_in": [
+    78.5,
+    78.3,
+    78.0
+   ]
+  },
+  {
+   "name": "table#5",
+   "slug": "table-5",
+   "cat": "table",
+   "mismatch": false,
+   "listing": [
+    39.0,
+    39.0,
+    29.0
+   ],
+   "truth_rel": [
+    1.0,
+    1.0,
+    0.7436
+   ],
+   "kind": "gemini",
+   "run3": 2.809,
+   "run4": 2.866718134935826,
+   "run5A": 2.768869119444212,
+   "run5B": 3.261,
+   "run6A": 0.454,
+   "run6B": 0.485,
+   "run7A": 0.454,
+   "run7B": 0.485,
+   "run7_pipeline": 0.4535943549527259,
+   "rel7": [
+    1.0,
+    0.9982,
+    0.7512
+   ],
+   "mesh_in": [
+    78.6,
+    78.4,
+    59.0
+   ]
+  },
+  {
+   "name": "wardrobe#1",
+   "slug": "wardrobe-1",
+   "cat": "wardrobe",
+   "mismatch": false,
+   "listing": [
+    20.0,
+    38.0,
+    70.3
+   ],
+   "truth_rel": [
+    1.0,
+    0.5405,
+    0.2845
+   ],
+   "kind": "gemini",
+   "run3": 4.428,
+   "run4": 5.604998728377115,
+   "run5A": 5.605172237094026,
+   "run5B": 5.479,
+   "run6A": 3.258,
+   "run6B": 3.048,
+   "run7A": 3.258,
+   "run7B": 3.048,
+   "run7_pipeline": 3.257834355504156,
+   "rel7": [
+    1.0,
+    0.5792,
+    0.3256
+   ],
+   "mesh_in": [
+    78.5,
+    45.5,
+    25.6
+   ]
+  },
+  {
+   "name": "wardrobe#2",
+   "slug": "wardrobe-2",
+   "cat": "wardrobe",
+   "mismatch": false,
+   "listing": [
+    20.98,
+    40.0,
+    70.86
+   ],
+   "truth_rel": [
+    1.0,
+    0.5645,
+    0.2961
+   ],
+   "kind": "gemini",
+   "run3": 3.011,
+   "run4": 2.994212174657459,
+   "run5A": 2.9537902303071712,
+   "run5B": 2.566,
+   "run6A": 2.814,
+   "run6B": 2.715,
+   "run7A": 2.814,
+   "run7B": 2.715,
+   "run7_pipeline": 2.813798934727275,
+   "rel7": [
+    1.0,
+    0.5624,
+    0.3448
+   ],
+   "mesh_in": [
+    78.5,
+    44.2,
+    27.1
+   ]
+  },
+  {
+   "name": "wardrobe#3",
+   "slug": "wardrobe-3",
+   "cat": "wardrobe",
+   "mismatch": false,
+   "listing": [
+    15.79,
+    31.69,
+    65.98
+   ],
+   "truth_rel": [
+    1.0,
+    0.4803,
+    0.2393
+   ],
+   "kind": "gemini",
+   "run3": 1.097,
+   "run4": 1.9441377066732455,
+   "run5A": 1.886466772732588,
+   "run5B": 1.119,
+   "run6A": 0.859,
+   "run6B": 1.306,
+   "run7A": 0.859,
+   "run7B": 1.306,
+   "run7_pipeline": 0.8587465855214284,
+   "rel7": [
+    1.0,
+    0.4688,
+    0.2299
+   ],
+   "mesh_in": [
+    78.5,
+    36.8,
+    18.1
+   ]
+  },
+  {
+   "name": "wardrobe#4",
+   "slug": "wardrobe-4",
+   "cat": "wardrobe",
+   "mismatch": false,
+   "listing": [
+    19.625,
+    31.5,
+    67.375
+   ],
+   "truth_rel": [
+    1.0,
+    0.4675,
+    0.2913
+   ],
+   "kind": "gemini",
+   "run3": 8.087,
+   "run4": 0.6119199637086241,
+   "run5A": 0.6485446265469321,
+   "run5B": 0.89,
+   "run6A": 0.218,
+   "run6B": 0.581,
+   "run7A": 0.218,
+   "run7B": 0.581,
+   "run7_pipeline": 0.2178028012643887,
+   "rel7": [
+    1.0,
+    0.4706,
+    0.2934
+   ],
+   "mesh_in": [
+    78.5,
+    37.0,
+    23.0
+   ]
+  },
+  {
+   "name": "wardrobe#5",
+   "slug": "wardrobe-5",
+   "cat": "wardrobe",
+   "mismatch": false,
+   "listing": [
+    30.71,
+    19.7,
+    70.87
+   ],
+   "truth_rel": [
+    1.0,
+    0.4333,
+    0.278
+   ],
+   "kind": "gemini",
+   "run3": 1.437,
+   "run4": 0.7315589434789526,
+   "run5A": 0.6501596941348977,
+   "run5B": 0.351,
+   "run6A": 1.515,
+   "run6B": 1.331,
+   "run7A": 1.515,
+   "run7B": 1.331,
+   "run7_pipeline": 1.5154487481699008,
+   "rel7": [
+    1.0,
+    0.4578,
+    0.2874
+   ],
+   "mesh_in": [
+    78.5,
+    36.0,
+    22.6
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "group": "Input image",
+   "label": "Stage 1 cuts the product out itself, instead of Hunyuan3D-2's background removal",
+   "verdict": "adopted",
+   "note": "Within noise on the mean, but Hunyuan3D-2's own cutout drops white legs and headboards. Kept as stage 1's step 5.",
+   "A": {
+    "mean": 4.265,
+    "base": 4.508,
+    "diff": -0.243,
+    "lo": -0.566,
+    "hi": 0.042
+   },
+   "B": null,
+   "base_label": "Hunyuan3D-2's cutout, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Listing photo instead of Gemini's redraw, for clean product shots",
+   "verdict": "adopted",
+   "note": "12 products. couch#5 went from 8.00% to 1.07%: Gemini's redraw had made it about 19% wider. Stage 1's --skip-inpaint-if-clean.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Input image",
+   "label": "Depth-first photo choice, every category",
+   "verdict": "worse",
+   "note": "Helped beds; tables, stools, cabinets and a desk got worse. A lamp's photo kept its cord on the floor.",
+   "A": {
+    "mean": 4.064450823773401,
+    "base": 3.5015880912551474,
+    "diff": 0.5628627544208751,
+    "lo": -0.33038475866342243,
+    "hi": 1.6910996562146154
+   },
+   "B": {
+    "mean": 3.3685790788693235,
+    "base": 3.3721798630463464,
+    "diff": -0.0036009383926609963,
+    "lo": -0.6078957357996695,
+    "hi": 0.5198524678732093
+   },
+   "base_label": "Run 6",
+   "src": "run7_tests"
+  },
+  {
+   "group": "Input image",
+   "label": "Depth-first photo choice, beds only",
+   "verdict": "adopted",
+   "note": "bed#1 12.8% to 2.2% and bed#3 7.4% to 2.7% with their listings' dimension drawings; bed#4 got worse. Stage 1's --depth-first-ranking bed.",
+   "A": {
+    "mean": 3.3218989795718734,
+    "base": 3.5015880912551474,
+    "diff": -0.17968908002154338,
+    "lo": -0.7293057446591925,
+    "hi": 0.2824900409483343
+   },
+   "B": {
+    "mean": 3.1545471653694954,
+    "base": 3.3721798630463464,
+    "diff": -0.2176326534200183,
+    "lo": -0.7573375599183694,
+    "hi": 0.20008982011397392
+   },
+   "base_label": "Run 6",
+   "src": "run7_tests"
+  },
+  {
+   "group": "Input image",
+   "label": "2x upscale",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.215,
+    "base": 4.265,
+    "diff": -0.05,
+    "lo": -0.166,
+    "hi": 0.067
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Resample to 512 px",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.234,
+    "base": 4.265,
+    "diff": -0.031,
+    "lo": -0.134,
+    "hi": 0.086
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Sharpen",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.231,
+    "base": 4.265,
+    "diff": -0.034,
+    "lo": -0.16,
+    "hi": 0.096
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Local contrast (CLAHE)",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.342,
+    "base": 4.265,
+    "diff": 0.078,
+    "lo": -0.036,
+    "hi": 0.216
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Tone stretch",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.307,
+    "base": 4.265,
+    "diff": 0.042,
+    "lo": -0.096,
+    "hi": 0.22
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Smooth texture (bilateral)",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.269,
+    "base": 4.265,
+    "diff": 0.004,
+    "lo": -0.076,
+    "hi": 0.09
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Soft matte edge",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.256,
+    "base": 4.265,
+    "diff": -0.009,
+    "lo": -0.161,
+    "hi": 0.14
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Input image",
+   "label": "Denoise (SCUNet)",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.3276,
+    "base": 4.3434,
+    "diff": -0.0158,
+    "lo": -0.1163,
+    "hi": 0.0783
+   },
+   "B": {
+    "mean": 4.0767,
+    "base": 4.0488,
+    "diff": 0.0279,
+    "lo": -0.0792,
+    "hi": 0.1515
+   },
+   "base_label": "Run 5",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Input image",
+   "label": "Denoise (non-local means)",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.3034,
+    "base": 4.3434,
+    "diff": -0.0401,
+    "lo": -0.1548,
+    "hi": 0.0675
+   },
+   "B": null,
+   "base_label": "Run 5",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Input image",
+   "label": "Mirror the image",
+   "verdict": "none",
+   "note": "A check that the model treats both sides alike.",
+   "A": {
+    "mean": 4.386702290225046,
+    "base": 4.26486,
+    "diff": 0.12184229022504646,
+    "lo": -0.15943624471271536,
+    "hi": 0.4761996487147719
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Hunyuan3D-2.1's shape model, floor slabs removed",
+   "verdict": "adopted",
+   "note": "The largest single gain, mostly on beds (14.6% to about 8%). Stage 2's --shape_model 2.1 --remove_floor 1.",
+   "A": {
+    "mean": 3.5016,
+    "base": 4.3434,
+    "diff": -0.8419,
+    "lo": -1.8628,
+    "hi": -0.0899
+   },
+   "B": {
+    "mean": 3.3722,
+    "base": 4.0488,
+    "diff": -0.6767,
+    "lo": -1.4942,
+    "hi": -0.0463
+   },
+   "base_label": "Run 5",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Hunyuan3D-2.1's shape model, floors left in",
+   "verdict": "none",
+   "note": "Replaced by the row above: a floor slab under couch#3 took it from 0.9% to 31.5%, and the floor clean-up brings it back to 5.3%.",
+   "A": {
+    "mean": 4.025,
+    "base": 4.3434,
+    "diff": -0.3184,
+    "lo": -1.7005,
+    "hi": 1.3393
+   },
+   "B": null,
+   "base_label": "Run 5",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Guidance 7.5, 50 steps",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.336,
+    "base": 4.265,
+    "diff": 0.071,
+    "lo": -0.036,
+    "hi": 0.198
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "experiments"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "DiT v2.0-fast",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.20593121389383,
+    "base": 4.26486,
+    "diff": -0.0589287861061699,
+    "lo": -0.25743995441490597,
+    "hi": 0.14673140474349342
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "DiT v2.0-turbo, 5 steps",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.363633949800742,
+    "base": 4.26486,
+    "diff": 0.09877394980074206,
+    "lo": -0.09243302241165642,
+    "hi": 0.29493298926313577
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Hunyuan3D-2mini turbo",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 4.567052565845367,
+    "base": 4.26486,
+    "diff": 0.30219256584536724,
+    "lo": -0.29760461541499783,
+    "hi": 0.9212162452002669
+   },
+   "B": null,
+   "base_label": "Prepared image, seed 11",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Finer grid (octree 384) and 100,000 faces",
+   "verdict": "adopted",
+   "note": "More surface detail; the bounding box, and so the RRMSE, barely moves.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Shape model and settings",
+   "label": "Floater removal",
+   "verdict": "adopted",
+   "note": "Changed 3 of 363 test meshes; one mirrored lamp went from 7.5% to 0.8%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run5_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Smoothing (Taubin, 20 passes)",
+   "verdict": "none",
+   "note": "On run 5's meshes: 4.34% to 4.29%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Ignore the outermost 0.1% of the surface",
+   "verdict": "none",
+   "note": "4.34% to 4.24%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Straighten to the tightest box",
+   "verdict": "none",
+   "note": "4.34% to 4.32%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Keep only the largest piece",
+   "verdict": "worse",
+   "note": "4.34% to 5.10%: it drops real parts.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Average three seeds' proportions",
+   "verdict": "none",
+   "note": "4.36% to 4.31%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Average two images' proportions",
+   "verdict": "none",
+   "note": "",
+   "A": {
+    "mean": 3.65719276269205,
+    "base": 3.5015880912551474,
+    "diff": 0.1556051662870231,
+    "lo": -0.2857549801565467,
+    "hi": 0.7131943698746689
+   },
+   "B": {
+    "mean": 3.2437818830468683,
+    "base": 3.3721798630463464,
+    "diff": -0.12839817472779444,
+    "lo": -0.440156454874847,
+    "hi": 0.13002315424373664
+   },
+   "base_label": "Run 6",
+   "src": "run7_tests"
+  },
+  {
+   "group": "Mesh clean-up",
+   "label": "Depth Pro's 3D points instead of the mesh",
+   "verdict": "worse",
+   "note": "10.04% against 4.34%.",
+   "A": null,
+   "B": null,
+   "base_label": "",
+   "src": "run6_tests"
+  },
+  {
+   "group": "More views",
+   "label": "Gemini's front and side views, Hunyuan3D-2mv",
+   "verdict": "worse",
+   "note": "Hunyuan3D-2mv needs a straight-on front view, which hides depth. Beds went from 6.15% to 16.83%.",
+   "A": {
+    "mean": 5.618454639973034,
+    "base": 3.3218989795718725,
+    "diff": 2.296555660401162,
+    "lo": 1.1008705636432128,
+    "hi": 3.654942668276825
+   },
+   "B": {
+    "mean": 5.5949470531936125,
+    "base": 3.154547165369495,
+    "diff": 2.4403998878241175,
+    "lo": 1.3050333674913508,
+    "hi": 3.672704576599284
+   },
+   "base_label": "Run 7",
+   "src": "run8_tests"
+  },
+  {
+   "group": "More views",
+   "label": "Gemini's straight-on front view alone, Hunyuan3D-2.1",
+   "verdict": "worse",
+   "note": "Isolates the front view's cost.",
+   "A": {
+    "mean": 6.416890489294288,
+    "base": 3.3218989795718725,
+    "diff": 3.094991509722416,
+    "lo": 1.245342420092294,
+    "hi": 5.241034545537532
+   },
+   "B": null,
+   "base_label": "Run 7",
+   "src": "run8_tests"
+  },
+  {
+   "group": "More views",
+   "label": "Adding Gemini's side view (Hunyuan3D-2mv, same front view)",
+   "verdict": "helps",
+   "note": "The side view itself helps; it just can't make up for the front view.",
+   "A": {
+    "mean": 5.618454639973034,
+    "base": 6.876794354086208,
+    "diff": -1.2583397141131734,
+    "lo": -2.4253659318716343,
+    "hi": -0.1320057914602763
+   },
+   "B": null,
+   "base_label": "Front view only, Hunyuan3D-2mv",
+   "src": "run8_tests"
+  },
+  {
+   "group": "Choosing between meshes",
+   "label": "Keep the mesh closer to its category's typical proportions",
+   "verdict": "worse",
+   "note": "Run 7's mesh or the second-view mesh. Picked the better one for 25 of 50 products.",
+   "A": {
+    "mean": 4.140868331453647,
+    "base": 3.321898979571872,
+    "diff": 0.8189693518817741,
+    "lo": 0.08892426625205653,
+    "hi": 1.7253296263613254
+   },
+   "B": {
+    "mean": 4.04309553505927,
+    "base": 3.154547165369495,
+    "diff": 0.8885483696897752,
+    "lo": 0.16162470997315526,
+    "hi": 1.772256260656288
+   },
+   "base_label": "Run 7",
+   "src": "run8_tests"
+  },
+  {
+   "group": "Choosing between meshes",
+   "label": "Keep the mesh that agrees most with the others",
+   "verdict": "none",
+   "note": "Among run 7's two seeds and the second-view mesh.",
+   "A": {
+    "mean": 3.1730424316505665,
+    "base": 3.321898979571872,
+    "diff": -0.14885654792130543,
+    "lo": -0.359581370640363,
+    "hi": 0.01143617280758433
+   },
+   "B": null,
+   "base_label": "Run 7",
+   "src": "run8_tests"
+  },
+  {
+   "group": "Choosing between meshes",
+   "label": "Keep the better mesh, checked against the listing's dimensions",
+   "verdict": "answer_key",
+   "note": "2.91% at seed A and 2.76% at seed B, but only by using the dimensions RRMSE is scored against.",
+   "A": {
+    "mean": 2.906833982862202,
+    "base": 3.321898979571872,
+    "diff": -0.4150649967096705,
+    "lo": -0.6882772844166327,
+    "hi": -0.19184552507490968
+   },
+   "B": {
+    "mean": 2.757993118638422,
+    "base": 3.154547165369495,
+    "diff": -0.39655404673107286,
+    "lo": -0.6425427176442523,
+    "hi": -0.18758056351835922
+   },
+   "base_label": "Run 7",
+   "src": "run8_tests"
+  }
+ ],
+ "seed_noise": [
+  {
+   "label": "Run 5's setup",
+   "diff": -0.2946,
+   "lo": -0.6099,
+   "hi": -0.0113
+  },
+  {
+   "label": "Run 6",
+   "diff": -0.12940753863036417,
+   "lo": -0.38246483313275503,
+   "hi": 0.11430543225728436
+  },
+  {
+   "label": "Run 7",
+   "diff": -0.16735181420237755,
+   "lo": -0.4177071105150344,
+   "hi": 0.0685944641337441
+  }
+ ],
+ "choosers": {
+  "run7": {
+   "6007071": 3.321898979571872,
+   "22": 3.154547165369495
+  },
+  "second_view_better": {
+   "6007071": 18,
+   "22": 17
+  },
+  "rows": [
+   {
+    "label": "Run 7 or second view, with the listing's dimensions (hindsight)",
+    "candidates": [
+     "run7_6007071",
+     "gmv_6007071"
+    ],
+    "how": "hindsight",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 2.906833982862202,
+    "base": 3.321898979571872,
+    "diff": -0.4150649967096705,
+    "lo": -0.6882772844166327,
+    "hi": -0.19184552507490968,
+    "picks_better": 50,
+    "n": 50
+   },
+   {
+    "label": "Run 7 or second view, with the listing's dimensions (hindsight)",
+    "candidates": [
+     "run7_22",
+     "gmv_22"
+    ],
+    "how": "hindsight",
+    "baseline": [
+     "run7_22"
+    ],
+    "mean": 2.757993118638422,
+    "base": 3.154547165369495,
+    "diff": -0.39655404673107286,
+    "lo": -0.6425427176442523,
+    "hi": -0.18758056351835922,
+    "picks_better": 50,
+    "n": 50
+   },
+   {
+    "label": "Run 7's two seeds, with the listing's dimensions (hindsight)",
+    "candidates": [
+     "run7_6007071",
+     "run7_22"
+    ],
+    "how": "hindsight",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 2.9809557485649134,
+    "base": 3.321898979571872,
+    "diff": -0.3409432310069589,
+    "lo": -0.5395244229520924,
+    "hi": -0.1935406441199434,
+    "picks_better": 50,
+    "n": 50
+   },
+   {
+    "label": "All four meshes, with the listing's dimensions (hindsight)",
+    "candidates": [
+     "run7_6007071",
+     "run7_22",
+     "gmv_6007071",
+     "gmv_22"
+    ],
+    "how": "hindsight",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 2.617304031386081,
+    "base": 3.321898979571872,
+    "diff": -0.7045949481857915,
+    "lo": -1.0071755301610803,
+    "hi": -0.44829919529709916,
+    "picks_better": 50,
+    "n": 50
+   },
+   {
+    "label": "Run 7 or second view, closer to the category's typical proportions",
+    "candidates": [
+     "run7_6007071",
+     "gmv_6007071"
+    ],
+    "how": "category",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 4.140868331453647,
+    "base": 3.321898979571872,
+    "diff": 0.8189693518817741,
+    "lo": 0.08892426625205653,
+    "hi": 1.7253296263613254,
+    "picks_better": 25,
+    "n": 50
+   },
+   {
+    "label": "Run 7 or second view, closer to the category's typical proportions",
+    "candidates": [
+     "run7_22",
+     "gmv_22"
+    ],
+    "how": "category",
+    "baseline": [
+     "run7_22"
+    ],
+    "mean": 4.04309553505927,
+    "base": 3.154547165369495,
+    "diff": 0.8885483696897752,
+    "lo": 0.16162470997315526,
+    "hi": 1.772256260656288,
+    "picks_better": 27,
+    "n": 50
+   },
+   {
+    "label": "Run 7's two seeds, closer to the category's typical proportions",
+    "candidates": [
+     "run7_6007071",
+     "run7_22"
+    ],
+    "how": "category",
+    "baseline": [
+     "run7_6007071",
+     "run7_22"
+    ],
+    "mean": 3.130006073400527,
+    "base": 3.2382230724706833,
+    "diff": -0.10821699907015708,
+    "lo": -0.23796959621356406,
+    "hi": 0.0005587632529429642,
+    "picks_better": 27,
+    "n": 50
+   },
+   {
+    "label": "Run 7's two seeds or second view, most agreement",
+    "candidates": [
+     "run7_6007071",
+     "run7_22",
+     "gmv_6007071"
+    ],
+    "how": "medoid",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 3.1730424316505665,
+    "base": 3.321898979571872,
+    "diff": -0.14885654792130543,
+    "lo": -0.359581370640363,
+    "hi": 0.01143617280758433,
+    "picks_better": 14,
+    "n": 50
+   },
+   {
+    "label": "All four meshes, most agreement",
+    "candidates": [
+     "run7_6007071",
+     "run7_22",
+     "gmv_6007071",
+     "gmv_22"
+    ],
+    "how": "medoid",
+    "baseline": [
+     "run7_6007071"
+    ],
+    "mean": 4.3821569879274085,
+    "base": 3.321898979571872,
+    "diff": 1.0602580083555362,
+    "lo": 0.17702346947147085,
+    "hi": 2.117226827234381,
+    "picks_better": 8,
+    "n": 50
+   }
+  ],
+  "category_alone": 9.830015835092365
+ },
+ "mv_blender": {
+  "front+left+back": 3.77,
+  "front+left": 4.361833333333333,
+  "front": 9.336333333333334,
+  "single_front0": 9.4795
+ },
+ "camera": {
+  "threeq": 2.6510555555555557,
+  "front": 5.205722222222223,
+  "n": 18
+ },
+ "consensus": {
+  "k": 12,
+  "single": 4.325,
+  "medoid": 4.221,
+  "median": 4.221,
+  "oracle": 3.523
+ },
+ "tex": [
+  {
+   "v": "T0",
+   "label": "The app (turbo paint model)",
+   "lpips": 0.3276,
+   "ssim": 0.4684,
+   "psnr": 17.558,
+   "sharp": 14.186
+  },
+  {
+   "v": "T1",
+   "label": "Full (non-turbo) 2.0 paint model",
+   "lpips": 0.2953,
+   "ssim": 0.4459,
+   "psnr": 17.627,
+   "sharp": 16.783
+  },
+  {
+   "v": "T2",
+   "label": "T0 + views upscaled 4x",
+   "lpips": 0.3407,
+   "ssim": 0.4742,
+   "psnr": 17.381,
+   "sharp": 13.192
+  },
+  {
+   "v": "T3",
+   "label": "T0 + photo baked in",
+   "lpips": 0.2834,
+   "ssim": 0.5166,
+   "psnr": 19.02,
+   "sharp": 17.108
+  },
+  {
+   "v": "T4",
+   "label": "T2 + T3, 4096 px texture",
+   "lpips": 0.2902,
+   "ssim": 0.5196,
+   "psnr": 18.924,
+   "sharp": 16.155
+  },
+  {
+   "v": "T5",
+   "label": "T4 with the photo's own colours",
+   "lpips": 0.2901,
+   "ssim": 0.5322,
+   "psnr": 19.814,
+   "sharp": 16.711
+  },
+  {
+   "v": "T6",
+   "label": "Hunyuan3D-2.1 PBR paint model",
+   "lpips": 0.326,
+   "ssim": 0.3944,
+   "psnr": 16.661,
+   "sharp": 15.742
+  }
+ ],
+ "runtime": {
+  "run7": 205.8741364812851,
+  "run7_shape": 61.212799999999994,
+  "run7_texture": 141.4298,
+  "run5": 186.45343394756318,
+  "paper_stage2": 66.7509895658421,
+  "paper_stage1": 46.307784
+ },
+ "pipeline_gap": 0.0008241733845228971,
+ "mismatches": [
+  "bed#2",
+  "lamp#4",
+  "shelf#3"
+ ],
+ "paper_runs": [
+  4.904502433028355,
+  5.125155294313928,
+  4.614477883984764
+ ],
+ "photosets": {
+  "products": 50,
+  "with_photos": 42,
+  "photos": 343,
+  "fresh": 23,
+  "april": 19,
+  "cutouts": 272,
+  "no_plain_bg": 71
+ },
+ "gemini_views": {
+  "calls": 100,
+  "ok": 100,
+  "sec_mean": 14.498,
+  "image_tokens": 112000,
+  "text_tokens": 34593,
+  "prompt_tokens": 54790,
+  "usd": 13.964695999999998
+ },
+ "kinds": {
+  "gemini": 35,
+  "photo": 12,
+  "drawing": 3
+ }
+}

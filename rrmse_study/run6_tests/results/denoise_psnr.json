@@ -1,0 +1,202 @@
+{
+ "bed#1": {
+  "scunet": 38.22,
+  "nlm": 35.73
+ },
+ "bed#2": {
+  "scunet": 36.22,
+  "nlm": 36.81
+ },
+ "bed#3": {
+  "scunet": 39.48,
+  "nlm": 36.29
+ },
+ "bed#4": {
+  "scunet": 37.02,
+  "nlm": 35.79
+ },
+ "bed#5": {
+  "scunet": 37.92,
+  "nlm": 32.9
+ },
+ "cabinet#1": {
+  "scunet": 36.4,
+  "nlm": 38.62
+ },
+ "cabinet#2": {
+  "scunet": 44.09,
+  "nlm": 41.79
+ },
+ "cabinet#3": {
+  "scunet": 46.59,
+  "nlm": 46.62
+ },
+ "cabinet#4": {
+  "scunet": 38.65,
+  "nlm": 36.07
+ },
+ "cabinet#5": {
+  "scunet": 43.51,
+  "nlm": 43.6
+ },
+ "chair#1": {
+  "scunet": 35.2,
+  "nlm": 33.95
+ },
+ "chair#2": {
+  "scunet": 33.93,
+  "nlm": 33.79
+ },
+ "chair#3": {
+  "scunet": 28.63,
+  "nlm": 43.91
+ },
+ "chair#4": {
+  "scunet": 32.21,
+  "nlm": 38.75
+ },
+ "chair#5": {
+  "scunet": 27.53,
+  "nlm": 31.28
+ },
+ "couch#1": {
+  "scunet": 38.47,
+  "nlm": 36.69
+ },
+ "couch#2": {
+  "scunet": 35.84,
+  "nlm": 33.88
+ },
+ "couch#3": {
+  "scunet": 34.32,
+  "nlm": 36.86
+ },
+ "couch#4": {
+  "scunet": 34.23,
+  "nlm": 33.71
+ },
+ "couch#5": {
+  "scunet": 27.73,
+  "nlm": 33.5
+ },
+ "desk#1": {
+  "scunet": 40.75,
+  "nlm": 37.21
+ },
+ "desk#2": {
+  "scunet": 38.52,
+  "nlm": 35.17
+ },
+ "desk#3": {
+  "scunet": 38.59,
+  "nlm": 36.09
+ },
+ "desk#4": {
+  "scunet": 35.41,
+  "nlm": 33.44
+ },
+ "desk#5": {
+  "scunet": 35.63,
+  "nlm": 36.12
+ },
+ "lamp#1": {
+  "scunet": 34.78,
+  "nlm": 31.99
+ },
+ "lamp#2": {
+  "scunet": 30.46,
+  "nlm": 30.4
+ },
+ "lamp#3": {
+  "scunet": 41.44,
+  "nlm": 39.44
+ },
+ "lamp#4": {
+  "scunet": 34.09,
+  "nlm": 34.63
+ },
+ "lamp#5": {
+  "scunet": 40.94,
+  "nlm": 34.09
+ },
+ "shelf#1": {
+  "scunet": 38.0,
+  "nlm": 33.45
+ },
+ "shelf#2": {
+  "scunet": 34.84,
+  "nlm": 32.97
+ },
+ "shelf#3": {
+  "scunet": 41.71,
+  "nlm": 37.87
+ },
+ "shelf#4": {
+  "scunet": 38.75,
+  "nlm": 33.82
+ },
+ "shelf#5": {
+  "scunet": 41.45,
+  "nlm": 36.74
+ },
+ "stool#1": {
+  "scunet": 32.84,
+  "nlm": 32.28
+ },
+ "stool#2": {
+  "scunet": 37.44,
+  "nlm": 42.46
+ },
+ "stool#3": {
+  "scunet": 35.42,
+  "nlm": 33.22
+ },
+ "stool#4": {
+  "scunet": 37.33,
+  "nlm": 34.65
+ },
+ "stool#5": {
+  "scunet": 36.6,
+  "nlm": 35.09
+ },
+ "table#1": {
+  "scunet": 38.36,
+  "nlm": 35.0
+ },
+ "table#2": {
+  "scunet": 38.31,
+  "nlm": 36.53
+ },
+ "table#3": {
+  "scunet": 40.51,
+  "nlm": 36.11
+ },
+ "table#4": {
+  "scunet": 36.47,
+  "nlm": 34.47
+ },
+ "table#5": {
+  "scunet": 36.07,
+  "nlm": 36.38
+ },
+ "wardrobe#1": {
+  "scunet": 35.29,
+  "nlm": 31.94
+ },
+ "wardrobe#2": {
+  "scunet": 33.16,
+  "nlm": 31.91
+ },
+ "wardrobe#3": {
+  "scunet": 38.46,
+  "nlm": 33.02
+ },
+ "wardrobe#4": {
+  "scunet": 41.69,
+  "nlm": 37.39
+ },
+ "wardrobe#5": {
+  "scunet": 36.86,
+  "nlm": 34.2
+ }
+}

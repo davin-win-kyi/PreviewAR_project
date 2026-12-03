@@ -1,0 +1,899 @@
+{
+ "products": [
+  {
+   "url": "https://www.amazon.com/dp/B08C7F3251",
+   "object_type": "chair",
+   "name": "chair#3",
+   "standardized_dimensions": {
+    "l": 17.0,
+    "w": 22.0,
+    "h": 40.0
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71kIqwDHA0L._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41bRJgqJgfL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51YxSm7Q1CL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41yvmLKSdtL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41jFxG4CIsL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51oWkw6kl7L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51ZzLYiiRyL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51bdZQhhCwL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_08.jpg"
+    }
+   ],
+   "scraped_name": "FDW Home Office Chair Mid Back PC Swivel Lumbar Support Adjustable Desk Task Computer Ergonomic Comfortable Mesh Chair with Armrest (Black)"
+  },
+  {
+   "url": "https://www.ebay.com/itm/198223786486?_skw=chair&itmmeta=01KNARNN3RYHMTDASG5AE7FF5N&hash=item2e270ef1f6:g:24UAAeSw4TBpw6vG&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xAJj91aGaDWKxdABVF1H2U1lAeb0F89D5aeh6xWPq%2F8EYn7LWjMO5ul3k5nNiSusM%2B1RAgV5RKE6VzAKlB4VJzTlrKhhHcbDMI8ZA0xZVTN3BD5c9lbSUc3Hf0xXQqrFwdLe2JsKYTe7V3M4Wvjb6EbrNdfU5d6S0md3g3gJTBxiZvlaKxCp7tJHV6HWd9OgBwHqXsJXfHUEGYgGrtbHd6nuP2y8%2Ba7w3CvVeHmGKiwxWEP72oLAQ40GpWHl%2BwdDizShwyDyMPJYwSzukGeaPmW%7Ctkp%3ABk9SR6rS1tiqZw",
+   "object_type": "chair",
+   "name": "chair#4",
+   "standardized_dimensions": {
+    "l": 2.6,
+    "w": 18.3,
+    "h": 37.9
+   },
+   "images": [
+    {
+     "url": "https://i.ebayimg.com/images/g/24UAAeSw4TBpw6vG/s-l1600.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_01.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/0XMAAeSwqlJpw6vI/s-l1600.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_02.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/1WUAAeSwAlppw6vK/s-l1600.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_03.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/4Q8AAeSwT1Bpw6vL/s-l1600.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_04.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/xA0AAeSwiSJpw6vM/s-l1600.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_05.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/24UAAeSw4TBpw6vG/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_06.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/0XMAAeSwqlJpw6vI/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_07.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/1WUAAeSwAlppw6vK/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_08.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/4Q8AAeSwT1Bpw6vL/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_09.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/xA0AAeSwiSJpw6vM/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_10.jpg"
+    }
+   ],
+   "scraped_name": "All-Steel Metal Folding Chair, Double Braced, Black"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0D8T1PYLD",
+   "object_type": "couch",
+   "name": "couch#1",
+   "standardized_dimensions": {
+    "l": 21.3,
+    "w": 68.0,
+    "h": 5.5
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/81Qam2G5oaL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41FZp+WYw2L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/4100M+-aOgL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51xf375m39L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/519lRKPqOdL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51qs1WBognL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51ImECvRpQL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/61ETmr9uAUL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_08.jpg"
+    }
+   ],
+   "scraped_name": "Vesgantti 68\" Loveseat Sofa - Green, Comfy Corduroy with Spring Cushion, Solid Wood Frame, Modern Deep Seat, Bedroom & Living Room, Office Couch"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0F9FB8PGJ",
+   "object_type": "couch",
+   "name": "couch#2",
+   "standardized_dimensions": {
+    "l": 23.0,
+    "w": 62.0,
+    "h": 33.0
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/91IVHLCNvJL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/515+ihwG7lL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41c8u7w1ojL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/5159NY3Zt0L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51KaYo2zHPL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51DgaElnhGL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/518Fae6xJhL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/A1CU6rb3qxL.SS125_PKplay-button-mb-image-grid-small_.png",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_08.jpg"
+    }
+   ],
+   "scraped_name": "WLIVE 62\" Loveseat Sofa, Mid Century Modern Small Couches for Living Room, Button Tufted Upholstered Couch for Bedroom, Solid Wood Frame, Easy to Install Furniture, Beige"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GK1KQ5TJ",
+   "object_type": "couch",
+   "name": "couch#3",
+   "standardized_dimensions": {
+    "l": 32.3,
+    "w": 66.1,
+    "h": 30.7
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/81dEgh09wWL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51dWmXPsbYL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51zXg6lph8L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41aLYWfTHJL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/515orlfoLoL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51HIBuy5jiL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/514i2YOwwFL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51SVDcHBuOL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_08.jpg"
+    }
+   ],
+   "scraped_name": "Marsail Futon Sofa Bed, 66\u201d Futon Couch with Adjustable Backrest & Armrests, Convertible Small Sleeper Sofa Bed for Small Apartments, Study Room, Office, Corduroy Loveseat, Charcoal Gray"
+  },
+  {
+   "url": "https://www.ebay.com/itm/316843501663?_skw=couch&itmmeta=01KNB7EKRMMES72FQDMXZC96NY&hash=item49c558285f:g:RhkAAeSwiwJpzs0J&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xCyO5FmrkP2RVS91Rxq5Zsr0wIjLBwz0RZQlj7Ri7kgOOdYh5jaw2mwKyzD%2FcxB1H2iBBRM6lQtnFQiOHVbS%2FHeghS89Rb146lKOM4iGQJpmC%2FepDPHUtpDbjnyxozU9AlvTmAi5wPpcgzvQvpWKxURqsGccaVfSKHJBdwXHlOIsw4M5B7kWPmhoBvLIB1vUFsiyZ8gz1jz9W1kVYApwY6EGiPhhscBrI4zsYphY5M4yLBV2o%2BkVozP%2BMYwwboU317y9Noq4960YTLdJ57V87mZ%7Ctkp%3ABk9SR-S8uueqZw",
+   "object_type": "couch",
+   "name": "couch#4",
+   "standardized_dimensions": {
+    "l": 100.5,
+    "w": 30.0,
+    "h": 33.5
+   },
+   "images": [
+    {
+     "url": "https://i.ebayimg.com/images/g/RhkAAeSwiwJpzs0J/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_01.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/3f0AAeSwxNtpzs0J/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_02.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/uN0AAeSwQ15pzs0J/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_03.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/OmIAAeSwLDppzs0J/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_04.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/k2MAAeSwT1Bpzs0J/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_05.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/RhkAAeSwiwJpzs0J/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_06.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/3f0AAeSwxNtpzs0J/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_07.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/uN0AAeSwQ15pzs0J/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_08.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/OmIAAeSwLDppzs0J/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_09.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/k2MAAeSwT1Bpzs0J/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_10.jpg"
+    }
+   ],
+   "scraped_name": "Modern Modular Loveseat 3-Seat Sofa Couch w/ Socket USB Ports &amp; Metal Legs Grey"
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/saltmyran-loveseat-oereryd-gray-beige-80618531/",
+   "object_type": "couch",
+   "name": "couch#5",
+   "standardized_dimensions": {
+    "l": 31.12,
+    "w": 57.88,
+    "h": null
+   },
+   "images": [
+    {
+     "url": "https://www.ikea.com/us/en/images/products/saltmyran-loveseat-oereryd-gray-beige__1479794_pe1000084_s5.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_01.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/olivspinnmal-throw-off-white-multicolor__1320882_pe941422_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_02.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/kransborre-cushion-light-pink__0920477_pe787064_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_03.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/oejulf-laptop-support-dark-gray__1167478_pe891586_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_04.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/vinterfint-cushion-candy-multicolor__1436264_pe984134_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_05.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/trixig-stick-on-floor-protectors-set-of-20-gray__0662645_pe712772_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_06.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/mannarp-loveseat-gunnared-beige__1528548_pe1014440_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_07.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/mannarp-loveseat-gunnared-beige__1486792_pe1002596_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_08.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/linanaes-loveseat-vissle-dark-gray__0962404_pe808061_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_09.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/linanaes-loveseat-vissle-dark-gray__1015299_pe829975_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_10.jpg"
+    }
+   ],
+   "scraped_name": "SALTMYRAN Loveseat - \u00d6reryd gray-beige"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0G4V5V7W9",
+   "object_type": "bed",
+   "name": "bed#3",
+   "standardized_dimensions": {
+    "l": 78.23,
+    "w": 57.17,
+    "h": 45.08
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/817N0HLhsHL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51Hp1H1y+2L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41mZNfKQvoL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41VUsHaHPsL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41wN+vr3ckL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41voRGdN4pL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/517G8nTt9SL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51Bos2LXCUL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_08.jpg"
+    }
+   ],
+   "scraped_name": "Apollo Bed Frame Full, Premium Solid Wood Platform Bed with Reinforced Frame, Japanese Joinery Bed Frame, Wood Slat Support, No Box Spring Needed, Minimal Scandinavian Style (Light Oak)"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0F995LVQV",
+   "object_type": "cabinet",
+   "name": "cabinet#1",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 38.9,
+    "h": 20.6
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/812ivAwegiL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/316y28pNn0L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31xWcSS-iKL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41xMR5f1wxL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41NgSqmhL+L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41QrDRNePqL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41-2QOGydQL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/81xBPsJ7cmL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_08.jpg"
+    }
+   ],
+   "scraped_name": "SONGMICS Dresser for Bedroom, Chest of Drawers, Steel, MDF, 5 Non-Woven Fabric Drawers, Storage Organizer Unit, Closet, Entryway, Ink Black and Ebony Black ULGS322B01S"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0C3H36NVJ",
+   "object_type": "cabinet",
+   "name": "cabinet#2",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 23.6,
+    "h": 31.5
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/615ZoQCGDbL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31hTO4iz-2L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41p9JmZCk0L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31UxfqTG2WL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41mt6FsMV9L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41DpKgOWOwL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41rBJbNRbRL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41XHyK1gkcL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_08.jpg"
+    }
+   ],
+   "scraped_name": "VASAGLE Floor Storage Cabinet, Freestanding Storage Unit with 2 Adjustable Shelves, for Bathroom Living Room Dining Kitchen, 11.8 x 23.6 x 31.5 Inches, Forest Green UBCB060C01"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B09W5L6KMY",
+   "object_type": "cabinet",
+   "name": "cabinet#3",
+   "standardized_dimensions": {
+    "l": 15.75,
+    "w": 31.0,
+    "h": 31.5
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71tgxSMfHwL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41hi557kjDL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41eDl6BvGZL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/412hKsh5NfL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/417yr1M0ShL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/21sY9zr3V0L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41egQk2GHoL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31dBhQAqxdL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_08.jpg"
+    }
+   ],
+   "scraped_name": "LYNSOM Storage Cabinet with Doors and Shelves, Free Standing Office Cabinet, Modern Wood Buffet Sideboard for Kitchen, Living Room, Bedroom, Hallway, Black"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B09Z7YWHRY",
+   "object_type": "lamp",
+   "name": "lamp#3",
+   "standardized_dimensions": {
+    "l": 5.9,
+    "w": 5.9,
+    "h": 9.6
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/51vN+n8bGOL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/21eEKugCstL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31AfN05VWFL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41tvkw5z3bL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/21fJzwWI77L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/31-bqn-6SSL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41JMjdgP6NL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_07.jpg"
+    }
+   ],
+   "scraped_name": "Outdoor Battery Operated Table Lamp Waterproof, 4000mAh Cordless Table Lamp Rechargeable, Touch Dimmable Desk Lamp, LED Night Light for Patio Camping Restaurant Home (Wood Grain, 9.6in)"
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/lagkapten-adils-desk-gray-wood-effect-black-s79585372/",
+   "object_type": "desk",
+   "name": "desk#5",
+   "standardized_dimensions": {
+    "l": 55.12,
+    "w": 23.62,
+    "h": 28.75
+   },
+   "images": [
+    {
+     "url": "https://www.ikea.com/us/en/images/products/lagkapten-adils-desk-gray-wood-effect-black__1432276_pe982735_s5.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_01.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/vinterfint-coaster-mixed-motifs__1436247_pe984123_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_02.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/braennboll-gaming-mouse-pad-black-patterned__1298837_pe936325_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_03.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/vaestmaerke-wireless-charger__1435813_pe983949_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_04.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/droenjoens-laptop-support-white__1382964_pe962408_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_05.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/stackstod-desk-organizer-gray-blue__1467494_pe995740_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_06.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/krubbet-holder-for-mobile-phone-black__1094925_pe863680_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_07.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/svallet-work-lamp-dark-gray-white__0703502_pe724751_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_08.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/tjabba-magazine-file-white__0976988_pe813364_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_09.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/kinnasjoe-trash-can-with-lid-self-adhesive-green__1383430_pe962556_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_10.jpg"
+    }
+   ],
+   "scraped_name": "LAGKAPTEN / ADILS Desk - gray/wood effect black 55 1/8x23 5/8 \""
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/vesken-shelf-unit-white-40307866/",
+   "object_type": "shelf",
+   "name": "shelf#5",
+   "standardized_dimensions": {
+    "l": 9.12,
+    "w": 14.5,
+    "h": 39.62
+   },
+   "images": [
+    {
+     "url": "https://www.ikea.com/us/en/images/products/vesken-shelf-unit-white__0419316_pe576206_s5.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_01.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/pepprig-scrubbing-pad-green-blue-yellow__1232066_pe916380_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_02.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/nojig-organizer-plastic-beige__0954145_pe804497_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_03.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/tavelan-tray__0805594_pe769613_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_04.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/svampig-sponge-gray-green__1407235_pe971444_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_05.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/tomat-spray-bottle-white__0637666_pe698477_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_06.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/uppdatera-box-green__1214978_pe911795_s5.jpg?f=s",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_07.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/vesken-cart-white__0832009_pe777548_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_08.jpg"
+    },
+    {
+     "url": "https://www.ikea.com/us/en/images/products/baggebo-shelf-unit-metal-white__0981562_pe815396_s5.jpg?f=xxs",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_09.jpg"
+    }
+   ],
+   "scraped_name": "VESKEN Shelf unit - white 14 1/2x9 1/8x39 5/8 \""
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0DHZ72KQD",
+   "object_type": "stool",
+   "name": "stool#1",
+   "standardized_dimensions": {
+    "l": 9.3,
+    "w": 9.3,
+    "h": 9.3
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71+O+TcPm6L._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41hVxFbtSdL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41MnCZhv50L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41rKFqjKVJL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/417gdsva7ML.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51TovlDX3vL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/517ikIpbZaL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51uwsxICA-L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_08.jpg"
+    }
+   ],
+   "scraped_name": "Youeon 9 Inch Small Wooden Step Stool, Non-Slip One Step Stool for Adults, Holds up to 300 Lbs, Portable & Sturdy, Footstool for Bedroom, Bathroom, Kitchen, Easy to Assemble"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B06XSDF7MP",
+   "object_type": "stool",
+   "name": "stool#2",
+   "standardized_dimensions": {
+    "l": 15.0,
+    "w": 1.57,
+    "h": 13.0
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71wqNZkvbQL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41B34f1wKML.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/4119nbrLF1L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51hfWaq3RgL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51VTIAxwukL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51oMKzX8srL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51AEnvuyHAL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/A1w9DMubqWL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_08.jpg"
+    }
+   ],
+   "scraped_name": "ACSTEP Folding Step Stool 11 Inch, Sturdy Plastic Foldable Step Stool for Kids & Adults, Non Slip Lightweight Collapsible Foot Stools Holds 300 lbs, Ideal for Kitchen, Bathroom, Bedroom, Outdoor"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B089SM7X9Q",
+   "object_type": "stool",
+   "name": "stool#3",
+   "standardized_dimensions": {
+    "l": 11.4,
+    "w": 17.7,
+    "h": 17.5
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/71gldB+Mr6L._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/411uiD1i4IL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41+L-++HJoL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41K+O5TIlOL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51-4MMTjUTL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51eZjiqTE9L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/51eXGBCsY5L.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/91JD8jBfIvL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_08.jpg"
+    }
+   ],
+   "scraped_name": "BEEFURNI Rectangular Acacia Wood Stool, Small Bench Seat, 18 Inch Stool, Wood Bathroom Vanity Bench, Plant Stand Indoor, 350 LBS Load Capacity, 1-Year Manufacturer Warranty (Natural Acacia)"
+  },
+  {
+   "url": "https://www.ebay.com/itm/227273894784?_skw=stool&itmmeta=01KNBKVXD87H0ZFWR3001PF2PK&hash=item34ea946b80:g:-ysAAeSwHpVpxQZ8&itmprp=enc%3AAQALAAAAwGfYFPkwiKCW4ZNSs2u11xBoOO68IyWCF0wRKbQm2o4GO9mHZiL4djKfcZM615Or7nVVv6ALbAsIA5ZREXG85IIPFv%2FIkg9zSnMvk6u3vhJxnZEbELrfONGZllwqlI0i7BritmKS5g%2Fbyc6Nh6JgNtXUDxz87v1Hl01IUKFx6sS1U8vwNagMfh7XbKAadjfEMc0EvBIb9Yh7w7bb0Cl7iHpPNkPmlUPt3F2J9oCsZwYE0nUrvyl1RhhQQh6hEGPh2A%3D%3D%7Ctkp%3ABk9SR_DW7_OqZw",
+   "object_type": "stool",
+   "name": "stool#4",
+   "standardized_dimensions": {
+    "l": 19.0,
+    "w": 13.0,
+    "h": 14.0
+   },
+   "images": [
+    {
+     "url": "https://i.ebayimg.com/images/g/-ysAAeSwHpVpxQZ8/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_01.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/894AAeSw8tFpxQZ7/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_02.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/0agAAeSwaWlpxQZ7/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_03.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/CQUAAeSwvKppxQZ7/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_04.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/9KgAAeSwbSBpxQZ7/s-l1600.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_05.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/-ysAAeSwHpVpxQZ8/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_06.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/894AAeSw8tFpxQZ7/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_07.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/0agAAeSwaWlpxQZ7/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_08.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/CQUAAeSwvKppxQZ7/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_09.jpg"
+    },
+    {
+     "url": "https://i.ebayimg.com/images/g/9KgAAeSwbSBpxQZ7/s-l500.webp",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_10.jpg"
+    }
+   ],
+   "scraped_name": "cisilov  27.5&#039;&#039; Wooden Backless Counter Stool with Round Seat, Natural"
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GJZJJG2P",
+   "object_type": "wardrobe",
+   "name": "wardrobe#1",
+   "standardized_dimensions": {
+    "l": 20.0,
+    "w": 38.0,
+    "h": 70.3
+   },
+   "images": [
+    {
+     "url": "https://m.media-amazon.com/images/I/81taNON81sL._AC_SL1500_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_01.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41uWzjoGirL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_02.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41OlUAr5njL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_03.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41lXBr5NehL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_04.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41AcEMhnbuL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_05.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41F3yt5AIQL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_06.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/41DEPMdgZVL.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_07.jpg"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/A1rlmcVLD9L.SS125_PKplay-button-mb-image-grid-small_.jpg",
+     "local_path": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_08.jpg"
+    }
+   ],
+   "scraped_name": "LIKIMIO Wardrobe Closet, 70\" Tall 4 Doors Large Wooden Closet with 2 Drawers, 3 Shelves Bedroom Armoire with Hanging Rod, Freestanding Storage Cabinet for Hanging Clothes, Grey"
+  }
+ ]
+}

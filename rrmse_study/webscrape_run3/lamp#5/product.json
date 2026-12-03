@@ -1,0 +1,43 @@
+{
+  "name": "lamp#5",
+  "url": "https://www.ikea.com/us/en/p/arstid-table-lamp-brass-white-80321380/",
+  "object_type": "lamp",
+  "site": "ikea",
+  "page_title": "\u00c5RSTID table lamp, brass/white - IKEA",
+  "scraped_at": "2026-11-28T12:24:41",
+  "runtime_seconds": 5.02,
+  "images": [
+    {
+      "url": "https://www.ikea.com/us/en/images/products/arstid-table-lamp-brass-white__0609329_pe684454_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_01.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/arstid-table-lamp-brass-white__0880725_pe617347_s5.jpg?f=s",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_02.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/solhetta-led-bulb-e26-800-lumen-dimmable-globe-opal__0988839_pe818255_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_03.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/solhetta-led-bulb-e26-800-lumen-globe-opal__0989101_pe818369_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_04.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/storsegel-table-lamp-ash-white__1285773_pe933400_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_05.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/taernaby-table-lamp-dimmable-beige__1188960_pe899632_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_06.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/arstid-floor-lamp-brass-white__0390610_pe566328_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_07.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/arstid-wall-lamp-nickel-plated-white__0606627_pe682427_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_08.jpg"
+    }
+  ]
+}

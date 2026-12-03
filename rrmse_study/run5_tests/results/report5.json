@@ -1,0 +1,3201 @@
+{
+ "views": {
+  "items": [
+   {
+    "name": "bed#1",
+    "fold": 38.0,
+    "elev": 4.0,
+    "iou": 0.6709,
+    "rrmse": 14.602,
+    "group": 2
+   },
+   {
+    "name": "bed#2",
+    "fold": 2.0,
+    "elev": 1.0,
+    "iou": 0.5344,
+    "rrmse": 26.559,
+    "group": 0
+   },
+   {
+    "name": "bed#3",
+    "fold": 30.0,
+    "elev": 19.0,
+    "iou": 0.7226,
+    "rrmse": 14.29,
+    "group": 2
+   },
+   {
+    "name": "bed#4",
+    "fold": 40.0,
+    "elev": 9.0,
+    "iou": 0.6905,
+    "rrmse": 4.166,
+    "group": 2
+   },
+   {
+    "name": "bed#5",
+    "fold": 11.0,
+    "elev": 7.0,
+    "iou": 0.7974,
+    "rrmse": 10.464,
+    "group": 0
+   },
+   {
+    "name": "cabinet#1",
+    "fold": 6.0,
+    "elev": 10.0,
+    "iou": 0.9545,
+    "rrmse": 2.915,
+    "group": 0
+   },
+   {
+    "name": "cabinet#2",
+    "fold": 30.0,
+    "elev": 12.0,
+    "iou": 0.9407,
+    "rrmse": 0.087,
+    "group": 2
+   },
+   {
+    "name": "cabinet#3",
+    "fold": 28.0,
+    "elev": 10.0,
+    "iou": 0.9296,
+    "rrmse": 1.236,
+    "group": 1
+   },
+   {
+    "name": "cabinet#4",
+    "fold": 18.0,
+    "elev": 7.0,
+    "iou": 0.9569,
+    "rrmse": 2.804,
+    "group": 1
+   },
+   {
+    "name": "cabinet#5",
+    "fold": 20.0,
+    "elev": 14.0,
+    "iou": 0.9428,
+    "rrmse": 3.679,
+    "group": 1
+   },
+   {
+    "name": "chair#1",
+    "fold": 29.0,
+    "elev": 7.0,
+    "iou": 0.7707,
+    "rrmse": 1.369,
+    "group": 1
+   },
+   {
+    "name": "chair#2",
+    "fold": 31.0,
+    "elev": 13.0,
+    "iou": 0.7575,
+    "rrmse": 0.664,
+    "group": 2
+   },
+   {
+    "name": "chair#3",
+    "fold": 39.0,
+    "elev": 25.0,
+    "iou": 0.6455,
+    "rrmse": 6.115,
+    "group": 2
+   },
+   {
+    "name": "chair#4",
+    "fold": 31.0,
+    "elev": 23.0,
+    "iou": 0.5617,
+    "rrmse": 0.195,
+    "group": 2
+   },
+   {
+    "name": "chair#5",
+    "fold": 27.0,
+    "elev": 26.0,
+    "iou": 0.7085,
+    "rrmse": 1.782,
+    "group": 1
+   },
+   {
+    "name": "couch#1",
+    "fold": 27.0,
+    "elev": 3.0,
+    "iou": 0.8976,
+    "rrmse": 2.715,
+    "group": 1
+   },
+   {
+    "name": "couch#2",
+    "fold": 2.0,
+    "elev": 4.0,
+    "iou": 0.9546,
+    "rrmse": 2.495,
+    "group": 0
+   },
+   {
+    "name": "couch#3",
+    "fold": 24.0,
+    "elev": 8.0,
+    "iou": 0.8261,
+    "rrmse": 1.002,
+    "group": 1
+   },
+   {
+    "name": "couch#4",
+    "fold": 37.0,
+    "elev": 15.0,
+    "iou": 0.8573,
+    "rrmse": 1.173,
+    "group": 2
+   },
+   {
+    "name": "couch#5",
+    "fold": 26.0,
+    "elev": 15.0,
+    "iou": 0.9085,
+    "rrmse": 7.253,
+    "group": 1
+   },
+   {
+    "name": "desk#1",
+    "fold": 34.0,
+    "elev": 21.0,
+    "iou": 0.8312,
+    "rrmse": 2.611,
+    "group": 2
+   },
+   {
+    "name": "desk#2",
+    "fold": 38.0,
+    "elev": 16.0,
+    "iou": 0.8829,
+    "rrmse": 3.042,
+    "group": 2
+   },
+   {
+    "name": "desk#3",
+    "fold": 33.0,
+    "elev": 14.0,
+    "iou": 0.5762,
+    "rrmse": 0.919,
+    "group": 2
+   },
+   {
+    "name": "desk#4",
+    "fold": 28.0,
+    "elev": 10.0,
+    "iou": 0.7551,
+    "rrmse": 1.569,
+    "group": 1
+   },
+   {
+    "name": "desk#5",
+    "fold": 5.0,
+    "elev": 11.0,
+    "iou": 0.5473,
+    "rrmse": 2.11,
+    "group": 0
+   },
+   {
+    "name": "lamp#1",
+    "fold": 30,
+    "elev": 10,
+    "iou": 0.9558,
+    "rrmse": 1.05,
+    "group": 2
+   },
+   {
+    "name": "lamp#2",
+    "fold": 8.0,
+    "elev": 5.0,
+    "iou": 0.8967,
+    "rrmse": 1.095,
+    "group": 0
+   },
+   {
+    "name": "lamp#3",
+    "fold": 39.0,
+    "elev": 16.0,
+    "iou": 0.9326,
+    "rrmse": 0.267,
+    "group": 2
+   },
+   {
+    "name": "lamp#4",
+    "fold": 5,
+    "elev": 5,
+    "iou": 0.8149,
+    "rrmse": 5.288,
+    "group": 0
+   },
+   {
+    "name": "lamp#5",
+    "fold": 26.0,
+    "elev": 9.0,
+    "iou": 0.9424,
+    "rrmse": 1.546,
+    "group": 1
+   },
+   {
+    "name": "shelf#1",
+    "fold": 29.0,
+    "elev": 3.0,
+    "iou": 0.9908,
+    "rrmse": 4.484,
+    "group": 1
+   },
+   {
+    "name": "shelf#2",
+    "fold": 16.0,
+    "elev": 8.0,
+    "iou": 0.6346,
+    "rrmse": 4.083,
+    "group": 1
+   },
+   {
+    "name": "shelf#3",
+    "fold": 22.0,
+    "elev": 16.0,
+    "iou": 0.8227,
+    "rrmse": 9.403,
+    "group": 1
+   },
+   {
+    "name": "shelf#4",
+    "fold": 35,
+    "elev": 5,
+    "iou": 0.9823,
+    "rrmse": 1.874,
+    "group": 2
+   },
+   {
+    "name": "shelf#5",
+    "fold": 25.0,
+    "elev": 11.0,
+    "iou": 0.8152,
+    "rrmse": 0.904,
+    "group": 1
+   },
+   {
+    "name": "stool#1",
+    "fold": 27.0,
+    "elev": 15.0,
+    "iou": 0.76,
+    "rrmse": 0.508,
+    "group": 1
+   },
+   {
+    "name": "stool#2",
+    "fold": 26.0,
+    "elev": 15.0,
+    "iou": 0.8293,
+    "rrmse": 5.611,
+    "group": 1
+   },
+   {
+    "name": "stool#3",
+    "fold": 37.0,
+    "elev": 15.0,
+    "iou": 0.822,
+    "rrmse": 3.501,
+    "group": 2
+   },
+   {
+    "name": "stool#4",
+    "fold": 31.0,
+    "elev": 17.0,
+    "iou": 0.7968,
+    "rrmse": 8.663,
+    "group": 2
+   },
+   {
+    "name": "stool#5",
+    "fold": 23.0,
+    "elev": 15.0,
+    "iou": 0.7775,
+    "rrmse": 3.674,
+    "group": 1
+   },
+   {
+    "name": "table#1",
+    "fold": 25.0,
+    "elev": 12.0,
+    "iou": 0.7214,
+    "rrmse": 11.234,
+    "group": 1
+   },
+   {
+    "name": "table#2",
+    "fold": 39.0,
+    "elev": 13.0,
+    "iou": 0.7344,
+    "rrmse": 3.08,
+    "group": 2
+   },
+   {
+    "name": "table#3",
+    "fold": 43.0,
+    "elev": 11.0,
+    "iou": 0.7991,
+    "rrmse": 1.512,
+    "group": 2
+   },
+   {
+    "name": "table#4",
+    "fold": 2.0,
+    "elev": 13.0,
+    "iou": 0.9127,
+    "rrmse": 16.549,
+    "group": 0
+   },
+   {
+    "name": "table#5",
+    "fold": 43.0,
+    "elev": 17.0,
+    "iou": 0.6606,
+    "rrmse": 3.182,
+    "group": 2
+   },
+   {
+    "name": "wardrobe#1",
+    "fold": 14.0,
+    "elev": 12.0,
+    "iou": 0.976,
+    "rrmse": 3.82,
+    "group": 0
+   },
+   {
+    "name": "wardrobe#2",
+    "fold": 14.0,
+    "elev": 10.0,
+    "iou": 0.976,
+    "rrmse": 2.731,
+    "group": 0
+   },
+   {
+    "name": "wardrobe#3",
+    "fold": 21.0,
+    "elev": 8.0,
+    "iou": 0.9784,
+    "rrmse": 1.216,
+    "group": 1
+   },
+   {
+    "name": "wardrobe#4",
+    "fold": 21.0,
+    "elev": 9.0,
+    "iou": 0.9668,
+    "rrmse": 0.831,
+    "group": 1
+   },
+   {
+    "name": "wardrobe#5",
+    "fold": 45.0,
+    "elev": 13.0,
+    "iou": 0.9656,
+    "rrmse": 1.321,
+    "group": 2
+   }
+  ],
+  "groups": [
+   {
+    "label": "Square-on (under 15\u00b0 off a side)",
+    "n": 10,
+    "mean": 7.4026000000000005
+   },
+   {
+    "label": "Angled 15\u201330\u00b0",
+    "n": 20,
+    "mean": 3.34515
+   },
+   {
+    "label": "Diagonal 30\u201345\u00b0",
+    "n": 20,
+    "mean": 3.6157
+   }
+  ]
+ },
+ "photo_vs_gemini": {
+  "rows": [
+   {
+    "name": "chair#3",
+    "a": 7.306,
+    "b": 5.933,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "chair#4",
+    "a": 0.421,
+    "b": 1.055,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "couch#4",
+    "a": 1.372,
+    "b": 1.66,
+    "used": false,
+    "note": "listing photo isn't a clean shot (stage 1 keeps Gemini's image)"
+   },
+   {
+    "name": "couch#5",
+    "a": 7.662,
+    "b": 1.883,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#1",
+    "a": 2.606,
+    "b": 3.11,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#2",
+    "a": 0.73,
+    "b": 1.513,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#3",
+    "a": 1.22,
+    "b": 1.097,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "lamp#3",
+    "a": 0.269,
+    "b": 0.781,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "desk#5",
+    "a": 2.315,
+    "b": 1.719,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "shelf#5",
+    "a": 0.994,
+    "b": 1.009,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#1",
+    "a": 1.072,
+    "b": 0.806,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#2",
+    "a": 5.625,
+    "b": 4.766,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#3",
+    "a": 2.829,
+    "b": 3.091,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#4",
+    "a": 8.658,
+    "b": 10.534,
+    "used": false,
+    "note": "listing photo isn't a clean shot (stage 1 keeps Gemini's image)"
+   }
+  ],
+  "mean_gemini": 3.0770714285714287,
+  "mean_photo": 2.782642857142857,
+  "rule_rows": [
+   {
+    "name": "chair#3",
+    "a": 7.306,
+    "b": 5.933,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "chair#4",
+    "a": 0.421,
+    "b": 1.055,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "couch#5",
+    "a": 7.662,
+    "b": 1.883,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#1",
+    "a": 2.606,
+    "b": 3.11,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#2",
+    "a": 0.73,
+    "b": 1.513,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "cabinet#3",
+    "a": 1.22,
+    "b": 1.097,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "lamp#3",
+    "a": 0.269,
+    "b": 0.781,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "desk#5",
+    "a": 2.315,
+    "b": 1.719,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "shelf#5",
+    "a": 0.994,
+    "b": 1.009,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#1",
+    "a": 1.072,
+    "b": 0.806,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#2",
+    "a": 5.625,
+    "b": 4.766,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   },
+   {
+    "name": "stool#3",
+    "a": 2.829,
+    "b": 3.091,
+    "used": true,
+    "note": "listing photo passes the clean-shot check: used in run 5"
+   }
+  ],
+  "diagrams": {
+   "bed#3": {
+    "diagram": {
+     "11": 1.7480209512920244,
+     "22": 0.1444203433857306
+    },
+    "gemini": {
+     "11": 14.28993827783713,
+     "22": 11.920197028484015
+    }
+   },
+   "stool#4": {
+    "diagram": {
+     "11": 10.078887177169046,
+     "22": 10.503631446381931
+    },
+    "gemini": {
+     "11": 8.66278373703774,
+     "22": 8.653844148710341
+    }
+   }
+  }
+ },
+ "models": [
+  {
+   "label": "DiT v2.0, the app's model (seed 11)",
+   "mean": 4.265,
+   "n": 50,
+   "note": "prepared images, as run 4"
+  },
+  {
+   "label": "DiT v2.0 (seed 22)",
+   "mean": 4.265,
+   "n": 50,
+   "note": ""
+  },
+  {
+   "label": "DiT v2.0 (run 3's seed)",
+   "mean": 4.273,
+   "n": 47,
+   "note": "47 products ran with this seed"
+  },
+  {
+   "label": "DiT v2.0-fast (seed 11)",
+   "mean": 4.206,
+   "n": 50,
+   "note": "guidance-distilled"
+  },
+  {
+   "label": "DiT v2.0-turbo, 5 steps (seed 11)",
+   "mean": 4.364,
+   "n": 50,
+   "note": "step-distilled, FlashVDM decoder"
+  },
+  {
+   "label": "Hunyuan3D-2mini turbo (seed 11)",
+   "mean": 4.567,
+   "n": 50,
+   "note": ""
+  },
+  {
+   "label": "Hunyuan3D-2mini turbo (seed 22)",
+   "mean": 4.527,
+   "n": 50,
+   "note": ""
+  },
+  {
+   "label": "Mirrored input image (seed 11)",
+   "mean": 4.387,
+   "n": 50,
+   "note": "photo flipped left to right"
+  }
+ ],
+ "consensus": 4.335823796889613,
+ "floaters": {
+  "meshes": 363,
+  "changed": [
+   {
+    "id": "lamp#2|mirror|11",
+    "before": 7.49,
+    "after": 0.8
+   },
+   {
+    "id": "bed#5|mini|11",
+    "before": 19.52,
+    "after": 12.98
+   },
+   {
+    "id": "bed#3|turbo|11",
+    "before": 15.28,
+    "after": 14.39
+   }
+  ]
+ },
+ "mv": {
+  "cells": [
+   {
+    "object": "bed",
+    "set": "front+left+back",
+    "v": 9.605,
+    "n": 1
+   },
+   {
+    "object": "bed",
+    "set": "front+left",
+    "v": 12.088,
+    "n": 1
+   },
+   {
+    "object": "bed",
+    "set": "front",
+    "v": 15.944,
+    "n": 1
+   },
+   {
+    "object": "wardrobe",
+    "set": "front+left+back",
+    "v": 1.02,
+    "n": 1
+   },
+   {
+    "object": "wardrobe",
+    "set": "front+left",
+    "v": 0.629,
+    "n": 1
+   },
+   {
+    "object": "wardrobe",
+    "set": "front",
+    "v": 9.206,
+    "n": 1
+   },
+   {
+    "object": "dresser",
+    "set": "front+left+back",
+    "v": 2.383,
+    "n": 1
+   },
+   {
+    "object": "dresser",
+    "set": "front+left",
+    "v": 0.958,
+    "n": 1
+   },
+   {
+    "object": "dresser",
+    "set": "front",
+    "v": 2.947,
+    "n": 1
+   },
+   {
+    "object": "bookcase",
+    "set": "front+left+back",
+    "v": 1.354,
+    "n": 1
+   },
+   {
+    "object": "bookcase",
+    "set": "front+left",
+    "v": 1.344,
+    "n": 1
+   },
+   {
+    "object": "bookcase",
+    "set": "front",
+    "v": 5.953,
+    "n": 1
+   },
+   {
+    "object": "table",
+    "set": "front+left+back",
+    "v": 5.612,
+    "n": 1
+   },
+   {
+    "object": "table",
+    "set": "front+left",
+    "v": 5.523,
+    "n": 1
+   },
+   {
+    "object": "table",
+    "set": "front",
+    "v": 16.911,
+    "n": 1
+   },
+   {
+    "object": "sofa",
+    "set": "front+left+back",
+    "v": 2.646,
+    "n": 1
+   },
+   {
+    "object": "sofa",
+    "set": "front+left",
+    "v": 5.629,
+    "n": 1
+   },
+   {
+    "object": "sofa",
+    "set": "front",
+    "v": 5.057,
+    "n": 1
+   },
+   {
+    "object": "bed",
+    "set": "single_front0",
+    "v": 15.584,
+    "n": 1
+   },
+   {
+    "object": "wardrobe",
+    "set": "single_front0",
+    "v": 1.005,
+    "n": 1
+   },
+   {
+    "object": "dresser",
+    "set": "single_front0",
+    "v": 11.199,
+    "n": 1
+   },
+   {
+    "object": "bookcase",
+    "set": "single_front0",
+    "v": 3.792,
+    "n": 1
+   },
+   {
+    "object": "table",
+    "set": "single_front0",
+    "v": 20.022,
+    "n": 1
+   },
+   {
+    "object": "sofa",
+    "set": "single_front0",
+    "v": 5.275,
+    "n": 1
+   }
+  ],
+  "dims": {
+   "bed": [
+    60,
+    80,
+    40
+   ],
+   "wardrobe": [
+    32,
+    20,
+    68
+   ],
+   "dresser": [
+    39,
+    12,
+    21
+   ],
+   "bookcase": [
+    24,
+    10,
+    70
+   ],
+   "table": [
+    40,
+    24,
+    30
+   ],
+   "sofa": [
+    84,
+    35,
+    33
+   ]
+  }
+ },
+ "geo": [
+  {
+   "elev": 4.0,
+   "azim": 218.0,
+   "iou": 0.6271955205905814,
+   "bf": 0.25608496676982506,
+   "key": "bed#1|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 4.0,
+   "azim": 218.0,
+   "iou": 0.6274316632263714,
+   "bf": 0.255844283124395,
+   "key": "bed#1|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 4.0,
+   "azim": 218.0,
+   "iou": 0.6274022298322153,
+   "bf": 0.2557163778001303,
+   "key": "bed#1|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 4.0,
+   "azim": 218.0,
+   "iou": 0.6272808293071908,
+   "bf": 0.2563593214251205,
+   "key": "bed#1|o512f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 4.0,
+   "azim": 218.0,
+   "iou": 0.6271830391344455,
+   "bf": 0.25647936318906894,
+   "key": "bed#1|o512full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 10.0,
+   "azim": 6.0,
+   "iou": 0.9242447368153281,
+   "bf": 0.7847866741640814,
+   "key": "cabinet#1|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 10.0,
+   "azim": 6.0,
+   "iou": 0.922794827253426,
+   "bf": 0.742327312727957,
+   "key": "cabinet#1|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 10.0,
+   "azim": 6.0,
+   "iou": 0.9228135761959426,
+   "bf": 0.7427904245675613,
+   "key": "cabinet#1|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 25.0,
+   "azim": 39.0,
+   "iou": 0.6234216674071632,
+   "bf": 0.4162345782906792,
+   "key": "chair#3|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 25.0,
+   "azim": 39.0,
+   "iou": 0.623156447779146,
+   "bf": 0.4157124384965208,
+   "key": "chair#3|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 25.0,
+   "azim": 39.0,
+   "iou": 0.6232135185450379,
+   "bf": 0.4145750509173601,
+   "key": "chair#3|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 25.0,
+   "azim": 39.0,
+   "iou": 0.6220378977475867,
+   "bf": 0.4138064218425008,
+   "key": "chair#3|o512f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 25.0,
+   "azim": 39.0,
+   "iou": 0.6215139442231076,
+   "bf": 0.41423649745653823,
+   "key": "chair#3|o512full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 15.0,
+   "azim": 26.0,
+   "iou": 0.8896266434800938,
+   "bf": 0.42580918129892104,
+   "key": "couch#5|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 15.0,
+   "azim": 26.0,
+   "iou": 0.8878903114596629,
+   "bf": 0.42226525947978166,
+   "key": "couch#5|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 15.0,
+   "azim": 26.0,
+   "iou": 0.8878654701439511,
+   "bf": 0.4227221579658211,
+   "key": "couch#5|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 16.0,
+   "azim": 38.0,
+   "iou": 0.850155127047088,
+   "bf": 0.8438601205134031,
+   "key": "desk#2|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 16.0,
+   "azim": 38.0,
+   "iou": 0.8503573672635878,
+   "bf": 0.8428551038852381,
+   "key": "desk#2|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 16.0,
+   "azim": 38.0,
+   "iou": 0.8503072784747993,
+   "bf": 0.8426876010768121,
+   "key": "desk#2|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 16.0,
+   "azim": 38.0,
+   "iou": 0.849660504729385,
+   "bf": 0.8391346197411562,
+   "key": "desk#2|o512f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 16.0,
+   "azim": 38.0,
+   "iou": 0.8499401409141758,
+   "bf": 0.8400921138671824,
+   "key": "desk#2|o512full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 5,
+   "azim": 355,
+   "iou": 0.8196746707978312,
+   "bf": 0.9508778673372937,
+   "key": "lamp#4|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 5,
+   "azim": 355,
+   "iou": 0.8170609539955306,
+   "bf": 0.9521289558890088,
+   "key": "lamp#4|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 5,
+   "azim": 355,
+   "iou": 0.8169209431345353,
+   "bf": 0.9521289558890088,
+   "key": "lamp#4|o384full",
+   "faces": 156300,
+   "mb": 2.81
+  },
+  {
+   "elev": 5,
+   "azim": 355,
+   "iou": 0.8136650747188414,
+   "bf": 0.9512417418900774,
+   "key": "lamp#4|o512f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 5,
+   "azim": 355,
+   "iou": 0.8135253793422167,
+   "bf": 0.9512158563410557,
+   "key": "lamp#4|o512full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 3.0,
+   "azim": 29.0,
+   "iou": 0.9855298813290083,
+   "bf": 0.9915378023540522,
+   "key": "shelf#1|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 3.0,
+   "azim": 29.0,
+   "iou": 0.9854917715521269,
+   "bf": 0.9919430295874573,
+   "key": "shelf#1|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 3.0,
+   "azim": 29.0,
+   "iou": 0.9854917715521269,
+   "bf": 0.9919444547534697,
+   "key": "shelf#1|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 3.0,
+   "azim": 29.0,
+   "iou": 0.9854248418355089,
+   "bf": 0.9923373262855004,
+   "key": "shelf#1|o512f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 3.0,
+   "azim": 29.0,
+   "iou": 0.9853859705317104,
+   "bf": 0.9919387470442017,
+   "key": "shelf#1|o512full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 17.0,
+   "azim": 329.0,
+   "iou": 0.7662042573546999,
+   "bf": 0.7712795752090614,
+   "key": "stool#4|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 17.0,
+   "azim": 329.0,
+   "iou": 0.7663575344571399,
+   "bf": 0.7720113941066342,
+   "key": "stool#4|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 17.0,
+   "azim": 329.0,
+   "iou": 0.7664845484036196,
+   "bf": 0.7725254005791279,
+   "key": "stool#4|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 12.0,
+   "azim": 335.0,
+   "iou": 0.6803165529176146,
+   "bf": 0.6524665736921276,
+   "key": "table#1|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 12.0,
+   "azim": 335.0,
+   "iou": 0.6789571839303753,
+   "bf": 0.6476948016868148,
+   "key": "table#1|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 12.0,
+   "azim": 335.0,
+   "iou": 0.6789315201554152,
+   "bf": 0.6476948016868148,
+   "key": "table#1|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  },
+  {
+   "elev": 9.0,
+   "azim": 21.0,
+   "iou": 0.9588874453761663,
+   "bf": 0.8412514380370629,
+   "key": "wardrobe#4|o256f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 9.0,
+   "azim": 21.0,
+   "iou": 0.9597539667548167,
+   "bf": 0.8459029060534569,
+   "key": "wardrobe#4|o384f40",
+   "faces": 40000,
+   "mb": 0.72
+  },
+  {
+   "elev": 9.0,
+   "azim": 21.0,
+   "iou": 0.9597657725727239,
+   "bf": 0.8459029060534569,
+   "key": "wardrobe#4|o384full",
+   "faces": 200000,
+   "mb": 3.6
+  }
+ ],
+ "tex": [
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 25.68315207247881,
+   "ssim": 0.5694887042045593,
+   "lpips": 0.4460758566856384,
+   "product": "bed-1",
+   "variant": "T0",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 26.033904696726427,
+   "ssim": 0.5763699412345886,
+   "lpips": 0.44913554191589355,
+   "product": "bed-1",
+   "variant": "T2",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 25.68301887395219,
+   "ssim": 0.5694793462753296,
+   "lpips": 0.4460809826850891,
+   "product": "bed-1",
+   "variant": "T3",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 26.08373275564537,
+   "ssim": 0.5762678980827332,
+   "lpips": 0.44884830713272095,
+   "product": "bed-1",
+   "variant": "T4",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 26.08373275564537,
+   "ssim": 0.5762678980827332,
+   "lpips": 0.44884830713272095,
+   "product": "bed-1",
+   "variant": "T5",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 15.307431791637134,
+   "ssim": 0.503296971321106,
+   "lpips": 0.4043669104576111,
+   "product": "cabinet-1",
+   "variant": "T0",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 15.076202955920813,
+   "ssim": 0.4936184287071228,
+   "lpips": 0.41470634937286377,
+   "product": "cabinet-1",
+   "variant": "T2",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 15.129818030254716,
+   "ssim": 0.49502310156822205,
+   "lpips": 0.25884681940078735,
+   "product": "cabinet-1",
+   "variant": "T3",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 15.071550245134963,
+   "ssim": 0.488381952047348,
+   "lpips": 0.2615998387336731,
+   "product": "cabinet-1",
+   "variant": "T4",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 21.80722274459198,
+   "ssim": 0.6268050670623779,
+   "lpips": 0.2619265019893646,
+   "product": "cabinet-1",
+   "variant": "T5",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 13.389619056831318,
+   "ssim": 0.12180908769369125,
+   "lpips": 0.39871376752853394,
+   "product": "chair-3",
+   "variant": "T0",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 13.283869445747325,
+   "ssim": 0.13730792701244354,
+   "lpips": 0.4025299549102783,
+   "product": "chair-3",
+   "variant": "T2",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 13.38960913417602,
+   "ssim": 0.12180225551128387,
+   "lpips": 0.3987140655517578,
+   "product": "chair-3",
+   "variant": "T3",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 13.299715556031087,
+   "ssim": 0.1389458179473877,
+   "lpips": 0.4020303189754486,
+   "product": "chair-3",
+   "variant": "T4",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 13.299716615365114,
+   "ssim": 0.13894575834274292,
+   "lpips": 0.402029424905777,
+   "product": "chair-3",
+   "variant": "T5",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 20.432468604415803,
+   "ssim": 0.5496845841407776,
+   "lpips": 0.31183359026908875,
+   "product": "couch-5",
+   "variant": "T0",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 20.754778325734087,
+   "ssim": 0.5773009061813354,
+   "lpips": 0.3659263551235199,
+   "product": "couch-5",
+   "variant": "T2",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 26.97279537083722,
+   "ssim": 0.7867021560668945,
+   "lpips": 0.21496623754501343,
+   "product": "couch-5",
+   "variant": "T3",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 26.803803825862605,
+   "ssim": 0.7773743867874146,
+   "lpips": 0.21692967414855957,
+   "product": "couch-5",
+   "variant": "T4",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 27.509452582798446,
+   "ssim": 0.7867057919502258,
+   "lpips": 0.21635130047798157,
+   "product": "couch-5",
+   "variant": "T5",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 15.426957120668625,
+   "ssim": 0.5775145292282104,
+   "lpips": 0.17236113548278809,
+   "product": "desk-2",
+   "variant": "T0",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 15.175630908400148,
+   "ssim": 0.5770681500434875,
+   "lpips": 0.17680425941944122,
+   "product": "desk-2",
+   "variant": "T2",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 15.759336875795796,
+   "ssim": 0.5502744317054749,
+   "lpips": 0.1523641049861908,
+   "product": "desk-2",
+   "variant": "T3",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 15.388851026072771,
+   "ssim": 0.5650703310966492,
+   "lpips": 0.15837973356246948,
+   "product": "desk-2",
+   "variant": "T4",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 15.497258285782333,
+   "ssim": 0.5398871302604675,
+   "lpips": 0.15163642168045044,
+   "product": "desk-2",
+   "variant": "T5",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 18.25463167238685,
+   "ssim": 0.5979849696159363,
+   "lpips": 0.15162897109985352,
+   "product": "lamp-4",
+   "variant": "T0",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 18.039585109923443,
+   "ssim": 0.5995347499847412,
+   "lpips": 0.15100795030593872,
+   "product": "lamp-4",
+   "variant": "T2",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 18.254631534800538,
+   "ssim": 0.5979849696159363,
+   "lpips": 0.1516287922859192,
+   "product": "lamp-4",
+   "variant": "T3",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 17.966912697505023,
+   "ssim": 0.5941044688224792,
+   "lpips": 0.15184098482131958,
+   "product": "lamp-4",
+   "variant": "T4",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 17.966912697505023,
+   "ssim": 0.5941044688224792,
+   "lpips": 0.15184098482131958,
+   "product": "lamp-4",
+   "variant": "T5",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 17.676418535602057,
+   "ssim": 0.534104585647583,
+   "lpips": 0.6042585372924805,
+   "product": "shelf-1",
+   "variant": "T0",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 17.775051700995338,
+   "ssim": 0.5413628220558167,
+   "lpips": 0.6314531564712524,
+   "product": "shelf-1",
+   "variant": "T2",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 17.46376511867314,
+   "ssim": 0.5277280807495117,
+   "lpips": 0.582066535949707,
+   "product": "shelf-1",
+   "variant": "T3",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 17.68901242466715,
+   "ssim": 0.5377650856971741,
+   "lpips": 0.6003860831260681,
+   "product": "shelf-1",
+   "variant": "T4",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 17.93078214495871,
+   "ssim": 0.5434008836746216,
+   "lpips": 0.6059364676475525,
+   "product": "shelf-1",
+   "variant": "T5",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 12.65273722760919,
+   "ssim": 0.2602713406085968,
+   "lpips": 0.25393247604370117,
+   "product": "stool-4",
+   "variant": "T0",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 12.70029343732597,
+   "ssim": 0.2771211862564087,
+   "lpips": 0.2542533576488495,
+   "product": "stool-4",
+   "variant": "T2",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 12.6527405581514,
+   "ssim": 0.2602698802947998,
+   "lpips": 0.2539331316947937,
+   "product": "stool-4",
+   "variant": "T3",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 12.714764584950789,
+   "ssim": 0.2769208252429962,
+   "lpips": 0.25361916422843933,
+   "product": "stool-4",
+   "variant": "T4",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 12.714764584950789,
+   "ssim": 0.2769208252429962,
+   "lpips": 0.25361916422843933,
+   "product": "stool-4",
+   "variant": "T5",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.854338318328136,
+   "ssim": 0.37117597460746765,
+   "lpips": 0.2773137092590332,
+   "product": "table-1",
+   "variant": "T0",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.91356318866371,
+   "ssim": 0.3876168429851532,
+   "lpips": 0.28292348980903625,
+   "product": "table-1",
+   "variant": "T2",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.854371444027922,
+   "ssim": 0.37117722630500793,
+   "lpips": 0.27731138467788696,
+   "product": "table-1",
+   "variant": "T3",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.920505017788535,
+   "ssim": 0.3877561390399933,
+   "lpips": 0.28291335701942444,
+   "product": "table-1",
+   "variant": "T4",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.920505017788535,
+   "ssim": 0.3877561390399933,
+   "lpips": 0.28291335701942444,
+   "product": "table-1",
+   "variant": "T5",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 18.90142866312795,
+   "ssim": 0.5984280109405518,
+   "lpips": 0.2550499737262726,
+   "product": "wardrobe-4",
+   "variant": "T0",
+   "pose_iou": 0.9667
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 17.054594630136762,
+   "ssim": 0.5747514367103577,
+   "lpips": 0.2785322070121765,
+   "product": "wardrobe-4",
+   "variant": "T2",
+   "pose_iou": 0.9667
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 27.043329160906232,
+   "ssim": 0.8854851126670837,
+   "lpips": 0.0980086699128151,
+   "product": "wardrobe-4",
+   "variant": "T3",
+   "pose_iou": 0.9667
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 26.301164362370535,
+   "ssim": 0.8535621762275696,
+   "lpips": 0.12538954615592957,
+   "product": "wardrobe-4",
+   "variant": "T4",
+   "pose_iou": 0.9667
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 27.41046205344466,
+   "ssim": 0.8510100841522217,
+   "lpips": 0.12553834915161133,
+   "product": "wardrobe-4",
+   "variant": "T5",
+   "pose_iou": 0.9667
+  },
+  {
+   "elev": 4.0,
+   "azim": 217.0,
+   "iou": 0.6440899581589958,
+   "bf": 0.27288657456379534,
+   "psnr": 24.264881854093048,
+   "ssim": 0.47821465134620667,
+   "lpips": 0.404580295085907,
+   "product": "bed-1",
+   "variant": "T1",
+   "pose_iou": 0.6984
+  },
+  {
+   "elev": 8.0,
+   "azim": 6.0,
+   "iou": 0.9176988909707804,
+   "bf": 0.6050551617398393,
+   "psnr": 13.988535878396096,
+   "ssim": 0.4400846064090729,
+   "lpips": 0.42126259207725525,
+   "product": "cabinet-1",
+   "variant": "T1",
+   "pose_iou": 0.9509
+  },
+  {
+   "elev": 15.0,
+   "azim": 138.0,
+   "iou": 0.6419294159799355,
+   "bf": 0.41771566250439274,
+   "psnr": 14.131900692585674,
+   "ssim": 0.13672153651714325,
+   "lpips": 0.3963850736618042,
+   "product": "chair-3",
+   "variant": "T1",
+   "pose_iou": 0.6439
+  },
+  {
+   "elev": 14.0,
+   "azim": 30.0,
+   "iou": 0.8873656373755049,
+   "bf": 0.4307971734256605,
+   "psnr": 19.404216255821495,
+   "ssim": 0.4993096888065338,
+   "lpips": 0.30556318163871765,
+   "product": "couch-5",
+   "variant": "T1",
+   "pose_iou": 0.9105
+  },
+  {
+   "elev": 15.0,
+   "azim": 219.0,
+   "iou": 0.8906912143393013,
+   "bf": 0.9275534116537548,
+   "psnr": 16.172749044451674,
+   "ssim": 0.5616821646690369,
+   "lpips": 0.14881981909275055,
+   "product": "desk-2",
+   "variant": "T1",
+   "pose_iou": 0.8807
+  },
+  {
+   "elev": 10,
+   "azim": 335,
+   "iou": 0.7491624180626366,
+   "bf": 0.8675012698546065,
+   "psnr": 19.310410063174274,
+   "ssim": 0.6026239991188049,
+   "lpips": 0.15885263681411743,
+   "product": "lamp-4",
+   "variant": "T1",
+   "pose_iou": 0.7988
+  },
+  {
+   "elev": 3.0,
+   "azim": 210.0,
+   "iou": 0.9791782711333917,
+   "bf": 0.9919330204934198,
+   "psnr": 18.174689790605893,
+   "ssim": 0.46906864643096924,
+   "lpips": 0.407495379447937,
+   "product": "shelf-1",
+   "variant": "T1",
+   "pose_iou": 0.9879
+  },
+  {
+   "elev": 17.0,
+   "azim": 149.0,
+   "iou": 0.7653601328443922,
+   "bf": 0.7831927320604785,
+   "psnr": 14.094791507866706,
+   "ssim": 0.31772541999816895,
+   "lpips": 0.21130141615867615,
+   "product": "stool-4",
+   "variant": "T1",
+   "pose_iou": 0.7914
+  },
+  {
+   "elev": 12.0,
+   "azim": 155.0,
+   "iou": 0.684089750127486,
+   "bf": 0.6460927985606182,
+   "psnr": 17.326194766005212,
+   "ssim": 0.32800453901290894,
+   "lpips": 0.24077242612838745,
+   "product": "table-1",
+   "variant": "T1",
+   "pose_iou": 0.7171
+  },
+  {
+   "elev": 8.0,
+   "azim": 21.0,
+   "iou": 0.9593447031349516,
+   "bf": 0.8364634473456112,
+   "psnr": 19.399585780399853,
+   "ssim": 0.6259698867797852,
+   "lpips": 0.25775426626205444,
+   "product": "wardrobe-4",
+   "variant": "T1",
+   "pose_iou": 0.9667
+  }
+ ],
+ "tex_sharp": [
+  {
+   "product": "bed-1",
+   "variant": "T0",
+   "far_side_gradient": 6.825
+  },
+  {
+   "product": "bed-1",
+   "variant": "T1",
+   "far_side_gradient": 14.674
+  },
+  {
+   "product": "bed-1",
+   "variant": "T2",
+   "far_side_gradient": 5.509
+  },
+  {
+   "product": "bed-1",
+   "variant": "T3",
+   "far_side_gradient": 6.823
+  },
+  {
+   "product": "bed-1",
+   "variant": "T4",
+   "far_side_gradient": 5.745
+  },
+  {
+   "product": "bed-1",
+   "variant": "T5",
+   "far_side_gradient": 5.745
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T0",
+   "far_side_gradient": 10.803
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T1",
+   "far_side_gradient": 27.315
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T2",
+   "far_side_gradient": 11.961
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T3",
+   "far_side_gradient": 10.798
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T4",
+   "far_side_gradient": 12.234
+  },
+  {
+   "product": "cabinet-1",
+   "variant": "T5",
+   "far_side_gradient": 12.234
+  },
+  {
+   "product": "chair-3",
+   "variant": "T0",
+   "far_side_gradient": 23.037
+  },
+  {
+   "product": "chair-3",
+   "variant": "T1",
+   "far_side_gradient": 27.963
+  },
+  {
+   "product": "chair-3",
+   "variant": "T2",
+   "far_side_gradient": 18.298
+  },
+  {
+   "product": "chair-3",
+   "variant": "T3",
+   "far_side_gradient": 23.036
+  },
+  {
+   "product": "chair-3",
+   "variant": "T4",
+   "far_side_gradient": 18.23
+  },
+  {
+   "product": "chair-3",
+   "variant": "T5",
+   "far_side_gradient": 18.23
+  },
+  {
+   "product": "couch-5",
+   "variant": "T0",
+   "far_side_gradient": 14.545
+  },
+  {
+   "product": "couch-5",
+   "variant": "T1",
+   "far_side_gradient": 14.426
+  },
+  {
+   "product": "couch-5",
+   "variant": "T2",
+   "far_side_gradient": 7.754
+  },
+  {
+   "product": "couch-5",
+   "variant": "T3",
+   "far_side_gradient": 14.557
+  },
+  {
+   "product": "couch-5",
+   "variant": "T4",
+   "far_side_gradient": 8.017
+  },
+  {
+   "product": "couch-5",
+   "variant": "T5",
+   "far_side_gradient": 8.018
+  },
+  {
+   "product": "desk-2",
+   "variant": "T0",
+   "far_side_gradient": 13.034
+  },
+  {
+   "product": "desk-2",
+   "variant": "T1",
+   "far_side_gradient": 15.14
+  },
+  {
+   "product": "desk-2",
+   "variant": "T2",
+   "far_side_gradient": 16.028
+  },
+  {
+   "product": "desk-2",
+   "variant": "T3",
+   "far_side_gradient": 32.236
+  },
+  {
+   "product": "desk-2",
+   "variant": "T4",
+   "far_side_gradient": 31.851
+  },
+  {
+   "product": "desk-2",
+   "variant": "T5",
+   "far_side_gradient": 34.868
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T0",
+   "far_side_gradient": 19.353
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T1",
+   "far_side_gradient": 17.012
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T2",
+   "far_side_gradient": 23.887
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T3",
+   "far_side_gradient": 19.353
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T4",
+   "far_side_gradient": 24.48
+  },
+  {
+   "product": "lamp-4",
+   "variant": "T5",
+   "far_side_gradient": 24.48
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T0",
+   "far_side_gradient": 8.173
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T1",
+   "far_side_gradient": 11.721
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T2",
+   "far_side_gradient": 6.284
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T3",
+   "far_side_gradient": 18.283
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T4",
+   "far_side_gradient": 18.135
+  },
+  {
+   "product": "shelf-1",
+   "variant": "T5",
+   "far_side_gradient": 20.675
+  },
+  {
+   "product": "stool-4",
+   "variant": "T0",
+   "far_side_gradient": 9.382
+  },
+  {
+   "product": "stool-4",
+   "variant": "T1",
+   "far_side_gradient": 10.675
+  },
+  {
+   "product": "stool-4",
+   "variant": "T2",
+   "far_side_gradient": 7.782
+  },
+  {
+   "product": "stool-4",
+   "variant": "T3",
+   "far_side_gradient": 9.381
+  },
+  {
+   "product": "stool-4",
+   "variant": "T4",
+   "far_side_gradient": 7.902
+  },
+  {
+   "product": "stool-4",
+   "variant": "T5",
+   "far_side_gradient": 7.902
+  },
+  {
+   "product": "table-1",
+   "variant": "T0",
+   "far_side_gradient": 17.41
+  },
+  {
+   "product": "table-1",
+   "variant": "T1",
+   "far_side_gradient": 19.049
+  },
+  {
+   "product": "table-1",
+   "variant": "T2",
+   "far_side_gradient": 10.57
+  },
+  {
+   "product": "table-1",
+   "variant": "T3",
+   "far_side_gradient": 17.41
+  },
+  {
+   "product": "table-1",
+   "variant": "T4",
+   "far_side_gradient": 10.957
+  },
+  {
+   "product": "table-1",
+   "variant": "T5",
+   "far_side_gradient": 10.957
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T0",
+   "far_side_gradient": 19.301
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T1",
+   "far_side_gradient": 9.854
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T2",
+   "far_side_gradient": 23.85
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T3",
+   "far_side_gradient": 19.205
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T4",
+   "far_side_gradient": 24.003
+  },
+  {
+   "product": "wardrobe-4",
+   "variant": "T5",
+   "far_side_gradient": 24.003
+  }
+ ],
+ "run5": {
+  "run4": {
+   "bed#1": {
+    "rrmse": 13.119538874220552,
+    "rel": [
+     1.0,
+     0.9083576104552112,
+     0.5618454735722763
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#1.glb"
+   },
+   "bed#2": {
+    "rrmse": 28.853798447248508,
+    "rel": [
+     1.0,
+     0.9995618801968289,
+     0.6235158017406601
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#2.glb"
+   },
+   "bed#3": {
+    "rrmse": 13.051466803462928,
+    "rel": [
+     1.0,
+     0.9568167924523324,
+     0.5722684996542882
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#3.glb"
+   },
+   "bed#4": {
+    "rrmse": 4.967149339476934,
+    "rel": [
+     1.0,
+     0.6554065659128646,
+     0.5312321219572744
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#4.glb"
+   },
+   "bed#5": {
+    "rrmse": 13.559832435064903,
+    "rel": [
+     1.0,
+     0.9804264241805366,
+     0.6362095601762795
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#5.glb"
+   },
+   "cabinet#1": {
+    "rrmse": 3.303911545171384,
+    "rel": [
+     1.0,
+     0.5311198552913449,
+     0.36054614686825315
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#1.glb"
+   },
+   "cabinet#2": {
+    "rrmse": 1.4934571023591956,
+    "rel": [
+     1.0,
+     0.7299908440197566,
+     0.39192046640646094
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#2.glb"
+   },
+   "cabinet#3": {
+    "rrmse": 0.8094374131788167,
+    "rel": [
+     1.0,
+     0.9796786214862492,
+     0.49730811497655814
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#3.glb"
+   },
+   "cabinet#4": {
+    "rrmse": 3.23151673196202,
+    "rel": [
+     1.0,
+     0.9998408410498448,
+     0.43479245822766943
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#4.glb"
+   },
+   "cabinet#5": {
+    "rrmse": 3.2760046863964556,
+    "rel": [
+     1.0,
+     0.9994609846014613,
+     0.5445720352024835
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#5.glb"
+   },
+   "chair#1": {
+    "rrmse": 0.8866388143761941,
+    "rel": [
+     1.0,
+     0.8420883945487943,
+     0.7167476942016022
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#1.glb"
+   },
+   "chair#2": {
+    "rrmse": 0.7697761641896337,
+    "rel": [
+     1.0,
+     0.6528783559132084,
+     0.6505166732087323
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#2.glb"
+   },
+   "chair#3": {
+    "rrmse": 6.059752332349595,
+    "rel": [
+     1.0,
+     0.6453725053435834,
+     0.6162325755778185
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#3.glb"
+   },
+   "chair#4": {
+    "rrmse": 0.2566535032251312,
+    "rel": [
+     1.0,
+     0.5984246726634412,
+     0.5914926950106758
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#4.glb"
+   },
+   "chair#5": {
+    "rrmse": 3.029583285756152,
+    "rel": [
+     1.0,
+     0.6776906520761836,
+     0.5514528751161671
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#5.glb"
+   },
+   "couch#1": {
+    "rrmse": 2.1627682827461028,
+    "rel": [
+     1.0,
+     0.5192405470801533,
+     0.47836123641064615
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#1.glb"
+   },
+   "couch#2": {
+    "rrmse": 3.762819358673677,
+    "rel": [
+     1.0,
+     0.577777463290262,
+     0.5466436189960028
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#2.glb"
+   },
+   "couch#3": {
+    "rrmse": 0.9903282607610061,
+    "rel": [
+     1.0,
+     0.5053637671402791,
+     0.46057561875825614
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#3.glb"
+   },
+   "couch#4": {
+    "rrmse": 1.1828004233958243,
+    "rel": [
+     1.0,
+     0.34205948336614345,
+     0.3120676925829379
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#4.glb"
+   },
+   "couch#5": {
+    "rrmse": 7.995900693971865,
+    "rel": [
+     1.0,
+     0.43631419749291045,
+     0.4305959098959403
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#5.glb"
+   },
+   "desk#1": {
+    "rrmse": 2.352212236898829,
+    "rel": [
+     1.0,
+     0.7249967911154083,
+     0.5149919088124968
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#1.glb"
+   },
+   "desk#2": {
+    "rrmse": 3.6669734546812305,
+    "rel": [
+     1.0,
+     0.5791977586994835,
+     0.43662093943857405
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#2.glb"
+   },
+   "desk#3": {
+    "rrmse": 1.9777243414013534,
+    "rel": [
+     1.0,
+     0.6722077997446281,
+     0.5256477494999695
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#3.glb"
+   },
+   "desk#4": {
+    "rrmse": 3.1317587871609702,
+    "rel": [
+     1.0,
+     0.551573972460818,
+     0.45176371323296644
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#4.glb"
+   },
+   "desk#5": {
+    "rrmse": 1.4096243670151938,
+    "rel": [
+     1.0,
+     0.5459272007706617,
+     0.4297846091871546
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#5.glb"
+   },
+   "lamp#1": {
+    "rrmse": 0.8120885230618814,
+    "rel": [
+     1.0,
+     0.5121947168349579,
+     0.5070096513538009
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#1.glb"
+   },
+   "lamp#2": {
+    "rrmse": 1.0585604467632774,
+    "rel": [
+     1.0,
+     0.5685018658063087,
+     0.5657295349428915
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#2.glb"
+   },
+   "lamp#3": {
+    "rrmse": 0.3808891396860562,
+    "rel": [
+     1.0,
+     0.6198521906848311,
+     0.6185534848705928
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#3.glb"
+   },
+   "lamp#4": {
+    "rrmse": 5.765051219668314,
+    "rel": [
+     1.0,
+     0.30824990834088367,
+     0.25026055063614305
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#4.glb"
+   },
+   "lamp#5": {
+    "rrmse": 1.0119734361768868,
+    "rel": [
+     1.0,
+     0.4265764790351596,
+     0.41030824814927397
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#5.glb"
+   },
+   "shelf#1": {
+    "rrmse": 4.616846685559835,
+    "rel": [
+     1.0,
+     0.41240661199318557,
+     0.1229593518463451
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#1.glb"
+   },
+   "shelf#2": {
+    "rrmse": 4.2294541682096485,
+    "rel": [
+     1.0,
+     0.40884787504226894,
+     0.22433664769661346
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#2.glb"
+   },
+   "shelf#3": {
+    "rrmse": 9.069012411770254,
+    "rel": [
+     1.0,
+     0.3161323249577396,
+     0.2371154671824125
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#3.glb"
+   },
+   "shelf#4": {
+    "rrmse": 1.8704449842168256,
+    "rel": [
+     1.0,
+     0.5062892101338208,
+     0.2111101844481628
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#4.glb"
+   },
+   "shelf#5": {
+    "rrmse": 0.9146369477099326,
+    "rel": [
+     1.0,
+     0.3807930419683676,
+     0.23576807284915802
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#5.glb"
+   },
+   "stool#1": {
+    "rrmse": 2.043634767622412,
+    "rel": [
+     1.0,
+     0.9998856112364779,
+     0.9646033923342743
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#1.glb"
+   },
+   "stool#2": {
+    "rrmse": 4.881167044090217,
+    "rel": [
+     1.0,
+     0.9306969030392541,
+     0.8081495233573929
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#2.glb"
+   },
+   "stool#3": {
+    "rrmse": 3.0490328429258717,
+    "rel": [
+     1.0,
+     0.9643814506416648,
+     0.6909459478255531
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#3.glb"
+   },
+   "stool#4": {
+    "rrmse": 9.406145418056093,
+    "rel": [
+     1.0,
+     0.5445443403266712,
+     0.5440394919598356
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#4.glb"
+   },
+   "stool#5": {
+    "rrmse": 4.8590244557101485,
+    "rel": [
+     1.0,
+     0.975003730428157,
+     0.8822411572046243
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#5.glb"
+   },
+   "table#1": {
+    "rrmse": 11.61642285068466,
+    "rel": [
+     1.0,
+     0.5546967896075662,
+     0.5491231524895931
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#1.glb"
+   },
+   "table#2": {
+    "rrmse": 2.691842813964174,
+    "rel": [
+     1.0,
+     0.4299239785991634,
+     0.3688397970205221
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#2.glb"
+   },
+   "table#3": {
+    "rrmse": 3.0368797820831213,
+    "rel": [
+     1.0,
+     0.4913807012253125,
+     0.42184664891783213
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#3.glb"
+   },
+   "table#4": {
+    "rrmse": 14.683728676422927,
+    "rel": [
+     1.0,
+     0.986365297819973,
+     0.5248919628205319
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#4.glb"
+   },
+   "table#5": {
+    "rrmse": 2.866718134935826,
+    "rel": [
+     1.0,
+     0.9996298886835647,
+     0.7932413787809881
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#5.glb"
+   },
+   "wardrobe#1": {
+    "rrmse": 5.604998728377115,
+    "rel": [
+     1.0,
+     0.6252829606888454,
+     0.3318608893323498
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#1.glb"
+   },
+   "wardrobe#2": {
+    "rrmse": 2.994212174657459,
+    "rel": [
+     1.0,
+     0.5628106411741755,
+     0.34791074062731503
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#2.glb"
+   },
+   "wardrobe#3": {
+    "rrmse": 1.9441377066732455,
+    "rel": [
+     1.0,
+     0.4750599709156347,
+     0.20605123505433412
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#3.glb"
+   },
+   "wardrobe#4": {
+    "rrmse": 0.6119199637086241,
+    "rel": [
+     1.0,
+     0.45783670006114346,
+     0.29556102517170596
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#4.glb"
+   },
+   "wardrobe#5": {
+    "rrmse": 0.7315589434789526,
+    "rel": [
+     1.0,
+     0.4441973546014902,
+     0.2714603555431141
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#5.glb"
+   }
+  },
+  "run5": {
+   "bed#1": {
+    "rrmse": 12.84457410521655,
+    "rel": [
+     1.0,
+     0.9040182335594376,
+     0.5598102358830602
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/bed__bed#1.glb"
+   },
+   "bed#2": {
+    "rrmse": 28.8085868388852,
+    "rel": [
+     1.0,
+     0.9993137283235958,
+     0.6211688389546743
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/bed__bed#2.glb"
+   },
+   "bed#3": {
+    "rrmse": 12.885715571222484,
+    "rel": [
+     1.0,
+     0.9539266087753212,
+     0.571324560175346
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/bed__bed#3.glb"
+   },
+   "bed#4": {
+    "rrmse": 5.055964014987172,
+    "rel": [
+     1.0,
+     0.6536511112545451,
+     0.5311250481101383
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/bed__bed#4.glb"
+   },
+   "bed#5": {
+    "rrmse": 13.390553173078176,
+    "rel": [
+     1.0,
+     0.9781221028128281,
+     0.6340698550629252
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/bed__bed#5.glb"
+   },
+   "cabinet#1": {
+    "rrmse": 3.642401923196542,
+    "rel": [
+     1.0,
+     0.5299233052581931,
+     0.36642912525286236
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/cabinet__cabinet#1.glb"
+   },
+   "cabinet#2": {
+    "rrmse": 1.829713556406236,
+    "rel": [
+     1.0,
+     0.7255931451901478,
+     0.3957401589112134
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/cabinet__cabinet#2.glb"
+   },
+   "cabinet#3": {
+    "rrmse": 0.6953056149151323,
+    "rel": [
+     1.0,
+     0.9853447191122944,
+     0.48816343072332025
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/cabinet__cabinet#3.glb"
+   },
+   "cabinet#4": {
+    "rrmse": 3.2104338802158288,
+    "rel": [
+     1.0,
+     0.9999210761367335,
+     0.43529575537784576
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/cabinet__cabinet#4.glb"
+   },
+   "cabinet#5": {
+    "rrmse": 3.1824291644793377,
+    "rel": [
+     1.0,
+     0.9998094205302437,
+     0.5428347527788656
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/cabinet__cabinet#5.glb"
+   },
+   "chair#1": {
+    "rrmse": 0.9690202730198555,
+    "rel": [
+     1.0,
+     0.8408940227253959,
+     0.7175685060078081
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/chair__chair#1.glb"
+   },
+   "chair#2": {
+    "rrmse": 0.7997836734945175,
+    "rel": [
+     1.0,
+     0.6516398963321467,
+     0.6507400283574454
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/chair__chair#2.glb"
+   },
+   "chair#3": {
+    "rrmse": 5.403019527314966,
+    "rel": [
+     1.0,
+     0.6280826134485803,
+     0.6180378642382106
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/chair__chair#3.glb"
+   },
+   "chair#4": {
+    "rrmse": 0.5030888982561718,
+    "rel": [
+     1.0,
+     0.6083523492266922,
+     0.5828792783369875
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/chair__chair#4.glb"
+   },
+   "chair#5": {
+    "rrmse": 3.0780279576100154,
+    "rel": [
+     1.0,
+     0.6765763650269523,
+     0.5506408424739746
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/chair__chair#5.glb"
+   },
+   "couch#1": {
+    "rrmse": 2.029908856982586,
+    "rel": [
+     1.0,
+     0.5179884485014716,
+     0.47618195229863924
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/couch__couch#1.glb"
+   },
+   "couch#2": {
+    "rrmse": 3.6721246510688843,
+    "rel": [
+     1.0,
+     0.5766368634121278,
+     0.5455617388215686
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/couch__couch#2.glb"
+   },
+   "couch#3": {
+    "rrmse": 0.8849729801114304,
+    "rel": [
+     1.0,
+     0.5031715109315705,
+     0.45953027500213967
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/couch__couch#3.glb"
+   },
+   "couch#4": {
+    "rrmse": 1.1532277698087932,
+    "rel": [
+     1.0,
+     0.34217952673151586,
+     0.31144113919180555
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/couch__couch#4.glb"
+   },
+   "couch#5": {
+    "rrmse": 1.070232930256301,
+    "rel": [
+     1.0,
+     0.5548062964148035,
+     0.5322070417115992
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/couch__couch#5.glb"
+   },
+   "desk#1": {
+    "rrmse": 2.4247089522400573,
+    "rel": [
+     1.0,
+     0.7231976765248015,
+     0.5135543625358275
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/desk__desk#1.glb"
+   },
+   "desk#2": {
+    "rrmse": 3.734570192574903,
+    "rel": [
+     1.0,
+     0.577484503505404,
+     0.435580317086898
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/desk__desk#2.glb"
+   },
+   "desk#3": {
+    "rrmse": 1.8564484122522051,
+    "rel": [
+     1.0,
+     0.670738013655451,
+     0.5238148163950025
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/desk__desk#3.glb"
+   },
+   "desk#4": {
+    "rrmse": 3.0657461267531825,
+    "rel": [
+     1.0,
+     0.5500317691231841,
+     0.4507820533009182
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/desk__desk#4.glb"
+   },
+   "desk#5": {
+    "rrmse": 1.8230156221237674,
+    "rel": [
+     1.0,
+     0.5472890270892357,
+     0.44684993547848983
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/desk__desk#5.glb"
+   },
+   "lamp#1": {
+    "rrmse": 0.6783741550624853,
+    "rel": [
+     1.0,
+     0.5101004910671288,
+     0.5060031265587086
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/lamp__lamp#1.glb"
+   },
+   "lamp#2": {
+    "rrmse": 0.9962642625639185,
+    "rel": [
+     1.0,
+     0.5680377500537751,
+     0.5645684854568486
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/lamp__lamp#2.glb"
+   },
+   "lamp#3": {
+    "rrmse": 0.5755444063716713,
+    "rel": [
+     1.0,
+     0.6225118453113646,
+     0.6206260237048427
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/lamp__lamp#3.glb"
+   },
+   "lamp#4": {
+    "rrmse": 5.757933766751607,
+    "rel": [
+     1.0,
+     0.30811664877697287,
+     0.25026427911510296
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/lamp__lamp#4.glb"
+   },
+   "lamp#5": {
+    "rrmse": 0.884103229902522,
+    "rel": [
+     1.0,
+     0.42438716223759465,
+     0.40837244126996347
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/lamp__lamp#5.glb"
+   },
+   "shelf#1": {
+    "rrmse": 4.567070528231003,
+    "rel": [
+     1.0,
+     0.41149925953403704,
+     0.1225794958210759
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/shelf__shelf#1.glb"
+   },
+   "shelf#2": {
+    "rrmse": 4.194554958815967,
+    "rel": [
+     1.0,
+     0.40819886991928606,
+     0.22401195027606613
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/shelf__shelf#2.glb"
+   },
+   "shelf#3": {
+    "rrmse": 9.025616365852272,
+    "rel": [
+     1.0,
+     0.31548427479410757,
+     0.2367267550339631
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/shelf__shelf#3.glb"
+   },
+   "shelf#4": {
+    "rrmse": 1.8127330025196846,
+    "rel": [
+     1.0,
+     0.5051364736777758,
+     0.21018557669060725
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/shelf__shelf#4.glb"
+   },
+   "shelf#5": {
+    "rrmse": 0.901468999406233,
+    "rel": [
+     1.0,
+     0.38028581898569,
+     0.23642570105501012
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/shelf__shelf#5.glb"
+   },
+   "stool#1": {
+    "rrmse": 0.5738156715174706,
+    "rel": [
+     1.0,
+     0.9999094414600308,
+     0.9900616336043315
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/stool__stool#1.glb"
+   },
+   "stool#2": {
+    "rrmse": 4.914663427675128,
+    "rel": [
+     1.0,
+     0.9217435370693351,
+     0.8468378516213309
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/stool__stool#2.glb"
+   },
+   "stool#3": {
+    "rrmse": 3.174088114868335,
+    "rel": [
+     1.0,
+     0.9565764742042457,
+     0.6886827425436298
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/stool__stool#3.glb"
+   },
+   "stool#4": {
+    "rrmse": 9.339278800721381,
+    "rel": [
+     1.0,
+     0.5454135456679041,
+     0.5414994620353247
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/stool__stool#4.glb"
+   },
+   "stool#5": {
+    "rrmse": 4.863365451693742,
+    "rel": [
+     1.0,
+     0.9747883599532304,
+     0.8821424171285219
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/stool__stool#5.glb"
+   },
+   "table#1": {
+    "rrmse": 11.759295326926091,
+    "rel": [
+     1.0,
+     0.5524298056736279,
+     0.5480079464395727
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/table__table#1.glb"
+   },
+   "table#2": {
+    "rrmse": 2.7415513786028725,
+    "rel": [
+     1.0,
+     0.42913338560297937,
+     0.3682422459055776
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/table__table#2.glb"
+   },
+   "table#3": {
+    "rrmse": 3.0448854531688543,
+    "rel": [
+     1.0,
+     0.4904324900553953,
+     0.42245201364425705
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/table__table#3.glb"
+   },
+   "table#4": {
+    "rrmse": 14.840717757435213,
+    "rel": [
+     1.0,
+     0.9836110890015639,
+     0.5221945195571494
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/table__table#4.glb"
+   },
+   "table#5": {
+    "rrmse": 2.768869119444212,
+    "rel": [
+     1.0,
+     0.9995274766752152,
+     0.7915456356353626
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/table__table#5.glb"
+   },
+   "wardrobe#1": {
+    "rrmse": 5.605172237094026,
+    "rel": [
+     1.0,
+     0.625485381652321,
+     0.3315031133079912
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/wardrobe__wardrobe#1.glb"
+   },
+   "wardrobe#2": {
+    "rrmse": 2.9537902303071712,
+    "rel": [
+     1.0,
+     0.5615577568167993,
+     0.3471536270021379
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/wardrobe__wardrobe#2.glb"
+   },
+   "wardrobe#3": {
+    "rrmse": 1.886466772732588,
+    "rel": [
+     1.0,
+     0.4738873929409341,
+     0.20727523048373475
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/wardrobe__wardrobe#3.glb"
+   },
+   "wardrobe#4": {
+    "rrmse": 0.6485446265469321,
+    "rel": [
+     1.0,
+     0.4567502288131127,
+     0.2944307623291699
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/wardrobe__wardrobe#4.glb"
+   },
+   "wardrobe#5": {
+    "rrmse": 0.6501596941348977,
+    "rel": [
+     1.0,
+     0.44245913903527206,
+     0.27138238987832103
+    ],
+    "glb": "/home/davin123/PreviewAR_project/rrmse_study/run5/glbs/wardrobe__wardrobe#5.glb"
+   }
+  },
+  "summary4": {
+   "n_ok": 50,
+   "n_fail": 0,
+   "mean_mse_absolute_in2": 974.4923924993184,
+   "rmse_absolute_in": 31.21686070858693,
+   "mean_mse_relative_ratio": 0.004634737016185356,
+   "rmse_relative_ratio": 0.06807890287148696,
+   "mean_relative_rmse_normalized": 0.04521036199027164,
+   "mean_relative_rmse_percent": 4.521036199027164
+  },
+  "summary5": {
+   "n_ok": 50,
+   "n_fail": 0,
+   "mean_mse_absolute_in2": 987.5263974812635,
+   "rmse_absolute_in": 31.42493273630452,
+   "mean_mse_relative_ratio": 0.00446682169894037,
+   "rmse_relative_ratio": 0.06683428535520052,
+   "mean_relative_rmse_normalized": 0.04343438048096333,
+   "mean_relative_rmse_percent": 4.343438048096333
+  },
+  "mean_wo_mismatch": 3.693186498581436,
+  "mean4_wo_mismatch": 3.880083997290875,
+  "n_wo_mismatch": 47
+ }
+}

@@ -1,0 +1,10 @@
+{"id": "bed#1|T6", "sec_mv": 29.7, "sec": 84.4, "peak_gb": 13.42, "views": 6, "metallic_mean": 0.046, "roughness_mean": 0.948}
+{"id": "cabinet#1|T6", "sec_mv": 35.3, "sec": 83.2, "peak_gb": 13.42, "views": 6, "metallic_mean": 0.053, "roughness_mean": 0.955}
+{"id": "chair#3|T6", "sec_mv": 35.1, "sec": 99.2, "peak_gb": 13.97, "views": 6, "metallic_mean": 0.068, "roughness_mean": 0.755}
+{"id": "couch#5|T6", "sec_mv": 27.3, "sec": 65.1, "peak_gb": 14.06, "views": 6, "metallic_mean": 0.062, "roughness_mean": 0.927}
+{"id": "desk#2|T6", "sec_mv": 25.9, "sec": 91.3, "peak_gb": 13.9, "views": 6, "metallic_mean": 0.63, "roughness_mean": 0.42}
+{"id": "lamp#4|T6", "sec_mv": 27.7, "sec": 90.9, "peak_gb": 13.96, "views": 6, "metallic_mean": 0.416, "roughness_mean": 0.5}
+{"id": "shelf#1|T6", "sec_mv": 24.8, "sec": 87.8, "peak_gb": 14.02, "views": 6, "metallic_mean": 0.05, "roughness_mean": 0.956}
+{"id": "stool#4|T6", "sec_mv": 27.7, "sec": 95.7, "peak_gb": 14.0, "views": 6, "metallic_mean": 0.033, "roughness_mean": 0.609}
+{"id": "table#1|T6", "sec_mv": 25.9, "sec": 86.0, "peak_gb": 13.89, "views": 6, "metallic_mean": 0.046, "roughness_mean": 0.773}
+{"id": "wardrobe#4|T6", "sec_mv": 30.7, "sec": 67.9, "peak_gb": 14.06, "views": 6, "metallic_mean": 0.062, "roughness_mean": 0.781}

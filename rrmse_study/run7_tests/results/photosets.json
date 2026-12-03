@@ -1,0 +1,637 @@
+{
+ "bed#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "bed#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#2.png",
+  "photos": [],
+  "source": null
+ },
+ "bed#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "bed#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#4.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "bed#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#5/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-5_ikea/image_07.jpg"
+  ],
+  "source": "scrape Nov 28 + IKEA set Apr"
+ },
+ "cabinet#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-1/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "cabinet#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-2/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "cabinet#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "cabinet#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#4.png",
+  "photos": [],
+  "source": null
+ },
+ "cabinet#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/cabinet#5/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/cabinet#5/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/cabinet#5/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/cabinet#5/images/image_04.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "chair#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "chair#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "chair#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "chair#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#4.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_09.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/chair-4/image_10.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "chair#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_06.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "couch#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "couch#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-2/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "couch#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "couch#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#4.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_09.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_10.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "couch#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_09.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-5/image_10.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "desk#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "desk#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "desk#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "desk#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#4.png",
+  "photos": [],
+  "source": null
+ },
+ "desk#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_09.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/desk-5/image_10.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "lamp#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "lamp#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "lamp#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/lamp-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "lamp#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#4.png",
+  "photos": [],
+  "source": null
+ },
+ "lamp#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "shelf#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "shelf#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "shelf#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "shelf#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#4.png",
+  "photos": [],
+  "source": null
+ },
+ "shelf#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/shelf-5/image_09.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "stool#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-1/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "stool#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-2/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "stool#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-3/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "stool#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#4.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_08.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_09.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_10.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "stool#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#5.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_06.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "table#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "table#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "table#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "table#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#4.png",
+  "photos": [],
+  "source": null
+ },
+ "table#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#5.png",
+  "photos": [],
+  "source": null
+ },
+ "wardrobe#1": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#1.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/wardrobe-1/image_08.jpg"
+  ],
+  "source": "scrape Apr 4"
+ },
+ "wardrobe#2": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#2.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "wardrobe#3": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#3.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_06.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_07.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_08.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "wardrobe#4": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#4.png",
+  "photos": [
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_01.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_02.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_03.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_04.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_05.jpg",
+   "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_06.jpg"
+  ],
+  "source": "scrape Nov 28"
+ },
+ "wardrobe#5": {
+  "current": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#5.png",
+  "photos": [],
+  "source": null
+ }
+}

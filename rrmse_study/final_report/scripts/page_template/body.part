@@ -1,0 +1,484 @@
+<div class="wrap">
+  <header>
+    <span class="label">PreviewAR · proportion study · final report · run 3's 50 products · November 2026</span>
+    <h1 id="title"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="facts" id="facts"></div>
+  </header>
+
+  <section aria-labelledby="h-runs">
+    <div class="sec-head">
+      <span class="label">1 · The runs</span>
+      <h2 id="h-runs"></h2>
+    </div>
+    <div class="prose" id="runs-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>Mean RRMSE by run, 50 products</h3>
+        <div class="legend" id="lg-runs"></div>
+        <div class="chart" id="ch-runs"></div>
+        <p class="note" id="runs-note"></p>
+        <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-runs"></div></details>
+      </div>
+      <div class="panel">
+        <h3>The change each run made, paired by product</h3>
+        <div class="legend" id="lg-steps"></div>
+        <div class="chart" id="ch-steps"></div>
+        <p class="note" id="steps-note"></p>
+        <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-steps"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cats">
+    <div class="sec-head">
+      <span class="label">2 · By category and product</span>
+      <h2 id="h-cats"></h2>
+    </div>
+    <div class="prose" id="cats-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>Mean RRMSE by category, run 3 and run 7</h3>
+        <div class="legend" id="lg-cats"></div>
+        <div class="chart" id="ch-cats"></div>
+        <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-cats"></div></details>
+      </div>
+      <div class="panel">
+        <h3>Every product, run 3 and run 7, worst first</h3>
+        <div class="legend" id="lg-prods"></div>
+        <div class="chart" id="ch-prods"></div>
+        <p class="note" id="prods-note"></p>
+        <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-prods"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-tests">
+    <div class="sec-head">
+      <span class="label">3 · Every test</span>
+      <h2 id="h-tests">Everything tested, and what it did</h2>
+    </div>
+    <div class="prose" id="tests-prose"></div>
+    <div class="panel">
+      <h3>Change in mean RRMSE from each test, against the setup it was tested on</h3>
+      <div class="legend" id="lg-tests"></div>
+      <div class="chart" id="ch-tests"></div>
+      <p class="note" id="tests-note"></p>
+      <details class="tv"><summary>Show every test as a table, with notes</summary><div class="table-wrap" id="tb-tests"></div></details>
+    </div>
+    <div class="panel">
+      <h3>Tests measured another way</h3>
+      <div class="table-wrap" id="tb-other"></div>
+      <p class="note" id="other-note"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-3d">
+    <div class="sec-head">
+      <span class="label">4 · The final meshes</span>
+      <h2 id="h-3d">Run 7's 50 meshes in 3D</h2>
+    </div>
+    <div class="prose" id="bench-prose"></div>
+    <div class="bench" id="bench">
+      <nav class="picker" id="picker" aria-label="Products"></nav>
+      <article class="detail panel" id="detail" aria-live="polite">
+        <div class="detail-head"><h3 id="d-name"></h3><span class="meta" id="d-meta"></span></div>
+        <div class="meshes one">
+          <div class="inputs">
+            <img id="d-in" alt=""><span class="figcap" id="d-in-cap"></span>
+          </div>
+          <div class="mesh"><div class="stage" id="st-a" role="img" aria-label="Run 7's textured mesh"><span class="stage-msg">Loading 3D…</span></div><span class="figcap" id="cap-a"></span></div>
+        </div>
+        <div class="tools">
+          <label><input type="checkbox" id="bbox" checked> Show bounding box</label>
+          <label><input type="checkbox" id="untex"> Hide texture</label>
+          <button type="button" id="reset">Reset view</button>
+          <span>Drag to orbit, scroll or pinch to zoom.</span>
+        </div>
+        <div class="table-wrap" id="d-table"></div>
+      </article>
+    </div>
+    <p class="note" id="bench-note"></p>
+  </section>
+
+  <section aria-labelledby="h-setup">
+    <div class="sec-head">
+      <span class="label">5 · The final setup</span>
+      <h2 id="h-setup">Run 7's settings</h2>
+    </div>
+    <div class="prose" id="setup-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>Commands</h3>
+        <pre class="cmd" id="cmd"></pre>
+        <p class="note" id="cmd-note"></p>
+      </div>
+      <div class="panel">
+        <h3>What it takes</h3>
+        <dl class="kv" id="kv"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-limits">
+    <div class="sec-head">
+      <span class="label">6 · Limitations</span>
+      <h2 id="h-limits">What this setup doesn't solve</h2>
+    </div>
+    <ul class="limits" id="limits"></ul>
+    <div class="callout">
+      <span class="label">If you take it further</span>
+      <ul class="limits" id="further"></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-files">
+    <div class="sec-head">
+      <span class="label">7 · Files</span>
+      <h2 id="h-files">Where everything is saved</h2>
+    </div>
+    <ul class="files" id="files"></ul>
+  </section>
+  <footer id="footer"></footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+<style>
+/* final report additions */
+.meshes.one { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr); }
+.inputs img.tall { aspect-ratio: 1; }
+ul.limits { margin: 0; padding-left: 20px; display: grid; gap: 10px; max-width: 84ch; }
+ul.limits b { font-weight: 600; }
+.legend .ring { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 2px solid var(--ink); box-sizing: border-box; }
+.legend .diamond { width: 9px; height: 9px; display: inline-block; transform: rotate(45deg); background: var(--muted); }
+.vd { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.vd.pipeline { color: var(--s1); }
+.vd.notused { color: var(--muted); }
+.vd.worse { color: var(--bad); }
+.vd.cant { color: var(--ink); }
+.pick .delta.flat { color: var(--muted); }
+@media (max-width: 900px) { .meshes.one { grid-template-columns: minmax(0, 1fr); } .meshes.one .inputs img { max-width: 320px; } }
+</style>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = id => document.getElementById(id);
+  const NS = "http://www.w3.org/2000/svg";
+  const pct = v => v == null ? "–" : v.toFixed(2) + "%";
+  const pts = v => v == null ? "–" : Math.abs(v) < 0.005 ? "0.00" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function txt(parent, x, y, s, attrs) { const t = el("text", Object.assign({ x, y }, attrs || {}), parent); t.textContent = s; return t; }
+  const tip = $("tip");
+  function showTip(html, ev) {
+    tip.innerHTML = html; tip.hidden = false;
+    const r = tip.getBoundingClientRect();
+    let x, y;
+    if (ev && ev.clientX != null && ev.type !== "focus") { x = ev.clientX + 14; y = ev.clientY + 14; }
+    else { const b = ev.target.getBoundingClientRect(); x = b.right + 8; y = b.top; }
+    if (x + r.width > innerWidth - 8) x = Math.max(8, x - r.width - 28);
+    if (y + r.height > innerHeight - 8) y = Math.max(8, innerHeight - r.height - 8);
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+  function hover(node, html) {
+    node.setAttribute("tabindex", "0");
+    node.addEventListener("mousemove", e => showTip(html(), e));
+    node.addEventListener("mouseleave", hideTip);
+    node.addEventListener("focus", e => showTip(html(), e));
+    node.addEventListener("blur", hideTip);
+  }
+  function mount(container, draw) {
+    let last = 0, raf = 0;
+    const go = () => { raf = 0; const w = Math.round(container.clientWidth); if (!w || w === last) return; last = w; container.innerHTML = ""; container.appendChild(draw(Math.max(280, w))); };
+    new ResizeObserver(() => { if (!raf) raf = requestAnimationFrame(go); }).observe(container);
+    go();
+  }
+  const prose = (id, arr) => { if ($(id)) $(id).innerHTML = (arr || []).map(p => `<p>${p}</p>`).join(""); };
+  function table(id, head, rows, num) {
+    const isNum = i => num ? num[i] : i > 0;
+    $(id).innerHTML = `<table><thead><tr>${head.map((h, i) => `<th class="${isNum(i) ? "" : "txt"}">${h}</th>`).join("")}</tr></thead><tbody>` +
+      rows.map(r => `<tr>${r.map((c, i) => `<td class="${isNum(i) ? "num" : "txt"}">${c === "" ? "–" : c}</td>`).join("")}</tr>`).join("") + `</tbody></table>`;
+  }
+  const cls = d => d < -0.25 ? "good" : d > 0.25 ? "bad" : "flat";
+  const T = D.text;
+
+  // ---------- header and prose
+  $("title").textContent = T.title;
+  $("lede").innerHTML = T.lede;
+  $("h-runs").textContent = T.h_runs; $("h-cats").textContent = T.h_cats;
+  $("facts").innerHTML = D.facts.map(f => `<div class="fact"><span class="label">${f.label}</span><span class="value">${f.value}</span><p>${f.note}</p></div>`).join("");
+  for (const k of ["runs", "cats", "tests", "bench", "setup"]) prose(k + "-prose", T[k]);
+  for (const k of ["runs", "steps", "prods", "tests", "other", "bench", "cmd"]) if ($(k + "-note")) $(k + "-note").innerHTML = T[k + "_note"] || "";
+  $("cmd").textContent = T.cmd;
+  $("kv").innerHTML = T.kv.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+  $("limits").innerHTML = T.limits.map(r => `<li>${r}</li>`).join("");
+  $("further").innerHTML = T.further.map(r => `<li>${r}</li>`).join("");
+  $("files").innerHTML = T.files.map(f => `<li>${f}</li>`).join("");
+  $("footer").innerHTML = T.footer.map(p => `<p>${p}</p>`).join("");
+
+  // ---------- 1a. mean RRMSE by run (two seeds)
+  $("lg-runs").innerHTML = `<span class="k"><span class="dot" style="background:var(--s1)"></span>Pipeline's seed (6007071)</span>` +
+    `<span class="k"><span class="ring" style="border-color:var(--s1)"></span>Second seed (22)</span>` +
+    `<span class="k"><span class="bar" style="background:none;border-top:2px dashed var(--muted);height:0;width:16px"></span>3%</span>`;
+  mount($("ch-runs"), W => {
+    const runs = D.runs, narrow = W < 460;
+    const top = 26, bottom = 46, left = 42, right = narrow ? 18 : 74, H = narrow ? 290 : 320, yMax = 5;
+    const colW = (W - left - right) / runs.length;
+    const x = i => left + colW * (i + 0.5);
+    const y = v => top + (H - top - bottom) * (1 - v / yMax);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Mean RRMSE by run: " + runs.map(r => `${r.label} ${pct(r.A)}` + (r.B != null ? ` and ${pct(r.B)} at the second seed` : "")).join("; ") });
+    for (let v = 0; v <= yMax; v++) {
+      el("line", { x1: left, x2: W - right, y1: y(v), y2: y(v), class: v === 0 ? "axis" : "grid" }, svg);
+      txt(svg, left - 8, y(v) + 4, v + "%", { "text-anchor": "end", class: "t-data" });
+    }
+    el("line", { x1: left, x2: W - right, y1: y(3), y2: y(3), stroke: "var(--muted)", "stroke-width": 1.25, "stroke-dasharray": "5 4" }, svg);
+    runs.forEach((r, i) => {
+      txt(svg, x(i), H - bottom + 20, r.short, { "text-anchor": "middle", class: "t-ink" });
+      if (r.sub) txt(svg, x(i), H - bottom + 35, r.sub, { "text-anchor": "middle" });
+    });
+    const line = (key, dash) => {
+      const p = runs.map((r, i) => r[key] != null ? `${x(i)},${y(r[key])}` : null).filter(Boolean);
+      el("polyline", { points: p.join(" "), fill: "none", stroke: "var(--s1)", "stroke-width": 2, "stroke-dasharray": dash, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    };
+    line("B", "5 4"); line("A", "none");
+    runs.forEach((r, i) => {
+      const g = el("g", { class: "row" }, svg);
+      el("rect", { x: x(i) - colW / 2 + 2, y: top - 18, width: colW - 4, height: H - top - bottom + 22, class: "hl", fill: "transparent", rx: 4 }, g);
+      if (r.B != null) el("circle", { cx: x(i), cy: y(r.B), r: 4.5, fill: "var(--surface)", stroke: "var(--s1)", "stroke-width": 2 }, g);
+      el("circle", { cx: x(i), cy: y(r.A), r: 5, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+      if (i < runs.length - 1 || narrow) txt(g, x(i), y(r.A) - 11, r.A.toFixed(2) + "%", { "text-anchor": "middle", class: "t-data t-ink" });
+      hover(g, () => `<b>${esc(r.label)}</b><br>${esc(r.what)}<br>Pipeline's seed <span class="num">${pct(r.A)}</span>` +
+        (r.B != null ? `, second seed <span class="num">${pct(r.B)}</span>` : "") +
+        `<br><span class="muted">Without the 3 mismatched listings: <span class="num">${pct(r.A_nm)}</span>${r.B_nm != null ? ` and <span class="num">${pct(r.B_nm)}</span>` : ""}</span>`);
+    });
+    if (!narrow) {
+      const last = runs[runs.length - 1], lx = W - right + 8;
+      let ya = y(last.A) + 4, yb = y(last.B) + 4;
+      if (yb - ya < 15) { const mid = (ya + yb) / 2; ya = mid - 7.5; yb = mid + 7.5; }
+      txt(svg, lx, ya, last.A.toFixed(2) + "%", { class: "t-data t-ink" });
+      txt(svg, lx, yb, last.B.toFixed(2) + "%", { class: "t-data" });
+    }
+    return svg;
+  });
+  table("tb-runs", ["Run", "What changed", "Pipeline's seed", "Second seed", "Without the 3 mismatches", "Second seed, without"],
+    D.runs.map(r => [esc(r.label), esc(r.what), pct(r.A), pct(r.B), pct(r.A_nm), pct(r.B_nm)]), [false, false, true, true, true, true]);
+
+  // ---------- 1b and 3. change with 95% intervals
+  const VCOL = { pipeline: "var(--s1)", notused: "var(--faint)", worse: "var(--bad)", cant: "var(--ink)" };
+  const VLAB = { pipeline: "In the pipeline", notused: "Not used", worse: "Not used: clearly worse", cant: "Lower, but can't be used" };
+  function mark(g, s, cx, cy, col, hollow) {
+    const fill = hollow ? "var(--surface)" : col, stroke = hollow ? col : "var(--surface)";
+    if (s === "B") el("path", { d: `M${cx},${cy - 6}L${cx + 6},${cy}L${cx},${cy + 6}L${cx - 6},${cy}Z`, fill, stroke, "stroke-width": 2 }, g);
+    else el("circle", { cx, cy, r: 5, fill, stroke, "stroke-width": 2 }, g);
+  }
+  function forest(id, rows, opts) {
+    mount($("ch-" + id), W => {
+      const narrow = W < (opts.narrowAt || 620);
+      const rowH = narrow ? 44 : (opts.rowH || 28), headH = 30, top = 30, left = narrow ? 18 : opts.left, right = narrow ? 18 : opts.right;
+      let H = top; rows.forEach(r => H += r.head ? headH : rowH); H += 24;
+      const all = rows.filter(r => !r.head).flatMap(r => [r.A, r.B].filter(Boolean));
+      const xMin = Math.floor(Math.min(-0.5, ...all.map(a => a.lo)) * 2) / 2, xMax = Math.ceil(Math.max(0.5, ...all.map(a => a.hi)) * 2) / 2;
+      const x = v => left + (W - left - right) * (v - xMin) / (xMax - xMin);
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria });
+      const step = ((xMax - xMin) > 4 || x(0.5) - x(0) < 36) ? 1 : 0.5;
+      for (let v = Math.ceil(xMin / step) * step; v <= xMax + 1e-9; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 8, y2: H - 20, class: Math.abs(v) < 1e-9 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 16, (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(step < 1 ? 1 : 0), { "text-anchor": "middle", class: "t-data" });
+      }
+      txt(svg, x(0) - 6, H - 4, "← lower error", { "text-anchor": "end" });
+      txt(svg, x(0) + 6, H - 4, "higher error →", { "text-anchor": "start" });
+      let yy = top;
+      rows.forEach(r => {
+        if (r.head) {
+          txt(svg, 10, yy + 20, r.head, { class: "t-ink", "font-weight": "600" });
+          yy += headH; return;
+        }
+        const y0 = yy, y = narrow ? y0 + 30 : y0 + rowH / 2;
+        const g = el("g", { class: "ci-row" }, svg);
+        el("rect", { x: 0, y: y0 + 1, width: W, height: rowH - 2, class: "hl", fill: "transparent", rx: 3 }, g);
+        if (narrow) txt(g, 10, y0 + 14, r.short, { "text-anchor": "start", class: "t-ink" });
+        else txt(g, left - 12, y + 4, r.short, { "text-anchor": "end", class: "t-ink" });
+        const col = VCOL[r.verdict] || "var(--s1)", hollow = r.verdict === "cant";
+        const marks = [["A", r.A], ["B", r.B]].filter(m => m[1]);
+        marks.forEach(([s, a]) => {
+          const yy2 = marks.length > 1 ? y + (s === "A" ? -4 : 4) : y;
+          el("line", { x1: x(a.lo), x2: x(a.hi), y1: yy2, y2: yy2, stroke: "var(--axis)", "stroke-width": 2.5, "stroke-linecap": "round" }, g);
+        });
+        marks.forEach(([s, a]) => mark(g, s, x(a.diff), marks.length > 1 ? y + (s === "A" ? -4 : 4) : y, col, hollow));
+        if (!narrow) txt(g, W - right + 12, y + 4, marks.map(([s, a]) => pts(a.diff)).join(" · "), { "text-anchor": "start", class: "t-data" });
+        hover(g, () => `<b>${esc(r.label)}</b>` + (r.verdict ? ` · ${VLAB[r.verdict]}` : "") +
+          marks.map(([s, a]) => `<br>${s === "A" ? (r.seedA || "Pipeline's seed") : "Second seed"}: <span class="num">${pct(a.mean)}</span> vs <span class="num">${pct(a.base)}</span>, change <span class="num">${pts(a.diff)}</span> <span class="num">[${pts(a.lo)}, ${pts(a.hi)}]</span>`).join("") +
+          (r.base_label ? `<br><span class="muted">Against: ${esc(r.base_label)}</span>` : "") + (r.note ? `<br><span class="muted">${esc(r.note)}</span>` : ""));
+        yy += rowH;
+      });
+      return svg;
+    });
+  }
+  $("lg-steps").innerHTML = `<span class="k"><span class="dot" style="background:var(--s1)"></span>Pipeline's seed</span>` +
+    `<span class="k"><span class="diamond" style="background:var(--s1)"></span>Second seed</span>` +
+    `<span class="k"><span class="dot" style="background:var(--faint)"></span>Seed only, nothing else changed</span>` +
+    `<span class="k"><span class="bar" style="background:var(--axis);height:3px"></span>95% interval</span>`;
+  forest("steps", D.steps, { left: 214, right: 112, rowH: 30, narrowAt: 520, aria: "The change in mean RRMSE each run made, with 95% intervals" });
+  table("tb-steps", ["Change", "Seed", "Before", "After", "Change (points)", "95% interval", "Better / worse"],
+    D.steps.filter(r => !r.head).flatMap(r => [["A", r.A], ["B", r.B]].filter(m => m[1]).map(([s, a]) =>
+      [esc(r.label), s === "A" ? "pipeline's" : "second", pct(a.base), pct(a.mean), `<span class="${cls(a.diff)}">${pts(a.diff)}</span>`, `${pts(a.lo)} to ${pts(a.hi)}`, a.better != null ? `${a.better} / ${a.worse}` : "–"])),
+    [false, false, true, true, true, true, true]);
+
+  // ---------- 2. dumbbells (a = orange run 3, b = blue run 7)
+  function dumbbell(id, rows, A, B, tipFn, opts) {
+    opts = opts || {};
+    $("lg-" + id).innerHTML = `<span class="k"><span class="dot" style="background:var(--s2)"></span>${A}</span>` +
+      `<span class="k"><span class="dot" style="background:var(--s1)"></span>${B}</span>` + (opts.extraLegend || "");
+    mount($("ch-" + id), W => {
+      const rowH = opts.rowH || 17, top = 26, left = opts.left || 92, right = 22, H = top + rows.length * rowH + 10;
+      const maxV = Math.max(...rows.map(r => Math.max(r.a, r.b ?? 0)));
+      const xMax = Math.max(5, Math.ceil(maxV / 5) * 5);
+      const x = v => left + (W - left - right) * v / xMax;
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `RRMSE, ${A} and ${B}` });
+      const step = W < 520 && xMax > 10 ? 10 : (xMax > 10 ? 5 : 1);
+      for (let v = 0; v <= xMax; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 6, y2: H - 6, class: v === 0 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 14, v + "%", { "text-anchor": "middle", class: "t-data" });
+      }
+      if (opts.ref != null) el("line", { x1: x(opts.ref), x2: x(opts.ref), y1: top - 6, y2: H - 6, stroke: "var(--muted)", "stroke-width": 1.25, "stroke-dasharray": "5 4" }, svg);
+      rows.forEach((r, i) => {
+        const y = top + i * rowH + rowH / 2;
+        const g = el("g", { class: "row" }, svg);
+        el("rect", { x: 0, y: y - rowH / 2, width: W, height: rowH, class: "hl", fill: "transparent", rx: 3 }, g);
+        txt(g, left - 10, y + 4, r.name, { "text-anchor": "end", class: "t-ink" });
+        if (r.b != null) el("line", { x1: x(Math.min(r.a, r.b)), x2: x(Math.max(r.a, r.b)), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 2, "stroke-linecap": "round" }, g);
+        el("circle", { cx: x(r.a), cy: y, r: 4.5, fill: "var(--s2)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        if (r.b != null) el("circle", { cx: x(r.b), cy: y, r: 4.5, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        hover(g, () => tipFn(r));
+      });
+      return svg;
+    });
+  }
+  const dash3 = `<span class="k"><span class="bar" style="background:none;border-top:2px dashed var(--muted);height:0;width:16px"></span>3%</span>`;
+  dumbbell("cats", D.cats.slice().sort((a, b) => b.run7A - a.run7A).map(c => ({ name: c.name, a: c.run3, b: c.run7A, c })), "Run 3 (paper)", "Run 7, pipeline's seed", r =>
+    `<b>${esc(r.c.name)}</b> · ${r.c.n} products<br>Run 3 <span class="num">${pct(r.c.run3)}</span> → run 7 <span class="num">${pct(r.c.run7A)}</span>` +
+    `<br><span class="muted">Run 7 at the second seed <span class="num">${pct(r.c.run7B)}</span></span>`, { rowH: 28, left: 84, ref: 3, extraLegend: dash3 });
+  table("tb-cats", ["Category", "Run 3", "Run 4", "Run 5", "Run 6", "Run 7", "Run 7, second seed"],
+    D.cats.map(c => [esc(c.name), pct(c.run3), pct(c.run4), pct(c.run5A), pct(c.run6A), pct(c.run7A), pct(c.run7B)]));
+  const KIND = { gemini: "Gemini's redraw of the listing photo", photo: "Listing photo (clean product shot)", drawing: "Listing's dimension drawing" };
+  dumbbell("prods", D.prods.slice().sort((a, b) => b.run7A - a.run7A).map(p => ({ name: p.name + (p.mismatch ? " *" : ""), a: p.run3, b: p.run7A, p })), "Run 3 (paper)", "Run 7, pipeline's seed", r =>
+    `<b>${esc(r.p.name)}</b><br>Run 3 <span class="num">${pct(r.p.run3)}</span> → run 7 <span class="num">${pct(r.p.run7A)}</span>` +
+    `<br><span class="muted">Run 7 at the second seed <span class="num">${pct(r.p.run7B)}</span> · input: ${KIND[r.p.kind]}</span>` +
+    (r.p.mismatch ? `<br><span class="muted">The listing's dimensions don't match its photo</span>` : ""), { rowH: 17, left: 94, ref: 3, extraLegend: dash3 });
+  table("tb-prods", ["Product", "Input", "Run 3", "Run 4", "Run 5", "Run 6", "Run 7", "Run 7, second seed"],
+    D.prods.map(p => [esc(p.name) + (p.mismatch ? " *" : ""), KIND[p.kind], pct(p.run3), pct(p.run4), pct(p.run5A), pct(p.run6A), pct(p.run7A), pct(p.run7B)]),
+    [false, false, true, true, true, true, true, true]);
+
+  // ---------- 3. every test
+  $("lg-tests").innerHTML = Object.keys(VLAB).map(k => k === "cant"
+    ? `<span class="k"><span class="ring"></span>${VLAB[k]}</span>`
+    : `<span class="k"><span class="dot" style="background:${VCOL[k]}"></span>${VLAB[k]}</span>`).join("") +
+    `<span class="k"><span class="dot" style="background:var(--muted)"></span>Pipeline's seed, or seed 11 in the early tests</span>` +
+    `<span class="k"><span class="diamond"></span>Second seed (22)</span>` +
+    `<span class="k"><span class="bar" style="background:var(--axis);height:3px"></span>95% interval</span>`;
+  const testRows = []; let grp = null;
+  D.ledger.filter(r => r.A).forEach(r => { if (r.group !== grp) { testRows.push({ head: r.group }); grp = r.group; } testRows.push(r); });
+  forest("tests", testRows, { left: 330, right: 112, rowH: 28, aria: "Change in mean RRMSE from every test, with 95% intervals" });
+  table("tb-tests", ["Stage", "Test", "Result", "Seed", "Mean", "Against", "Change", "95% interval", "Note"],
+    D.ledger.flatMap(r => {
+      const m = [["A", r.A], ["B", r.B]].filter(x => x[1]);
+      const v = `<span class="vd ${r.verdict}">${VLAB[r.verdict]}</span>`;
+      if (!m.length) return [[esc(r.group), esc(r.label), v, "–", "–", "–", "–", "–", esc(r.note)]];
+      return m.map(([s, a], i) => [i ? "" : esc(r.group), i ? "" : esc(r.label), i ? "" : v, s === "A" ? (r.seedA_short || "pipeline's") : "second", pct(a.mean),
+        `${pct(a.base)} <span class="muted">${esc(r.base_label)}</span>`, `<span class="${cls(a.diff)}">${pts(a.diff)}</span>`, `${pts(a.lo)} to ${pts(a.hi)}`, i ? "" : esc(r.note)]);
+    }), [false, false, false, false, true, false, true, true, false]);
+  table("tb-other", ["Test", "Result", "Outcome"], D.other.map(r => [esc(r.label), r.result, `<span class="vd ${r.verdict}">${VLAB[r.verdict]}</span>`]), [false, false, false]);
+
+  // ---------- 4. the 3D bench
+  const has3D = !!(window.THREE && THREE.OrbitControls);
+  const meshCache = new Map();
+  function b64(s) { const bin = atob(s); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function fetchMesh(url) {
+    if (!meshCache.has(url)) meshCache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    return meshCache.get(url);
+  }
+  function makeViewer(stage) {
+    const msg = stage.querySelector(".stage-msg");
+    if (!has3D) { msg.textContent = "3D needs WebGL and three.js, which didn't load here."; return null; }
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    stage.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 0.95));
+    const key = new THREE.DirectionalLight(0xffffff, 0.85); key.position.set(-2, 3, 2.5); scene.add(key);
+    const fill = new THREE.DirectionalLight(0xffffff, 0.3); fill.position.set(2.5, 1, -1.5); scene.add(fill);
+    const camera = new THREE.PerspectiveCamera(30, 4 / 3, 0.01, 100);
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.dampingFactor = 0.12;
+    const v = { renderer, scene, camera, controls, msg, mesh: null, box: null, center: new THREE.Vector3(), radius: 1, token: 0, stage, texMat: null, plainMat: null };
+    new ResizeObserver(() => { const w = stage.clientWidth, h = stage.clientHeight; if (w && h) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); } }).observe(stage);
+    (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+    return v;
+  }
+  function frame(v) {
+    const th = THREE.MathUtils.degToRad(-30), ph = THREE.MathUtils.degToRad(72);
+    const dist = v.radius / Math.sin(THREE.MathUtils.degToRad(v.camera.fov) / 2) * 1.05;
+    v.controls.target.copy(v.center);
+    v.camera.position.set(v.center.x + dist * Math.sin(ph) * Math.sin(th), v.center.y + dist * Math.cos(ph), v.center.z + dist * Math.sin(ph) * Math.cos(th));
+    v.camera.near = dist / 100; v.camera.far = dist * 10; v.camera.updateProjectionMatrix(); v.controls.update();
+  }
+  async function show(v, url) {
+    if (!v) return;
+    const token = ++v.token;
+    v.msg.textContent = "Loading 3D…"; v.msg.hidden = false;
+    if (v.mesh) { v.scene.remove(v.mesh); v.mesh.geometry.dispose(); if (v.texMat) { if (v.texMat.map) v.texMat.map.dispose(); v.texMat.dispose(); } if (v.plainMat) v.plainMat.dispose(); v.mesh = null; v.texMat = null; }
+    if (v.box) { v.scene.remove(v.box); v.box = null; }
+    try {
+      const m = await fetchMesh(url);
+      const tex = m.tex ? await new Promise((res, rej) => new THREE.TextureLoader().load(m.tex, res, undefined, rej)) : null;
+      if (token !== v.token) return;
+      const q = new Uint16Array(b64(m.pos.b64).buffer), lo = m.pos.min, hi = m.pos.max;
+      const pos = new Float32Array(q.length);
+      for (let i = 0; i < q.length; i++) { const c = i % 3; pos[i] = lo[c] + (hi[c] - lo[c]) * q[i] / 65535; }
+      const n8 = new Int8Array(b64(m.nrm).buffer), nrm = new Float32Array(n8.length);
+      for (let i = 0; i < n8.length; i++) nrm[i] = n8[i] / 127;
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      g.setAttribute("normal", new THREE.BufferAttribute(nrm, 3));
+      if (m.uv) { const u16 = new Uint16Array(b64(m.uv).buffer), uv = new Float32Array(u16.length); for (let i = 0; i < u16.length; i++) uv[i] = u16[i] / 65535; g.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); }
+      const ib = b64(m.idx).buffer;
+      g.setIndex(new THREE.BufferAttribute(m.idx32 ? new Uint32Array(ib) : new Uint16Array(ib), 1));
+      v.plainMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x8c959f).convertSRGBToLinear(), roughness: 0.9, metalness: 0 });
+      if (tex) { tex.flipY = false; tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 4; v.texMat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85, metalness: 0 }); }
+      v.mesh = new THREE.Mesh(g, (v.texMat && !$("untex").checked) ? v.texMat : v.plainMat);
+      v.scene.add(v.mesh);
+      g.computeBoundingBox(); g.computeBoundingSphere();
+      g.boundingBox.getCenter(v.center); v.radius = g.boundingSphere.radius;
+      const bh = new THREE.Box3Helper(g.boundingBox, 0x8a939d); bh.material.transparent = true; bh.material.opacity = $("bbox").checked ? 0.7 : 0; v.box = bh; v.scene.add(bh);
+      v.msg.hidden = true;
+      frame(v);
+    } catch (e) {
+      if (token === v.token) { v.msg.textContent = "This mesh couldn't be loaded."; v.msg.hidden = false; }
+    }
+  }
+  const va = makeViewer($("st-a"));
+  $("reset").addEventListener("click", () => { if (va && va.mesh) frame(va); });
+  $("bbox").addEventListener("change", e => { if (va && va.box) va.box.material.opacity = e.target.checked ? 0.7 : 0; });
+  $("untex").addEventListener("change", e => { if (va && va.mesh) va.mesh.material = (va.texMat && !e.target.checked) ? va.texMat : va.plainMat; });
+  const items = D.items;
+  $("picker").innerHTML = items.map(p => `<button type="button" class="pick" data-slug="${p.slug}" aria-pressed="false"><span class="name">${esc(p.name)}${p.mismatch ? " *" : ""}</span>` +
+    `<span class="delta ${p.run7A < 3 ? "good" : p.run7A >= 5 ? "bad" : "flat"}">${pct(p.run7A)}</span><span class="sub">run 3 ${pct(p.run3)} · seed 22 ${pct(p.run7B)}</span></button>`).join("");
+  function select(slug) {
+    const p = items.find(i => i.slug === slug); if (!p) return;
+    $("picker").querySelectorAll(".pick").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.slug === slug)));
+    $("d-name").textContent = p.name;
+    $("d-meta").textContent = `listing ${p.listing.join(" × ")} in` + (p.mismatch ? " · listing doesn't match its photo" : "");
+    $("d-in").src = p.input; $("d-in").alt = `${p.name}, run 7's input image`;
+    $("d-in-cap").textContent = "Run 7's input: " + KIND[p.kind].toLowerCase().replace("gemini", "Gemini");
+    $("cap-a").innerHTML = `<span class="tag r6">Run 7</span><span class="num">RRMSE ${pct(p.run7A)}</span> <span class="muted">· Hunyuan3D-2.1 shape, textured, as the pipeline wrote it</span>`;
+    const row = (label, rel, err) => `<tr><td>${label}</td>${rel.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}<td class="num">${err}</td></tr>`;
+    $("d-table").innerHTML = `<table><thead><tr><th>Bounding box, longest = 1</th><th>Longest</th><th>Middle</th><th>Shortest</th><th>RRMSE</th></tr></thead><tbody>` +
+      row("Listing", p.truth_rel, "–") + row("Run 7 mesh", p.rel7, pct(p.run7A)) + `</tbody></table>`;
+    show(va, p.mesh);
+  }
+  $("picker").addEventListener("click", e => { const b = e.target.closest(".pick"); if (b) select(b.dataset.slug); });
+  select(D.start || items[0].slug);
+})();
+</script>

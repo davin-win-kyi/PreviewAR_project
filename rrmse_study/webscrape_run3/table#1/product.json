@@ -1,0 +1,43 @@
+{
+  "name": "table#1",
+  "url": "https://www.amazon.com/dp/B0G2QJ1GMS",
+  "object_type": "table",
+  "site": "amazon",
+  "page_title": "Amazon.com: Votred Solid Wood Desk with Drawer, Wooden Home Office Desk for Work, Student Computer Desk for Small Spaces, Gaming Study PC Desk for Bedroom, Easy to Assemble (Teak Color 39 inch) : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:20:58",
+  "runtime_seconds": 6.62,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/61vuBPQTbzL._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41W4U8TrN3L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41WS6JMCzTL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41jNZj2x74L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41a6q2-kijL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41F7c-aBycL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41A3j1SytNL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71R3Jcpcb-L.SS125_PKplay-button-mb-image-grid-small_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_08.jpg"
+    }
+  ]
+}

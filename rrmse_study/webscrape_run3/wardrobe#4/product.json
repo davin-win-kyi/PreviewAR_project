@@ -1,0 +1,35 @@
+{
+  "name": "wardrobe#4",
+  "url": "https://www.ikea.com/us/en/p/sundvik-wardrobe-white-90576700/",
+  "object_type": "wardrobe",
+  "site": "ikea",
+  "page_title": "SUNDVIK wardrobe, white, 311/2x195/8x673/8\" - IKEA",
+  "scraped_at": "2026-11-28T12:24:57",
+  "runtime_seconds": 4.82,
+  "images": [
+    {
+      "url": "https://www.ikea.com/us/en/images/products/sundvik-wardrobe-white__0626568_pe692872_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_01.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/sundvik-wardrobe-white__0917896_ph168402_s5.jpg?f=s",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_02.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/gullaberg-wardrobe-white__1384133_pe962851_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_03.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/smagoera-wardrobe-white__0772938_pe756155_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_04.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/sundvik-childrens-table-blue__1541854_pe1018209_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_05.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/sundvik-childrens-chair-blue__1541852_pe1018208_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_06.jpg"
+    }
+  ]
+}

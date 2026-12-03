@@ -1,0 +1,35 @@
+{
+  "name": "chair#5",
+  "url": "https://www.ikea.com/us/en/p/vihals-chair-green-tibbleby-gray-green-90595124/",
+  "object_type": "chair",
+  "site": "ikea",
+  "page_title": "VIHALS chair, green/Tibbleby gray-green - IKEA",
+  "scraped_at": "2026-11-28T12:24:33",
+  "runtime_seconds": 4.53,
+  "images": [
+    {
+      "url": "https://www.ikea.com/us/en/images/products/vihals-chair-green-tibbleby-gray-green__1370483_pe958737_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_01.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/vihals-chair-green-tibbleby-gray-green__1414852_pe974931_s5.jpg?f=s",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_02.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/teodores-chair-white__1082707_pe858787_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_03.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/sandsberg-chair-black__1390732_pe965553_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_04.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/vihals-sideboard-white__1035578_pe838113_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_05.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/vihals-bed-frame-with-2-storage-boxes-white-luroey__1450938_pe990508_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_06.jpg"
+    }
+  ]
+}

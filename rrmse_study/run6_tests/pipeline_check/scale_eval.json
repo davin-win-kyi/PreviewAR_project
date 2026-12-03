@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "n_ok": 2,
+    "n_fail": 0,
+    "mean_mse_absolute_in2": 65.59621990663946,
+    "rmse_absolute_in": 8.099149332284192,
+    "mean_mse_relative_ratio": 0.0030035511224399732,
+    "rmse_relative_ratio": 0.05480466332749407,
+    "mean_relative_rmse_normalized": 0.05477308052496036,
+    "mean_relative_rmse_percent": 5.477308052496036
+  },
+  "items": {
+    "bed#5": {
+      "name": "bed#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r6/smoke_out/glbs/bed__bed#5.glb",
+      "glb_absolute": {
+        "a": 78.5701387510525,
+        "b": 53.34883693634995,
+        "c": 39.0690001915759
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6789963437048825,
+        "c": 0.4972499834239194
+      },
+      "actual_absolute": {
+        "a": 83.125,
+        "b": 63.375,
+        "c": 45.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.762406015037594,
+        "c": 0.5488721804511278
+      },
+      "metrics": {
+        "mse_absolute_in2": 54.75061342137368,
+        "rmse_absolute_in": 7.399365744533357,
+        "mse_relative_ratio": 0.00320734149924896,
+        "rmse_relative_ratio": 0.05663339561821241,
+        "relative_rmse_normalized": 0.05663339561821241,
+        "relative_rmse_percent": 5.663339561821241
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 83.125,
+          "b": 63.375,
+          "c": 45.625
+        },
+        "raw_glb_dims_in": {
+          "a": 78.5701387510525,
+          "b": 53.34883693634995,
+          "c": 39.0690001915759
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#3": {
+      "name": "couch#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r6/smoke_out/glbs/couch__couch#3.glb",
+      "glb_absolute": {
+        "a": 56.178128625464254,
+        "b": 25.995767961336874,
+        "c": 21.153345821410653
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.462738232785376,
+        "c": 0.37654059220161223
+      },
+      "actual_absolute": {
+        "a": 66.1,
+        "b": 32.3,
+        "c": 30.7
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.4886535552193646,
+        "c": 0.4644478063540091
+      },
+      "metrics": {
+        "mse_absolute_in2": 76.44182639190525,
+        "rmse_absolute_in": 8.743101645978117,
+        "mse_relative_ratio": 0.0027997607456309863,
+        "rmse_relative_ratio": 0.052912765431708315,
+        "relative_rmse_normalized": 0.052912765431708315,
+        "relative_rmse_percent": 5.291276543170832
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 32.3,
+          "b": 66.1,
+          "c": 30.7
+        },
+        "raw_glb_dims_in": {
+          "a": 56.178128625464254,
+          "b": 25.995767961336874,
+          "c": 21.153345821410653
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    }
+  }
+}

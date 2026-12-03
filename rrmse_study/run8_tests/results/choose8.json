@@ -1,0 +1,181 @@
+{
+ "run7": {
+  "6007071": 3.321898979571872,
+  "22": 3.154547165369495
+ },
+ "second_view_better": {
+  "6007071": 18,
+  "22": 17
+ },
+ "rows": [
+  {
+   "label": "Run 7 or second view, with the listing's dimensions (hindsight)",
+   "candidates": [
+    "run7_6007071",
+    "gmv_6007071"
+   ],
+   "how": "hindsight",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 2.906833982862202,
+   "base": 3.321898979571872,
+   "diff": -0.4150649967096705,
+   "lo": -0.6882772844166327,
+   "hi": -0.19184552507490968,
+   "picks_better": 50,
+   "n": 50
+  },
+  {
+   "label": "Run 7 or second view, with the listing's dimensions (hindsight)",
+   "candidates": [
+    "run7_22",
+    "gmv_22"
+   ],
+   "how": "hindsight",
+   "baseline": [
+    "run7_22"
+   ],
+   "mean": 2.757993118638422,
+   "base": 3.154547165369495,
+   "diff": -0.39655404673107286,
+   "lo": -0.6425427176442523,
+   "hi": -0.18758056351835922,
+   "picks_better": 50,
+   "n": 50
+  },
+  {
+   "label": "Run 7's two seeds, with the listing's dimensions (hindsight)",
+   "candidates": [
+    "run7_6007071",
+    "run7_22"
+   ],
+   "how": "hindsight",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 2.9809557485649134,
+   "base": 3.321898979571872,
+   "diff": -0.3409432310069589,
+   "lo": -0.5395244229520924,
+   "hi": -0.1935406441199434,
+   "picks_better": 50,
+   "n": 50
+  },
+  {
+   "label": "All four meshes, with the listing's dimensions (hindsight)",
+   "candidates": [
+    "run7_6007071",
+    "run7_22",
+    "gmv_6007071",
+    "gmv_22"
+   ],
+   "how": "hindsight",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 2.617304031386081,
+   "base": 3.321898979571872,
+   "diff": -0.7045949481857915,
+   "lo": -1.0071755301610803,
+   "hi": -0.44829919529709916,
+   "picks_better": 50,
+   "n": 50
+  },
+  {
+   "label": "Run 7 or second view, closer to the category's typical proportions",
+   "candidates": [
+    "run7_6007071",
+    "gmv_6007071"
+   ],
+   "how": "category",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 4.140868331453647,
+   "base": 3.321898979571872,
+   "diff": 0.8189693518817741,
+   "lo": 0.08892426625205653,
+   "hi": 1.7253296263613254,
+   "picks_better": 25,
+   "n": 50
+  },
+  {
+   "label": "Run 7 or second view, closer to the category's typical proportions",
+   "candidates": [
+    "run7_22",
+    "gmv_22"
+   ],
+   "how": "category",
+   "baseline": [
+    "run7_22"
+   ],
+   "mean": 4.04309553505927,
+   "base": 3.154547165369495,
+   "diff": 0.8885483696897752,
+   "lo": 0.16162470997315526,
+   "hi": 1.772256260656288,
+   "picks_better": 27,
+   "n": 50
+  },
+  {
+   "label": "Run 7's two seeds, closer to the category's typical proportions",
+   "candidates": [
+    "run7_6007071",
+    "run7_22"
+   ],
+   "how": "category",
+   "baseline": [
+    "run7_6007071",
+    "run7_22"
+   ],
+   "mean": 3.130006073400527,
+   "base": 3.2382230724706833,
+   "diff": -0.10821699907015708,
+   "lo": -0.23796959621356406,
+   "hi": 0.0005587632529429642,
+   "picks_better": 27,
+   "n": 50
+  },
+  {
+   "label": "Run 7's two seeds or second view, most agreement",
+   "candidates": [
+    "run7_6007071",
+    "run7_22",
+    "gmv_6007071"
+   ],
+   "how": "medoid",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 3.1730424316505665,
+   "base": 3.321898979571872,
+   "diff": -0.14885654792130543,
+   "lo": -0.359581370640363,
+   "hi": 0.01143617280758433,
+   "picks_better": 14,
+   "n": 50
+  },
+  {
+   "label": "All four meshes, most agreement",
+   "candidates": [
+    "run7_6007071",
+    "run7_22",
+    "gmv_6007071",
+    "gmv_22"
+   ],
+   "how": "medoid",
+   "baseline": [
+    "run7_6007071"
+   ],
+   "mean": 4.3821569879274085,
+   "base": 3.321898979571872,
+   "diff": 1.0602580083555362,
+   "lo": 0.17702346947147085,
+   "hi": 2.117226827234381,
+   "picks_better": 8,
+   "n": 50
+  }
+ ],
+ "category_alone": 9.830015835092365
+}

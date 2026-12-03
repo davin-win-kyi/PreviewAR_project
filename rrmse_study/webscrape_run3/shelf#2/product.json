@@ -1,0 +1,43 @@
+{
+  "name": "shelf#2",
+  "url": "https://www.amazon.com/dp/B09WKN7477",
+  "object_type": "shelf",
+  "site": "amazon",
+  "page_title": "Amazon.com: FOTOSOK 6-Tier Bamboo Shelf with Adjustable Shelves, Bamboo Kitchen Cabinet | Tall Bamboo Bookshelf and Plant Shelf with 250-lb Shelf Capacity for Laundry Bathroom Kitchen Pantry Home Office : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:23:26",
+  "runtime_seconds": 7.94,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/71a56Ca1V0L._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41SubAcCHTL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51QTV51-UBL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41YxYzzxv1L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51t5fPKAAiL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51HVhuZvFOL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51rANCIm6iL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/91eW-G0Gg-L.SS125_PKplay-button-mb-image-grid-small_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_08.jpg"
+    }
+  ]
+}

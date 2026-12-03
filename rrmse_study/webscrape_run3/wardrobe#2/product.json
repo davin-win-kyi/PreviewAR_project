@@ -1,0 +1,43 @@
+{
+  "name": "wardrobe#2",
+  "url": "https://www.amazon.com/dp/B0DWXBL7FC",
+  "object_type": "wardrobe",
+  "site": "amazon",
+  "page_title": "Amazon.com: SICOTAS Rattan Armoire Wardrobe Closet : 71 inch Wardrobe with Drawers | Farmhouse Boho Storage Cabinet with Hanging Rod, Large-Capacity Deep Armoire Clothes Organizer for Bedroom, Cloak Room : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:23:45",
+  "runtime_seconds": 7.34,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/81aqmsHRY7L._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/416LkFFRZVL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41VDssUdjkL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41PcPFbT2YL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/5102oCRke8L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41izkGTuAOL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41u93KNd0JL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51p6tv7aL0L.SS125_PKplay-button-mb-image-grid-small_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#2/images/image_08.jpg"
+    }
+  ]
+}

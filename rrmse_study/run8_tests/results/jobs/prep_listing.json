@@ -1,0 +1,22 @@
+[
+ {
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/listing_crops/chair-2_front_w.png",
+  "dst": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-2_front.png",
+  "drawing": true
+ },
+ {
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/listing_crops/chair-2_side_w.png",
+  "dst": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-2_side.png",
+  "drawing": true
+ },
+ {
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/listing_crops/chair-3_front.png",
+  "dst": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-3_front.png",
+  "drawing": true
+ },
+ {
+  "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/listing_crops/chair-3_side.png",
+  "dst": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_listing/chair-3_side.png",
+  "drawing": true
+ }
+]

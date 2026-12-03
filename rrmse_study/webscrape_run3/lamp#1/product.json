@@ -1,0 +1,43 @@
+{
+  "name": "lamp#1",
+  "url": "https://www.amazon.com/dp/B0DZD1X83N",
+  "object_type": "lamp",
+  "site": "amazon",
+  "page_title": "Fenmzee 9\" Small Table Lamp for Bedroom - Inline Control with 3000K Bulb | Cream Shade and Wood Base | 680 Lumens | Easy Assembly | Minimalist Design | E26 | for Kitchen | for Kids Room - Amazon.com",
+  "scraped_at": "2026-11-28T12:22:55",
+  "runtime_seconds": 6.92,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/71HckKKPVML._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41erlFuMWuL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41v0kxn43RL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/415DCbE4gWL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41dTAwFE2gL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51yKhNyMgkL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41BFiy8jwsL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/B1A1L21JNDL._SX35_SY46._CR0,0,35,46_BG85,85,85_BR-120_PKdp-play-icon-overlay__.png",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#1/images/image_08.jpg"
+    }
+  ]
+}

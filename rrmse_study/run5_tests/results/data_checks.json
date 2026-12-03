@@ -1,0 +1,20 @@
+[
+ {"name": "bed#2", "listing": "77.5 × 39.8 × 39.3 in (twin width)",
+  "issue": "A bed about as wide as it is long.",
+  "evidence": "Hunyuan's mesh matches the photo's outline better (IoU 0.93) than a box with the listing's proportions does (0.89). The listing may give a smaller size than the one photographed. Likely mismatch."},
+ {"name": "lamp#4", "listing": "13 × 13 × 60.5 in",
+  "issue": "A swing arm that reaches past the 13 in base and shade.",
+  "evidence": "Outline match 0.78 for the mesh vs 0.68 for the listing's proportions. The listing seems to measure the base or shade, not the arm's reach. Likely mismatch."},
+ {"name": "shelf#3", "listing": "6 × 8 × 42 in",
+  "issue": "Four square cubbies, which make it roughly 10–13 in wide.",
+  "evidence": "Outline match 0.96 for the mesh vs 0.85 for the listing's proportions. Likely mismatch."},
+ {"name": "chair#3", "listing": "22.8 × 22.2 × 40.4 in",
+  "issue": "An office chair whose five-wheel base looks wider than 22 in.",
+  "evidence": "Your April scrape of the same listing gave 17 × 22 × 40 in, so the listing's numbers changed between scrapes. Both look like seat and back sizes. Possible mismatch."},
+ {"name": "stool#4", "listing": "11.8 × 11.8 × 27.5 in",
+  "issue": "Not a mismatch (the earlier report said it was).",
+  "evidence": "The listing's own drawing labels 11.8 in between the legs at the floor, and its 45° view agrees with that. Hunyuan makes the leg spread about a third too wide, from both the drawing and Gemini's image."},
+ {"name": "table#4", "listing": "19.25 tall × 19 × 15 in",
+  "issue": "Not a mismatch.",
+  "evidence": "The photo is square-on, so the 15 in depth is hidden; Hunyuan guessed about 10 in. A hidden-depth error, not a listing problem."}
+]

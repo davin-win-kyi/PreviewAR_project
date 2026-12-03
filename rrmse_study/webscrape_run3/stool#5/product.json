@@ -1,0 +1,35 @@
+{
+  "name": "stool#5",
+  "url": "https://www.ikea.com/us/en/p/grejsimojs-childrens-stool-wood-orange-60598973/",
+  "object_type": "stool",
+  "site": "ikea",
+  "page_title": "GREJSIMOJS children's stool, wood/orange - IKEA",
+  "scraped_at": "2026-11-28T12:24:49",
+  "runtime_seconds": 4.78,
+  "images": [
+    {
+      "url": "https://www.ikea.com/us/en/images/products/grejsimojs-childrens-stool-wood-orange__1474384_pe998042_s5.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_01.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/grejsimojs-childrens-stool-wood-orange__1474359_pe998024_s5.jpg?f=s",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_02.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/grejsimojs-childrens-table-wood-orange__1474385_pe998043_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_03.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/flisat-childrens-stool-pine__1377351_pe960901_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_04.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/grejsimojs-floor-cushion-set-of-3-stackable-multicolor__1430964_pe982193_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_05.jpg"
+    },
+    {
+      "url": "https://www.ikea.com/us/en/images/products/grejsimojs-led-decorative-light-floor-giraffe-yellow-battery-operated__1453074_pe991272_s5.jpg?f=xxs",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_06.jpg"
+    }
+  ]
+}

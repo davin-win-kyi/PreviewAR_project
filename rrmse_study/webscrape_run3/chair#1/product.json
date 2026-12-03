@@ -1,0 +1,43 @@
+{
+  "name": "chair#1",
+  "url": "https://www.amazon.com/dp/B0CPJ5HD19",
+  "object_type": "chair",
+  "site": "amazon",
+  "page_title": "Amazon.com: GOFLAME Accent Chair, Mid-Century Modern Armchair with Solid Wood Legs, Soft Cushioned Seat, Upholstered Linen Fabric Leisure Chair for Living Room, Bedroom, Guest Room, Office, Beige : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:22:04",
+  "runtime_seconds": 21.83,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/61EbpwG-xNL._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/313QtN+xUWL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51dAQVkKoyL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41HOkw72WCL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41B4dkQBSZL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51POM+Pa6PL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/411ozhWjpIL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41jrMmWNS3L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_08.jpg"
+    }
+  ]
+}

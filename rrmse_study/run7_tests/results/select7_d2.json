@@ -1,0 +1,712 @@
+{
+ "bed#1": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "raised three-quarter drawing of the bare frame; current input is Gemini's eye-level redraw with a footboard the bed doesn't have",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#1.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/bed-1_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0565,
+   "dropped_pieces_share": 0.0493,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "bed#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#2.png"
+   }
+  }
+ },
+ "bed#3": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "raised three-quarter drawing of the bare frame; current input is Gemini's redraw from a similar angle",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#3.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/bed-3_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/bed-3/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0773,
+   "dropped_pieces_share": 0.0563,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "bed#4": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "raised three-quarter drawing of the bare frame; current input is Gemini's near-eye-level redraw with a footboard the bed doesn't have",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#4.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/bed-4_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#4/images/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0665,
+   "dropped_pieces_share": 0.0611,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "bed#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a room photo with bedding (the clean shot has a drawer pulled out, the line drawing shows the drawers out): needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#5.png"
+   }
+  }
+ },
+ "cabinet#1": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#1.png"
+   }
+  }
+ },
+ "cabinet#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#2.png"
+   }
+  }
+ },
+ "cabinet#3": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "raised three-quarter drawing; current input is a near-front listing photo",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#3.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/cabinet-3_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/cabinet-3/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0227,
+   "dropped_pieces_share": 0.2936,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "cabinet#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#4.png"
+   }
+  }
+ },
+ "cabinet#5": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#5.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/cabinet-5/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/cabinet#5/images/image_01.jpg"
+   }
+  }
+ },
+ "chair#1": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean three-quarter shot instead of Gemini's redraw",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#1.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/chair-1/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#1/images/image_01.jpg"
+   }
+  }
+ },
+ "chair#2": {
+  "pick": "5",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean three-quarter shot instead of Gemini's redraw",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#2.png"
+   },
+   "5": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/chair-2/05.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#2/images/image_05.jpg"
+   }
+  }
+ },
+ "chair#3": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#3.png"
+   }
+  }
+ },
+ "chair#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#4.png"
+   }
+  }
+ },
+ "chair#5": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#5.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/chair-5/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/chair#5/images/image_01.jpg"
+   }
+  }
+ },
+ "couch#1": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "raised three-quarter drawing; current input is Gemini's eye-level redraw",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#1.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/couch-1_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-1/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.039,
+   "dropped_pieces_share": 0.091,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "couch#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a room photo (the angled ones have people on the couch): needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#2.png"
+   }
+  }
+ },
+ "couch#3": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a room photo with cushions: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#3.png"
+   }
+  }
+ },
+ "couch#4": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean three-quarter shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#4.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/couch-4/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/couch-4/image_01.jpg"
+   }
+  }
+ },
+ "couch#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#5.png"
+   }
+  }
+ },
+ "desk#1": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a drawing whose labels reach the frame edge: stage 1 would send it to Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#1.png"
+   }
+  }
+ },
+ "desk#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a drawing whose labels reach the frame edge: stage 1 would send it to Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#2.png"
+   }
+  }
+ },
+ "desk#3": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "raised three-quarter drawing; current input is Gemini's redraw from a similar angle",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#3.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/desk-3_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#3/images/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0811,
+   "dropped_pieces_share": 0.0,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "desk#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#4.png"
+   }
+  }
+ },
+ "desk#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#5.png"
+   }
+  }
+ },
+ "lamp#1": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photo on a plain background: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#1.png"
+   }
+  }
+ },
+ "lamp#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a room photo: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#2.png"
+   }
+  }
+ },
+ "lamp#3": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is a studio shot on grey: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#3.png"
+   }
+  }
+ },
+ "lamp#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#4.png"
+   }
+  }
+ },
+ "lamp#5": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#5.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/lamp-5/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/lamp#5/images/image_01.jpg"
+   }
+  }
+ },
+ "shelf#1": {
+  "pick": "4",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "the listing drawing Gemini's redraw came from (person silhouette and labels dropped)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#1.png"
+   },
+   "4": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/shelf-1_04.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_04.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0181,
+   "dropped_pieces_share": 0.2409,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "shelf#2": {
+  "pick": "4",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "the listing drawing Gemini's redraw came from (person silhouette and labels dropped)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#2.png"
+   },
+   "4": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/shelf-2_04.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#2/images/image_04.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0447,
+   "dropped_pieces_share": 0.3575,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "shelf#3": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean three-quarter shot instead of Gemini's redraw",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#3.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/shelf-3/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#3/images/image_01.jpg"
+   }
+  }
+ },
+ "shelf#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#4.png"
+   }
+  }
+ },
+ "shelf#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#5.png"
+   }
+  }
+ },
+ "stool#1": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#1.png"
+   }
+  }
+ },
+ "stool#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#2.png"
+   }
+  }
+ },
+ "stool#3": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the rule's pick is the listing photo already in use",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#3.png"
+   }
+  }
+ },
+ "stool#4": {
+  "pick": "2",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "three-quarter drawing; current input is Gemini's redraw from a similar angle",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#4.png"
+   },
+   "2": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/stool-4_02.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/run5_tests/listing_photos/stool-4/image_02.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0,
+   "dropped_pieces_share": 0.0,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "stool#5": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#5.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/stool-5/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/stool#5/images/image_01.jpg"
+   }
+  }
+ },
+ "table#1": {
+  "pick": "4",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "drawing of the bare desk from slightly above a front corner; current input is Gemini's redraw, much longer for its height than the listing photos",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#1.png"
+   },
+   "4": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/table-1_04.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#1/images/image_04.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0455,
+   "dropped_pieces_share": 0.0,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "table#2": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "same",
+  "reason": "raised three-quarter drawing; current input is Gemini's redraw from a similar angle",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#2.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/table-2_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#2/images/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.1118,
+   "dropped_pieces_share": 0.108,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "table#3": {
+  "pick": "3",
+  "kind": "drawing",
+  "depth": "more",
+  "reason": "raised three-quarter drawing; current input is Gemini's redraw from lower",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#3.png"
+   },
+   "3": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep_d2/table-3_03.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/table#3/images/image_03.jpg"
+   }
+  },
+  "prep": {
+   "strokes_erased_share": 0.0263,
+   "dropped_pieces_share": 0.0,
+   "touches_edge": [],
+   "mask_source": "sam"
+  }
+ },
+ "table#4": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#4.png"
+   }
+  }
+ },
+ "table#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#5.png"
+   }
+  }
+ },
+ "wardrobe#1": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the drawings show the doors open; the rule's pick is a room photo: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#1.png"
+   }
+  }
+ },
+ "wardrobe#2": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "the drawings show the doors open; the rule's pick is a room photo: needs Gemini",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#2.png"
+   }
+  }
+ },
+ "wardrobe#3": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "more",
+  "reason": "the listing's clean shot, a little more to the side than Gemini's near-front redraw",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#3.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/wardrobe-3/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#3/images/image_01.jpg"
+   }
+  }
+ },
+ "wardrobe#4": {
+  "pick": "1",
+  "kind": "photo",
+  "depth": "same",
+  "reason": "the listing's clean shot that Gemini's redraw came from",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#4.png"
+   },
+   "1": {
+    "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r7/prep/wardrobe-4/01.png",
+    "src": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/wardrobe#4/images/image_01.jpg"
+   }
+  }
+ },
+ "wardrobe#5": {
+  "pick": "C",
+  "kind": null,
+  "depth": null,
+  "reason": "no photos (eBay blocked the scraper)",
+  "cands": {
+   "C": {
+    "png": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#5.png"
+   }
+  }
+ }
+}

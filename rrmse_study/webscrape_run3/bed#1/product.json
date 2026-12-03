@@ -1,0 +1,43 @@
+{
+  "name": "bed#1",
+  "url": "https://www.amazon.com/dp/B0DKND9NVW",
+  "object_type": "bed",
+  "site": "amazon",
+  "page_title": "Amazon.com: MORDEER Full Bed Frame, Mid Century Platform Bed Frame with Ladder Headboard, Malaysian Oak Bedframe with Solid Wood Foundation, Noise-Free, Easy Installation, Full Size, Antique Espresso : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:20:28",
+  "runtime_seconds": 7.5,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/81vQtRn8VeL._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41mNkv1wzNL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41SZZAIAJhL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41B-8uTeBeL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41F+W+f2E2L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51-kLDfb-AL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41UAvVeXLoL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41tj6QODZdL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/bed#1/images/image_08.jpg"
+    }
+  ]
+}

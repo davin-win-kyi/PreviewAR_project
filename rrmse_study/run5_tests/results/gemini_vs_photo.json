@@ -1,0 +1,154 @@
+{
+ "chair#3": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.959,
+  "gemini_aspect": 0.649,
+  "photo_aspect": 0.654,
+  "aspect_change_pct": -0.7
+ },
+ "chair#4": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.948,
+  "gemini_aspect": 0.645,
+  "photo_aspect": 0.644,
+  "aspect_change_pct": 0.2
+ },
+ "couch#1": {
+  "photo": 3,
+  "flipped": true,
+  "shape_iou": 0.869,
+  "gemini_aspect": 1.828,
+  "photo_aspect": 1.093,
+  "aspect_change_pct": 67.2
+ },
+ "couch#2": {
+  "photo": 7,
+  "flipped": true,
+  "shape_iou": 0.744,
+  "gemini_aspect": 1.683,
+  "photo_aspect": 1.314,
+  "aspect_change_pct": 28.0
+ },
+ "couch#3": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.892,
+  "gemini_aspect": 1.875,
+  "photo_aspect": 1.863,
+  "aspect_change_pct": 0.6
+ },
+ "couch#4": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.648,
+  "gemini_aspect": 1.973,
+  "photo_aspect": 1.599,
+  "aspect_change_pct": 23.4
+ },
+ "couch#5": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.935,
+  "gemini_aspect": 1.801,
+  "photo_aspect": 1.516,
+  "aspect_change_pct": 18.8
+ },
+ "bed#3": {
+  "photo": 4,
+  "flipped": true,
+  "shape_iou": 0.482,
+  "gemini_aspect": 1.565,
+  "photo_aspect": 1.334,
+  "aspect_change_pct": 17.3
+ },
+ "cabinet#1": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.978,
+  "gemini_aspect": 1.667,
+  "photo_aspect": 1.67,
+  "aspect_change_pct": -0.2
+ },
+ "cabinet#2": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.981,
+  "gemini_aspect": 0.718,
+  "photo_aspect": 0.723,
+  "aspect_change_pct": -0.6
+ },
+ "cabinet#3": {
+  "photo": 5,
+  "flipped": false,
+  "shape_iou": 0.992,
+  "gemini_aspect": 1.0,
+  "photo_aspect": 0.998,
+  "aspect_change_pct": 0.2
+ },
+ "lamp#3": {
+  "photo": 4,
+  "flipped": false,
+  "shape_iou": 0.974,
+  "gemini_aspect": 0.559,
+  "photo_aspect": 0.557,
+  "aspect_change_pct": 0.2
+ },
+ "desk#5": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.969,
+  "gemini_aspect": 1.565,
+  "photo_aspect": 1.562,
+  "aspect_change_pct": 0.2
+ },
+ "shelf#5": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.948,
+  "gemini_aspect": 0.397,
+  "photo_aspect": 0.4,
+  "aspect_change_pct": -0.9
+ },
+ "stool#1": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.981,
+  "gemini_aspect": 0.979,
+  "photo_aspect": 0.976,
+  "aspect_change_pct": 0.4
+ },
+ "stool#2": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.987,
+  "gemini_aspect": 1.097,
+  "photo_aspect": 1.093,
+  "aspect_change_pct": 0.4
+ },
+ "stool#3": {
+  "photo": 0,
+  "flipped": false,
+  "shape_iou": 0.981,
+  "gemini_aspect": 0.908,
+  "photo_aspect": 0.907,
+  "aspect_change_pct": 0.1
+ },
+ "stool#4": {
+  "photo": 6,
+  "flipped": true,
+  "shape_iou": 0.672,
+  "gemini_aspect": 0.614,
+  "photo_aspect": 0.58,
+  "aspect_change_pct": 5.7
+ },
+ "wardrobe#1": {
+  "photo": 5,
+  "flipped": true,
+  "shape_iou": 0.942,
+  "gemini_aspect": 0.595,
+  "photo_aspect": 1.0,
+  "aspect_change_pct": -40.5
+ }
+}

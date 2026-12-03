@@ -1,0 +1,30 @@
+{"id": "bed#1|T3", "pose_elev": -2.0, "pose_iou": 0.6705, "pose_azim": 334.0, "projected": false, "sec_views": 19.9, "sec_sr": 0.1, "sec": 43.1}
+{"id": "cabinet#1|T3", "pose_elev": 8.0, "pose_iou": 0.9509, "pose_azim": 354.0, "pose_candidates": [[354.0, 0.94, 0.4522], [6.0, 0.944, 0.4711]], "projected": true, "sec_views": 20.8, "sec_sr": 0.1, "sec": 36.9}
+{"id": "chair#3|T3", "pose_elev": 23.0, "pose_iou": 0.6421, "pose_azim": 37.0, "projected": false, "sec_views": 22.1, "sec_sr": 0.1, "sec": 50.3}
+{"id": "couch#5|T3", "pose_elev": 14.0, "pose_iou": 0.9127, "pose_azim": 30.0, "pose_candidates": [[30.0, 0.891, null]], "projected": true, "sec_views": 20.3, "sec_sr": 0.1, "sec": 33.2}
+{"id": "desk#2|T3", "pose_elev": 15.0, "pose_iou": 0.8874, "pose_azim": 39.0, "pose_candidates": [[39.0, 0.87, null]], "projected": true, "sec_views": 17.5, "sec_sr": 0.1, "sec": 30.7}
+{"id": "lamp#4|T3", "pose_elev": 11.0, "pose_iou": 0.8104, "pose_azim": 336.0, "projected": false, "sec_views": 16.1, "sec_sr": 0.1, "sec": 45.3}
+{"id": "shelf#1|T3", "pose_elev": 3.0, "pose_iou": 0.9888, "pose_azim": 330.0, "pose_candidates": [[330.0, 0.988, 0.4151], [30.0, 0.987, 0.449]], "projected": true, "sec_views": 16.3, "sec_sr": 0.1, "sec": 49.5}
+{"id": "stool#4|T3", "pose_elev": 18.0, "pose_iou": 0.791, "pose_azim": 329.0, "projected": false, "sec_views": 16.3, "sec_sr": 0.1, "sec": 47.4}
+{"id": "table#1|T3", "pose_elev": 12.0, "pose_iou": 0.7175, "pose_azim": 335.0, "projected": false, "sec_views": 18.2, "sec_sr": 0.1, "sec": 58.4}
+{"id": "wardrobe#4|T3", "pose_elev": 8.0, "pose_iou": 0.9667, "pose_azim": 21.0, "pose_candidates": [[21.0, 0.964, 0.3432], [339.0, 0.957, 0.5181]], "projected": true, "sec_views": 21.7, "sec_sr": 0.1, "sec": 29.8}
+{"id": "bed#1|T4", "pose_elev": -2.0, "pose_iou": 0.6705, "pose_azim": 334.0, "projected": false, "sec_views": 18.8, "sec_sr": 4.1, "sec": 61.9}
+{"id": "cabinet#1|T4", "pose_elev": 8.0, "pose_iou": 0.9509, "pose_azim": 354.0, "pose_candidates": [[354.0, 0.94, 0.4587], [6.0, 0.944, 0.4736]], "projected": true, "sec_views": 21.6, "sec_sr": 5.7, "sec": 50.3}
+{"id": "chair#3|T4", "pose_elev": 23.0, "pose_iou": 0.6421, "pose_azim": 37.0, "projected": false, "sec_views": 19.8, "sec_sr": 3.2, "sec": 65.8}
+{"id": "couch#5|T4", "pose_elev": 14.0, "pose_iou": 0.9127, "pose_azim": 30.0, "pose_candidates": [[30.0, 0.891, null]], "projected": true, "sec_views": 17.7, "sec_sr": 5.7, "sec": 51.4}
+{"id": "desk#2|T4", "pose_elev": 15.0, "pose_iou": 0.8874, "pose_azim": 39.0, "pose_candidates": [[39.0, 0.87, null]], "projected": true, "sec_views": 15.6, "sec_sr": 5.4, "sec": 50.5}
+{"id": "lamp#4|T4", "pose_elev": 11.0, "pose_iou": 0.8104, "pose_azim": 336.0, "projected": false, "sec_views": 17.4, "sec_sr": 5.6, "sec": 87.2}
+{"id": "shelf#1|T4", "pose_elev": 3.0, "pose_iou": 0.9888, "pose_azim": 330.0, "pose_candidates": [[330.0, 0.988, 0.4312], [30.0, 0.987, 0.4548]], "projected": true, "sec_views": 19.2, "sec_sr": 3.6, "sec": 51.3}
+{"id": "stool#4|T4", "pose_elev": 18.0, "pose_iou": 0.791, "pose_azim": 329.0, "projected": false, "sec_views": 18.6, "sec_sr": 5.7, "sec": 81.8}
+{"id": "table#1|T4", "pose_elev": 12.0, "pose_iou": 0.7175, "pose_azim": 335.0, "projected": false, "sec_views": 13.4, "sec_sr": 3.1, "sec": 69.2}
+{"id": "wardrobe#4|T4", "pose_elev": 8.0, "pose_iou": 0.9667, "pose_azim": 21.0, "pose_candidates": [[21.0, 0.964, 0.3694], [339.0, 0.957, 0.5356]], "projected": true, "sec_views": 15.1, "sec_sr": 3.9, "sec": 37.1}
+{"id": "bed#1|T5", "pose_elev": -2.0, "pose_iou": 0.6705, "pose_azim": 334.0, "projected": false, "sec_views": 12.5, "sec_sr": 4.0, "sec": 55.7}
+{"id": "cabinet#1|T5", "pose_elev": 8.0, "pose_iou": 0.9509, "pose_azim": 354.0, "pose_candidates": [[354.0, 0.94, 0.4587], [6.0, 0.944, 0.4736]], "projected": true, "sec_views": 17.4, "sec_sr": 4.0, "sec": 44.0}
+{"id": "chair#3|T5", "pose_elev": 23.0, "pose_iou": 0.6421, "pose_azim": 37.0, "projected": false, "sec_views": 18.2, "sec_sr": 3.2, "sec": 64.2}
+{"id": "couch#5|T5", "pose_elev": 14.0, "pose_iou": 0.9127, "pose_azim": 30.0, "pose_candidates": [[30.0, 0.891, null]], "projected": true, "sec_views": 13.8, "sec_sr": 4.0, "sec": 41.2}
+{"id": "desk#2|T5", "pose_elev": 15.0, "pose_iou": 0.8874, "pose_azim": 39.0, "pose_candidates": [[39.0, 0.87, null]], "projected": true, "sec_views": 12.3, "sec_sr": 3.4, "sec": 49.4}
+{"id": "lamp#4|T5", "pose_elev": 11.0, "pose_iou": 0.8104, "pose_azim": 336.0, "projected": false, "sec_views": 12.2, "sec_sr": 3.2, "sec": 77.1}
+{"id": "shelf#1|T5", "pose_elev": 3.0, "pose_iou": 0.9888, "pose_azim": 330.0, "pose_candidates": [[330.0, 0.988, 0.4312], [30.0, 0.987, 0.4548]], "projected": true, "sec_views": 11.6, "sec_sr": 3.0, "sec": 43.3}
+{"id": "stool#4|T5", "pose_elev": 18.0, "pose_iou": 0.791, "pose_azim": 329.0, "projected": false, "sec_views": 13.1, "sec_sr": 2.9, "sec": 60.8}
+{"id": "table#1|T5", "pose_elev": 12.0, "pose_iou": 0.7175, "pose_azim": 335.0, "projected": false, "sec_views": 11.2, "sec_sr": 3.1, "sec": 64.6}
+{"id": "wardrobe#4|T5", "pose_elev": 8.0, "pose_iou": 0.9667, "pose_azim": 21.0, "pose_candidates": [[21.0, 0.964, 0.3694], [339.0, 0.957, 0.5356]], "projected": true, "sec_views": 14.2, "sec_sr": 3.1, "sec": 34.3}

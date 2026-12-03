@@ -1,0 +1,4374 @@
+{
+ "chair#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/00.png",
+   "size": [
+    986,
+    1500
+   ],
+   "class_score": 0.909,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.6539,
+   "bbox": [
+    4,
+    5,
+    979,
+    1496
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4264,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 3.4,
+   "near_marks_frac": 0.0,
+   "class_label": "chair",
+   "class_label_score": 0.623
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.892,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.6535,
+   "bbox": [
+    110,
+    25,
+    408,
+    481
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2396,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.0,
+   "near_marks_frac": 0.0,
+   "class_label": "chair",
+   "class_label_score": 0.685
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top"
+   ],
+   "aspect_wh": 1.0622,
+   "bbox": [
+    1,
+    1,
+    479,
+    451
+   ],
+   "clutter_n": 50,
+   "clutter_frac": 0.45744,
+   "mask_frac": 0.1859,
+   "main_comp_frac": 0.2867,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.84,
+   "near_marks_frac": 0.09382,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/03.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.5034,
+   "bbox": [
+    27,
+    129,
+    466,
+    421
+   ],
+   "clutter_n": 29,
+   "clutter_frac": 0.00604,
+   "mask_frac": 0.1609,
+   "main_comp_frac": 0.6792,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.97,
+   "near_marks_frac": 0.00148,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.788,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0184,
+   "bbox": [
+    1,
+    10,
+    500,
+    500
+   ],
+   "clutter_n": 128,
+   "clutter_frac": 0.03194,
+   "mask_frac": 0.2755,
+   "main_comp_frac": 0.5387,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.88,
+   "near_marks_frac": 0.0145,
+   "class_label": "chair",
+   "class_label_score": 0.692
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 122,
+   "clutter_frac": 0.01086,
+   "mask_frac": 0.6576,
+   "main_comp_frac": 0.7812,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.91,
+   "near_marks_frac": 0.0014,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.1773,
+   "bbox": [
+    1,
+    12,
+    499,
+    435
+   ],
+   "clutter_n": 166,
+   "clutter_frac": 0.34657,
+   "mask_frac": 0.2967,
+   "main_comp_frac": 0.9709,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.04,
+   "near_marks_frac": 0.08994,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-3/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.365,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left"
+   ],
+   "aspect_wh": 1.2947,
+   "bbox": [
+    0,
+    16,
+    123,
+    111
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.04416,
+   "mask_frac": 0.4536,
+   "main_comp_frac": 0.9254,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.27,
+   "near_marks_frac": 0.03674,
+   "class_label": "chair",
+   "class_label_score": 0.369
+  }
+ ],
+ "chair#4": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/00.png",
+   "size": [
+    1000,
+    1000
+   ],
+   "class_score": 0.937,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.6436,
+   "bbox": [
+    206,
+    29,
+    811,
+    969
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1828,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.39,
+   "near_marks_frac": 0.0,
+   "class_label": "chair",
+   "class_label_score": 0.747
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/01.png",
+   "size": [
+    1600,
+    1270
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.28,
+   "bbox": [
+    0,
+    20,
+    1600,
+    1270
+   ],
+   "clutter_n": 7,
+   "clutter_frac": 0.26402,
+   "mask_frac": 0.62,
+   "main_comp_frac": 0.9179,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.63,
+   "near_marks_frac": 0.10017,
+   "class_label": "rug",
+   "class_label_score": 0.583
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/02.png",
+   "size": [
+    1600,
+    1067
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.5005,
+   "bbox": [
+    1,
+    1,
+    1599,
+    1066
+   ],
+   "clutter_n": 71,
+   "clutter_frac": 0.65057,
+   "mask_frac": 0.1349,
+   "main_comp_frac": 0.2069,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.55,
+   "near_marks_frac": 0.20464,
+   "class_label": "rug",
+   "class_label_score": 0.769
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/03.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.3563,
+   "bbox": [
+    3,
+    421,
+    1598,
+    1597
+   ],
+   "clutter_n": 73,
+   "clutter_frac": 0.61065,
+   "mask_frac": 0.0694,
+   "main_comp_frac": 0.6549,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.66,
+   "near_marks_frac": 0.14897,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/04.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.86,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.2111,
+   "bbox": [
+    184,
+    316,
+    1343,
+    1273
+   ],
+   "clutter_n": 35,
+   "clutter_frac": 0.00794,
+   "mask_frac": 0.156,
+   "main_comp_frac": 0.5603,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.69,
+   "near_marks_frac": 0.00437,
+   "class_label": "chair",
+   "class_label_score": 0.698
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.934,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.6426,
+   "bbox": [
+    103,
+    15,
+    405,
+    485
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1845,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.14,
+   "near_marks_frac": 0.0,
+   "class_label": "chair",
+   "class_label_score": 0.751
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/06.png",
+   "size": [
+    500,
+    397
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.2755,
+   "bbox": [
+    0,
+    5,
+    500,
+    397
+   ],
+   "clutter_n": 9,
+   "clutter_frac": 0.26558,
+   "mask_frac": 0.627,
+   "main_comp_frac": 0.9089,
+   "dup_of": 1,
+   "usable": false,
+   "sec": 1.36,
+   "near_marks_frac": 0.10428,
+   "class_label": "rug",
+   "class_label_score": 0.584
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/07.png",
+   "size": [
+    500,
+    333
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.503,
+   "bbox": [
+    0,
+    1,
+    499,
+    333
+   ],
+   "clutter_n": 15,
+   "clutter_frac": 0.75747,
+   "mask_frac": 0.0782,
+   "main_comp_frac": 0.3241,
+   "dup_of": 2,
+   "usable": false,
+   "sec": 1.27,
+   "near_marks_frac": 0.17712,
+   "class_label": "rug",
+   "class_label_score": 0.756
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_09.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/08.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.3607,
+   "bbox": [
+    1,
+    133,
+    499,
+    499
+   ],
+   "clutter_n": 28,
+   "clutter_frac": 0.51297,
+   "mask_frac": 0.1012,
+   "main_comp_frac": 0.2548,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.13,
+   "near_marks_frac": 0.25375,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 9,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_10.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/chair-4/09.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.1693,
+   "bbox": [
+    58,
+    99,
+    431,
+    418
+   ],
+   "clutter_n": 43,
+   "clutter_frac": 0.00628,
+   "mask_frac": 0.1636,
+   "main_comp_frac": 0.5409,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.12,
+   "near_marks_frac": 0.00532,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "couch#1": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/00.png",
+   "size": [
+    1500,
+    1245
+   ],
+   "class_score": 0.919,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.8114,
+   "bbox": [
+    1,
+    418,
+    1499,
+    1245
+   ],
+   "clutter_n": 18,
+   "clutter_frac": 0.05568,
+   "mask_frac": 0.5575,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.72,
+   "near_marks_frac": 0.02693,
+   "class_label": "sofa",
+   "class_label_score": 0.771
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/01.png",
+   "size": [
+    500,
+    415
+   ],
+   "class_score": 0.922,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.2346,
+   "bbox": [
+    0,
+    10,
+    500,
+    415
+   ],
+   "clutter_n": 18,
+   "clutter_frac": 0.05046,
+   "mask_frac": 0.6168,
+   "main_comp_frac": 0.9196,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.39,
+   "near_marks_frac": 0.02905,
+   "class_label": "sofa",
+   "class_label_score": 0.782
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.934,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.4036,
+   "bbox": [
+    58,
+    117,
+    451,
+    397
+   ],
+   "clutter_n": 52,
+   "clutter_frac": 0.03724,
+   "mask_frac": 0.2782,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.27,
+   "near_marks_frac": 0.00015,
+   "class_label": "sofa",
+   "class_label_score": 0.734
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/03.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.883,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left"
+   ],
+   "aspect_wh": 1.0937,
+   "bbox": [
+    0,
+    113,
+    397,
+    476
+   ],
+   "clutter_n": 136,
+   "clutter_frac": 0.16322,
+   "mask_frac": 0.4564,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.14,
+   "near_marks_frac": 0.01258,
+   "class_label": "sofa",
+   "class_label_score": 0.681
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.514,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.941,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.21,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.386
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.881,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9569,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.13,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.719
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.923,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.646,
+   "bbox": [
+    24,
+    154,
+    475,
+    428
+   ],
+   "clutter_n": 99,
+   "clutter_frac": 0.20785,
+   "mask_frac": 0.3197,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.43,
+   "near_marks_frac": 0.0483,
+   "class_label": "sofa",
+   "class_label_score": 0.804
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-1/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-1/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.269,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.3158,
+   "bbox": [
+    0,
+    16,
+    125,
+    111
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6309,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.38,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "couch#2": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_01.jpg",
+   "png": null,
+   "size": [
+    1500,
+    1500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.03
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_02.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_03.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_05.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_06.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-2/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.002,
+   "bbox": [
+    0,
+    1,
+    500,
+    500
+   ],
+   "clutter_n": 44,
+   "clutter_frac": 0.53792,
+   "mask_frac": 0.2299,
+   "main_comp_frac": 0.7447,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.21,
+   "near_marks_frac": 0.10916,
+   "class_label": "rug",
+   "class_label_score": 0.364
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-2/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-2/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.496,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.3158,
+   "bbox": [
+    0,
+    16,
+    125,
+    111
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.5861,
+   "main_comp_frac": 0.942,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.21,
+   "near_marks_frac": 0.0,
+   "class_label": "rug",
+   "class_label_score": 0.204
+  }
+ ],
+ "couch#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/00.png",
+   "size": [
+    1500,
+    1500
+   ],
+   "class_score": 0.94,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.8655,
+   "bbox": [
+    60,
+    589,
+    1433,
+    1325
+   ],
+   "clutter_n": 141,
+   "clutter_frac": 0.42695,
+   "mask_frac": 0.2455,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.81,
+   "near_marks_frac": 0.07252,
+   "class_label": "sofa",
+   "class_label_score": 0.799
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.929,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "bottom"
+   ],
+   "aspect_wh": 1.5505,
+   "bbox": [
+    1,
+    192,
+    477,
+    499
+   ],
+   "clutter_n": 113,
+   "clutter_frac": 0.41461,
+   "mask_frac": 0.2548,
+   "main_comp_frac": 0.9431,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.18,
+   "near_marks_frac": 0.0825,
+   "class_label": "sofa",
+   "class_label_score": 0.785
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.002,
+   "bbox": [
+    0,
+    1,
+    500,
+    500
+   ],
+   "clutter_n": 22,
+   "clutter_frac": 0.266,
+   "mask_frac": 0.5116,
+   "main_comp_frac": 0.8532,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.37,
+   "near_marks_frac": 0.12705,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/03.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.553,
+   "mask_source": "sam",
+   "touches_edge": [
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.6735,
+   "bbox": [
+    170,
+    10,
+    500,
+    500
+   ],
+   "clutter_n": 115,
+   "clutter_frac": 0.07513,
+   "mask_frac": 0.2744,
+   "main_comp_frac": 0.9862,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.46,
+   "near_marks_frac": 0.00491,
+   "class_label": "sofa",
+   "class_label_score": 0.369
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.92,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "bottom"
+   ],
+   "aspect_wh": 0.8714,
+   "bbox": [
+    0,
+    48,
+    393,
+    499
+   ],
+   "clutter_n": 79,
+   "clutter_frac": 0.09756,
+   "mask_frac": 0.4161,
+   "main_comp_frac": 0.9816,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.4,
+   "near_marks_frac": 0.0071,
+   "class_label": "sofa",
+   "class_label_score": 0.507
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.906,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top"
+   ],
+   "aspect_wh": 1.0084,
+   "bbox": [
+    0,
+    0,
+    481,
+    477
+   ],
+   "clutter_n": 22,
+   "clutter_frac": 0.27906,
+   "mask_frac": 0.5934,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.35,
+   "near_marks_frac": 0.05771,
+   "class_label": "sofa",
+   "class_label_score": 0.59
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.825,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9474,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.52,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.422
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-3/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-3/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.369,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.3053,
+   "bbox": [
+    1,
+    16,
+    125,
+    111
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.072,
+   "mask_frac": 0.4615,
+   "main_comp_frac": 0.9358,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.33,
+   "near_marks_frac": 0.06669,
+   "class_label": "sofa",
+   "class_label_score": 0.278
+  }
+ ],
+ "couch#4": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/00.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.912,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.5992,
+   "bbox": [
+    20,
+    358,
+    1560,
+    1321
+   ],
+   "clutter_n": 4,
+   "clutter_frac": 0.01033,
+   "mask_frac": 0.3107,
+   "main_comp_frac": 0.8952,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.85,
+   "near_marks_frac": 0.01033,
+   "class_label": "sofa",
+   "class_label_score": 0.795,
+   "png_clean": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/00_clean.png"
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/01.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.687,
+   "mask_source": "key",
+   "touches_edge": [
+    "left"
+   ],
+   "aspect_wh": 1.2232,
+   "bbox": [
+    0,
+    151,
+    1463,
+    1347
+   ],
+   "clutter_n": 17,
+   "clutter_frac": 0.00154,
+   "mask_frac": 0.3175,
+   "main_comp_frac": 0.6718,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.95,
+   "near_marks_frac": 0.00131,
+   "class_label": "sofa",
+   "class_label_score": 0.693
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_03.jpg",
+   "png": null,
+   "size": [
+    1600,
+    1600
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/03.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "bottom"
+   ],
+   "aspect_wh": 1.0019,
+   "bbox": [
+    0,
+    5,
+    1598,
+    1600
+   ],
+   "clutter_n": 44,
+   "clutter_frac": 0.28077,
+   "mask_frac": 0.5793,
+   "main_comp_frac": 0.5017,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.59,
+   "near_marks_frac": 0.10394,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_05.jpg",
+   "png": null,
+   "size": [
+    1600,
+    1600
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.894,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.6013,
+   "bbox": [
+    6,
+    112,
+    488,
+    413
+   ],
+   "clutter_n": 4,
+   "clutter_frac": 0.00959,
+   "mask_frac": 0.3162,
+   "main_comp_frac": 0.891,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.04,
+   "near_marks_frac": 0.0096,
+   "class_label": "sofa",
+   "class_label_score": 0.775
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.753,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left"
+   ],
+   "aspect_wh": 1.2264,
+   "bbox": [
+    1,
+    48,
+    456,
+    419
+   ],
+   "clutter_n": 27,
+   "clutter_frac": 0.01175,
+   "mask_frac": 0.2843,
+   "main_comp_frac": 0.7232,
+   "dup_of": 1,
+   "usable": false,
+   "sec": 0.94,
+   "near_marks_frac": 0.01098,
+   "class_label": "sofa",
+   "class_label_score": 0.741
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/07.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.002,
+   "bbox": [
+    0,
+    1,
+    500,
+    500
+   ],
+   "clutter_n": 54,
+   "clutter_frac": 0.365,
+   "mask_frac": 0.3776,
+   "main_comp_frac": 0.4931,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.0,
+   "near_marks_frac": 0.14578,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_09.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-4/08.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.7972,
+   "bbox": [
+    105,
+    2,
+    498,
+    495
+   ],
+   "clutter_n": 30,
+   "clutter_frac": 0.34764,
+   "mask_frac": 0.333,
+   "main_comp_frac": 0.9019,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.88,
+   "near_marks_frac": 0.06068,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 9,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-4/image_10.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.01
+  }
+ ],
+ "couch#5": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/00.png",
+   "size": [
+    1400,
+    1400
+   ],
+   "class_score": 0.942,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.5159,
+   "bbox": [
+    33,
+    260,
+    1370,
+    1142
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4158,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.45,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.735
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/01.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.846,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.1971,
+   "bbox": [
+    14,
+    60,
+    585,
+    537
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6538,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.18,
+   "near_marks_frac": 1e-05,
+   "class_label": "cushion blanket",
+   "class_label_score": 0.383
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/02.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.837,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0214,
+   "bbox": [
+    14,
+    20,
+    586,
+    580
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6979,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.03,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion blanket",
+   "class_label_score": 0.471
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/03.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.892,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.6744,
+   "bbox": [
+    13,
+    193,
+    588,
+    408
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.248,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.06,
+   "near_marks_frac": 0.0,
+   "class_label": "tray rug",
+   "class_label_score": 0.541
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/04.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.715,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.7536,
+   "bbox": [
+    15,
+    197,
+    585,
+    404
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2029,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.12,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion",
+   "class_label_score": 0.425
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/05.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.633,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.4203,
+   "bbox": [
+    180,
+    14,
+    420,
+    585
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2645,
+   "main_comp_frac": 0.553,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.07,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.239
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/06.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.938,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.4201,
+   "bbox": [
+    9,
+    66,
+    391,
+    335
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4434,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.06,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.641
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/07.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    400,
+    400
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9802,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.44,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_09.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/08.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.944,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.471,
+   "bbox": [
+    10,
+    71,
+    391,
+    330
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4384,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.19,
+   "near_marks_frac": 0.0,
+   "class_label": "sofa",
+   "class_label_score": 0.688
+  },
+  {
+   "k": 9,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_10.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/couch-5/09.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    400,
+    400
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.7923,
+   "main_comp_frac": 0.8846,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.51,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "bed#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_01.jpg",
+   "png": null,
+   "size": [
+    1500,
+    1500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_02.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/bed-3/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.927,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9742,
+   "bbox": [
+    48,
+    25,
+    463,
+    451
+   ],
+   "clutter_n": 85,
+   "clutter_frac": 0.00878,
+   "mask_frac": 0.2217,
+   "main_comp_frac": 0.9083,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.31,
+   "near_marks_frac": 0.00207,
+   "class_label": "bed",
+   "class_label_score": 0.765
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/bed-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.845,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.3351,
+   "bbox": [
+    1,
+    126,
+    499,
+    499
+   ],
+   "clutter_n": 70,
+   "clutter_frac": 0.04124,
+   "mask_frac": 0.5253,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.42,
+   "near_marks_frac": 0.01864,
+   "class_label": "bed",
+   "class_label_score": 0.702
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/bed-3/05.png",
+   "size": [
+    496,
+    500
+   ],
+   "class_score": 0.894,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.998,
+   "bbox": [
+    1,
+    4,
+    495,
+    499
+   ],
+   "clutter_n": 75,
+   "clutter_frac": 0.09962,
+   "mask_frac": 0.36,
+   "main_comp_frac": 0.8884,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.41,
+   "near_marks_frac": 0.05704,
+   "class_label": "bed",
+   "class_label_score": 0.814
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/bed-3/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.002,
+   "bbox": [
+    0,
+    1,
+    500,
+    500
+   ],
+   "clutter_n": 33,
+   "clutter_frac": 0.15656,
+   "mask_frac": 0.6857,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.5,
+   "near_marks_frac": 0.0926,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/bed-3/image_08.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  }
+ ],
+ "cabinet#1": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-1/00.png",
+   "size": [
+    1500,
+    887
+   ],
+   "class_score": 0.617,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.6708,
+   "bbox": [
+    26,
+    4,
+    1493,
+    882
+   ],
+   "clutter_n": 2,
+   "clutter_frac": 0.02118,
+   "mask_frac": 0.7744,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.76,
+   "near_marks_frac": 0.00353,
+   "class_label": "cabinet",
+   "class_label_score": 0.492
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-1/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.765,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.6691,
+   "bbox": [
+    24,
+    143,
+    483,
+    418
+   ],
+   "clutter_n": 2,
+   "clutter_frac": 0.01094,
+   "mask_frac": 0.406,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.28,
+   "near_marks_frac": 0.00369,
+   "class_label": "cabinet",
+   "class_label_score": 0.638
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_03.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-1/03.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.7996,
+   "bbox": [
+    1,
+    1,
+    400,
+    500
+   ],
+   "clutter_n": 36,
+   "clutter_frac": 0.14336,
+   "mask_frac": 0.5859,
+   "main_comp_frac": 0.9738,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.42,
+   "near_marks_frac": 0.04723,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_05.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_06.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_07.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-1/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.3158,
+   "bbox": [
+    0,
+    16,
+    125,
+    111
+   ],
+   "clutter_n": 1,
+   "clutter_frac": 0.00192,
+   "mask_frac": 0.6252,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.26,
+   "near_marks_frac": 0.00192,
+   "class_label": "blanket",
+   "class_label_score": 0.326
+  }
+ ],
+ "cabinet#2": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/00.png",
+   "size": [
+    1086,
+    1500
+   ],
+   "class_score": 0.865,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.7226,
+   "bbox": [
+    4,
+    5,
+    1080,
+    1494
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.8101,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.6,
+   "near_marks_frac": 0.0,
+   "class_label": "cabinet",
+   "class_label_score": 0.659
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.833,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.7223,
+   "bbox": [
+    90,
+    32,
+    410,
+    475
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4669,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.15,
+   "near_marks_frac": 0.0,
+   "class_label": "cabinet",
+   "class_label_score": 0.662
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/02.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.8048,
+   "bbox": [
+    0,
+    2,
+    400,
+    499
+   ],
+   "clutter_n": 73,
+   "clutter_frac": 0.07072,
+   "mask_frac": 0.5547,
+   "main_comp_frac": 0.9669,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.46,
+   "near_marks_frac": 0.03669,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/03.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.476,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.797,
+   "bbox": [
+    37,
+    27,
+    359,
+    431
+   ],
+   "clutter_n": 14,
+   "clutter_frac": 0.00053,
+   "mask_frac": 0.4629,
+   "main_comp_frac": 0.9868,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.23,
+   "near_marks_frac": 0.00062,
+   "class_label": "cabinet",
+   "class_label_score": 0.449
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/04.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.833,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.8,
+   "bbox": [
+    0,
+    0,
+    400,
+    500
+   ],
+   "clutter_n": 53,
+   "clutter_frac": 0.00258,
+   "mask_frac": 0.7634,
+   "main_comp_frac": 0.9858,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.1,
+   "near_marks_frac": 0.00123,
+   "class_label": "cabinet",
+   "class_label_score": 0.668
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/05.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.515,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "bottom"
+   ],
+   "aspect_wh": 0.8174,
+   "bbox": [
+    0,
+    29,
+    385,
+    500
+   ],
+   "clutter_n": 30,
+   "clutter_frac": 0.03703,
+   "mask_frac": 0.7735,
+   "main_comp_frac": 0.9598,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.09,
+   "near_marks_frac": 0.03395,
+   "class_label": "cabinet",
+   "class_label_score": 0.389
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/06.png",
+   "size": [
+    512,
+    512
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "bottom"
+   ],
+   "aspect_wh": 0.902,
+   "bbox": [
+    0,
+    1,
+    460,
+    511
+   ],
+   "clutter_n": 24,
+   "clutter_frac": 0.19205,
+   "mask_frac": 0.593,
+   "main_comp_frac": 0.9593,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.93,
+   "near_marks_frac": 0.05824,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-2/07.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "bottom"
+   ],
+   "aspect_wh": 0.7876,
+   "bbox": [
+    0,
+    1,
+    393,
+    500
+   ],
+   "clutter_n": 25,
+   "clutter_frac": 0.01511,
+   "mask_frac": 0.8777,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.04,
+   "near_marks_frac": 0.00605,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "cabinet#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_01.jpg",
+   "png": null,
+   "size": [
+    1500,
+    1500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_02.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0377,
+   "bbox": [
+    14,
+    31,
+    482,
+    482
+   ],
+   "clutter_n": 26,
+   "clutter_frac": 0.00855,
+   "mask_frac": 0.4148,
+   "main_comp_frac": 0.6622,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.96,
+   "near_marks_frac": 0.00694,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right"
+   ],
+   "aspect_wh": 1.0417,
+   "bbox": [
+    0,
+    1,
+    500,
+    481
+   ],
+   "clutter_n": 42,
+   "clutter_frac": 0.07082,
+   "mask_frac": 0.7989,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.05,
+   "near_marks_frac": 0.06209,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.831,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9973,
+   "bbox": [
+    64,
+    102,
+    427,
+    466
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4025,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 0.88,
+   "near_marks_frac": 0.0,
+   "class_label": "cabinet",
+   "class_label_score": 0.517
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/06.png",
+   "size": [
+    512,
+    512
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.002,
+   "bbox": [
+    0,
+    0,
+    512,
+    511
+   ],
+   "clutter_n": 34,
+   "clutter_frac": 0.20057,
+   "mask_frac": 0.5592,
+   "main_comp_frac": 0.8956,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.03,
+   "near_marks_frac": 0.06383,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/cabinet-3/07.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.1875,
+   "bbox": [
+    2,
+    80,
+    496,
+    496
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6554,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.03,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "lamp#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_01.jpg",
+   "png": null,
+   "size": [
+    1500,
+    1500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_02.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/lamp-3/02.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.8,
+   "bbox": [
+    0,
+    0,
+    400,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9036,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.41,
+   "near_marks_frac": 0.0,
+   "class_label": "book",
+   "class_label_score": 0.215
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_04.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/lamp-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.921,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.5574,
+   "bbox": [
+    151,
+    104,
+    350,
+    461
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1597,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.25,
+   "near_marks_frac": 0.0,
+   "class_label": "lamp",
+   "class_label_score": 0.724
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/lamp-3/05.png",
+   "size": [
+    400,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.2171,
+   "bbox": [
+    1,
+    2,
+    399,
+    329
+   ],
+   "clutter_n": 6,
+   "clutter_frac": 0.06807,
+   "mask_frac": 0.5204,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.38,
+   "near_marks_frac": 0.00999,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_07.jpg",
+   "png": null,
+   "size": [
+    400,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  }
+ ],
+ "desk#5": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/00.png",
+   "size": [
+    1400,
+    1400
+   ],
+   "class_score": 0.929,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.5629,
+   "bbox": [
+    30,
+    270,
+    1371,
+    1128
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1233,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.6,
+   "near_marks_frac": 0.0,
+   "class_label": "desk",
+   "class_label_score": 0.808
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/01.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.5013,
+   "bbox": [
+    13,
+    110,
+    588,
+    493
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4207,
+   "main_comp_frac": 0.1709,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.39,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/02.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.647,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.2287,
+   "bbox": [
+    12,
+    172,
+    587,
+    430
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4078,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.27,
+   "near_marks_frac": 0.0,
+   "class_label": "rug",
+   "class_label_score": 0.531
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/03.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.382,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.1026,
+   "bbox": [
+    13,
+    164,
+    587,
+    437
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.262,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.23,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion",
+   "class_label_score": 0.462
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/04.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.661,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.2422,
+   "bbox": [
+    13,
+    173,
+    587,
+    429
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2759,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.35,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.579
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/05.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.644,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.8301,
+   "bbox": [
+    14,
+    145,
+    585,
+    457
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.3458,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.5,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.39
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/06.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.736,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9843,
+   "bbox": [
+    18,
+    14,
+    582,
+    587
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1898,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.22,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion tray",
+   "class_label_score": 0.29
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/07.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.405,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9007,
+   "bbox": [
+    42,
+    14,
+    559,
+    588
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1897,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.26,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_09.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/08.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.396,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9545,
+   "bbox": [
+    28,
+    15,
+    573,
+    586
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6888,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.23,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion",
+   "class_label_score": 0.428
+  },
+  {
+   "k": 9,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_10.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/desk-5/09.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.693,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.2296,
+   "bbox": [
+    14,
+    67,
+    587,
+    533
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6278,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.21,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.446
+  }
+ ],
+ "shelf#5": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/00.png",
+   "size": [
+    1400,
+    1400
+   ],
+   "class_score": 0.89,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.4,
+   "bbox": [
+    433,
+    34,
+    967,
+    1369
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.1953,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.5,
+   "near_marks_frac": 0.0,
+   "class_label": "shelf",
+   "class_label_score": 0.685
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/01.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.208,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.2615,
+   "bbox": [
+    13,
+    72,
+    587,
+    527
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4571,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.28,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/02.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.764,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.3388,
+   "bbox": [
+    13,
+    177,
+    586,
+    422
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2839,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.15,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.582
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/03.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.599,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 2.2677,
+   "bbox": [
+    12,
+    173,
+    588,
+    427
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.2643,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.95,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.481
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/04.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.438,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.3966,
+   "bbox": [
+    13,
+    95,
+    587,
+    506
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4965,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.33,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.357
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/05.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.625,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.3583,
+   "bbox": [
+    198,
+    13,
+    404,
+    588
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.174,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.04,
+   "near_marks_frac": 0.0,
+   "class_label": "vase",
+   "class_label_score": 0.339
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/06.png",
+   "size": [
+    600,
+    600
+   ],
+   "class_score": 0.755,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.2683,
+   "bbox": [
+    14,
+    74,
+    586,
+    525
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.5564,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.92,
+   "near_marks_frac": 0.0,
+   "class_label": "tray",
+   "class_label_score": 0.529
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/07.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.819,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.6842,
+   "bbox": [
+    70,
+    11,
+    330,
+    391
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.3038,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.92,
+   "near_marks_frac": 0.0,
+   "class_label": "shelf",
+   "class_label_score": 0.6
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_09.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/shelf-5/08.png",
+   "size": [
+    400,
+    400
+   ],
+   "class_score": 0.863,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.5276,
+   "bbox": [
+    100,
+    9,
+    301,
+    390
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4093,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 0.91,
+   "near_marks_frac": 0.0,
+   "class_label": "shelf",
+   "class_label_score": 0.673
+  }
+ ],
+ "stool#1": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/00.png",
+   "size": [
+    1432,
+    1500
+   ],
+   "class_score": 0.889,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.975,
+   "bbox": [
+    5,
+    5,
+    1407,
+    1443
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.4385,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.4,
+   "near_marks_frac": 0.0,
+   "class_label": "stool",
+   "class_label_score": 0.601
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.888,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9761,
+   "bbox": [
+    23,
+    21,
+    473,
+    482
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.3914,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.09,
+   "near_marks_frac": 0.0,
+   "class_label": "stool",
+   "class_label_score": 0.602
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 2.3102,
+   "bbox": [
+    1,
+    284,
+    500,
+    500
+   ],
+   "clutter_n": 59,
+   "clutter_frac": 0.38589,
+   "mask_frac": 0.183,
+   "main_comp_frac": 0.9588,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.0,
+   "near_marks_frac": 0.05176,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_04.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/03.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.895,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9259,
+   "bbox": [
+    37,
+    5,
+    462,
+    464
+   ],
+   "clutter_n": 88,
+   "clutter_frac": 0.0149,
+   "mask_frac": 0.3053,
+   "main_comp_frac": 0.8113,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.09,
+   "near_marks_frac": 0.00603,
+   "class_label": "stool",
+   "class_label_score": 0.679
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.9739,
+   "bbox": [
+    14,
+    1,
+    500,
+    500
+   ],
+   "clutter_n": 50,
+   "clutter_frac": 0.00703,
+   "mask_frac": 0.5119,
+   "main_comp_frac": 0.5141,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.13,
+   "near_marks_frac": 0.0044,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0844,
+   "bbox": [
+    5,
+    40,
+    493,
+    490
+   ],
+   "clutter_n": 59,
+   "clutter_frac": 0.04246,
+   "mask_frac": 0.411,
+   "main_comp_frac": 0.354,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.41,
+   "near_marks_frac": 0.01665,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "bottom"
+   ],
+   "aspect_wh": 0.8208,
+   "bbox": [
+    2,
+    9,
+    405,
+    500
+   ],
+   "clutter_n": 309,
+   "clutter_frac": 0.17098,
+   "mask_frac": 0.2705,
+   "main_comp_frac": 0.649,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.42,
+   "near_marks_frac": 0.05416,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-1/07.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [],
+   "aspect_wh": 1.0061,
+   "bbox": [
+    2,
+    7,
+    494,
+    496
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.00047,
+   "mask_frac": 0.7093,
+   "main_comp_frac": 0.6382,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.62,
+   "near_marks_frac": 0.00047,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "stool#2": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/00.png",
+   "size": [
+    1500,
+    1500
+   ],
+   "class_score": 0.658,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0932,
+   "bbox": [
+    5,
+    4,
+    1495,
+    1367
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.00827,
+   "mask_frac": 0.5814,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.73,
+   "near_marks_frac": 0.00786,
+   "class_label": "tray",
+   "class_label_score": 0.485
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.76,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0959,
+   "bbox": [
+    20,
+    42,
+    477,
+    459
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.00643,
+   "mask_frac": 0.4928,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.31,
+   "near_marks_frac": 0.00628,
+   "class_label": "tray",
+   "class_label_score": 0.439
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 0.844,
+   "bbox": [
+    78,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 3,
+   "clutter_frac": 0.00018,
+   "mask_frac": 0.4715,
+   "main_comp_frac": 0.9474,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.33,
+   "near_marks_frac": 0.00018,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.1238,
+   "bbox": [
+    14,
+    34,
+    486,
+    454
+   ],
+   "clutter_n": 27,
+   "clutter_frac": 0.06224,
+   "mask_frac": 0.3843,
+   "main_comp_frac": 0.7533,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.35,
+   "near_marks_frac": 0.01898,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_06.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_07.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-2/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.658,
+   "mask_source": "key",
+   "touches_edge": [],
+   "aspect_wh": 1.1765,
+   "bbox": [
+    2,
+    15,
+    122,
+    117
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.5811,
+   "main_comp_frac": 0.9315,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.57,
+   "near_marks_frac": 0.0,
+   "class_label": "cushion blanket tray",
+   "class_label_score": 0.342
+  }
+ ],
+ "stool#3": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/00.png",
+   "size": [
+    1309,
+    1466
+   ],
+   "class_score": 0.792,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9064,
+   "bbox": [
+    5,
+    6,
+    1302,
+    1437
+   ],
+   "clutter_n": 1,
+   "clutter_frac": 0.01142,
+   "mask_frac": 0.4545,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.68,
+   "near_marks_frac": 0.00343,
+   "class_label": "stool",
+   "class_label_score": 0.384
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.812,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9057,
+   "bbox": [
+    40,
+    13,
+    472,
+    490
+   ],
+   "clutter_n": 1,
+   "clutter_frac": 0.00946,
+   "mask_frac": 0.3901,
+   "main_comp_frac": 1.0,
+   "dup_of": 0,
+   "usable": false,
+   "sec": 1.27,
+   "near_marks_frac": 0.00306,
+   "class_label": "stool",
+   "class_label_score": 0.43
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right"
+   ],
+   "aspect_wh": 1.1792,
+   "bbox": [
+    0,
+    1,
+    500,
+    425
+   ],
+   "clutter_n": 8,
+   "clutter_frac": 0.37902,
+   "mask_frac": 0.4961,
+   "main_comp_frac": 0.9851,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.2,
+   "near_marks_frac": 0.10692,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/04.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.1439,
+   "bbox": [
+    10,
+    70,
+    487,
+    487
+   ],
+   "clutter_n": 42,
+   "clutter_frac": 0.0744,
+   "mask_frac": 0.2709,
+   "main_comp_frac": 0.5605,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.32,
+   "near_marks_frac": 0.03936,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_06.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.661,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.4094,
+   "bbox": [
+    16,
+    145,
+    498,
+    487
+   ],
+   "clutter_n": 83,
+   "clutter_frac": 0.10007,
+   "mask_frac": 0.2665,
+   "main_comp_frac": 0.6463,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.29,
+   "near_marks_frac": 0.03596,
+   "class_label": "stool",
+   "class_label_score": 0.349
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-3/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.2887,
+   "bbox": [
+    0,
+    15,
+    125,
+    112
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.6438,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.4,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "stool#4": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/00.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 1.0019,
+   "bbox": [
+    3,
+    6,
+    1598,
+    1598
+   ],
+   "clutter_n": 17,
+   "clutter_frac": 0.16111,
+   "mask_frac": 0.7302,
+   "main_comp_frac": 0.682,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.63,
+   "near_marks_frac": 0.13646,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/01.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.939,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.5776,
+   "bbox": [
+    422,
+    149,
+    1174,
+    1451
+   ],
+   "clutter_n": 21,
+   "clutter_frac": 0.00743,
+   "mask_frac": 0.1687,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": true,
+   "sec": 1.73,
+   "near_marks_frac": 0.00218,
+   "class_label": "stool",
+   "class_label_score": 0.719
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_03.jpg",
+   "png": null,
+   "size": [
+    1600,
+    1600
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_04.jpg",
+   "png": null,
+   "size": [
+    1600,
+    1600
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.02
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_05.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/04.png",
+   "size": [
+    1600,
+    1600
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.0025,
+   "bbox": [
+    0,
+    3,
+    1599,
+    1598
+   ],
+   "clutter_n": 16,
+   "clutter_frac": 0.25394,
+   "mask_frac": 0.5807,
+   "main_comp_frac": 0.8043,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.88,
+   "near_marks_frac": 0.15505,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.8866,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.5,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.94,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.5799,
+   "bbox": [
+    131,
+    47,
+    367,
+    454
+   ],
+   "clutter_n": 21,
+   "clutter_frac": 0.00846,
+   "mask_frac": 0.1729,
+   "main_comp_frac": 1.0,
+   "dup_of": 1,
+   "usable": false,
+   "sec": 1.39,
+   "near_marks_frac": 0.00247,
+   "class_label": "stool",
+   "class_label_score": 0.729
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_08.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 8,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_09.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 9,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-4/image_10.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/stool-4/09.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.004,
+   "bbox": [
+    0,
+    1,
+    500,
+    499
+   ],
+   "clutter_n": 21,
+   "clutter_frac": 0.2414,
+   "mask_frac": 0.5714,
+   "main_comp_frac": 0.8127,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.29,
+   "near_marks_frac": 0.17463,
+   "class_label": "none",
+   "class_label_score": 0.0
+  }
+ ],
+ "wardrobe#1": [
+  {
+   "k": 0,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_01.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/00.png",
+   "size": [
+    1500,
+    1500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    1500,
+    1500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9837,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 2.0,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 1,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_02.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/01.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "top",
+    "right"
+   ],
+   "aspect_wh": 1.0204,
+   "bbox": [
+    0,
+    1,
+    499,
+    490
+   ],
+   "clutter_n": 16,
+   "clutter_frac": 0.19426,
+   "mask_frac": 0.6986,
+   "main_comp_frac": 0.987,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.33,
+   "near_marks_frac": 0.10522,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 2,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_03.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/02.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "sam",
+   "touches_edge": [],
+   "aspect_wh": 0.9695,
+   "bbox": [
+    36,
+    22,
+    481,
+    481
+   ],
+   "clutter_n": 26,
+   "clutter_frac": 0.00109,
+   "mask_frac": 0.4336,
+   "main_comp_frac": 0.8717,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.47,
+   "near_marks_frac": 0.00128,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 3,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_04.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 4,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_05.jpg",
+   "png": null,
+   "size": [
+    500,
+    500
+   ],
+   "error": "No plain light background found along the image border.",
+   "usable": false,
+   "sec": 0.0
+  },
+  {
+   "k": 5,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_06.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/05.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.0,
+   "mask_source": "key",
+   "touches_edge": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0,
+   "bbox": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.9833,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.51,
+   "near_marks_frac": 0.0,
+   "class_label": "none",
+   "class_label_score": 0.0
+  },
+  {
+   "k": 6,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_07.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/06.png",
+   "size": [
+    500,
+    500
+   ],
+   "class_score": 0.458,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "aspect_wh": 1.0572,
+   "bbox": [
+    1,
+    28,
+    500,
+    500
+   ],
+   "clutter_n": 23,
+   "clutter_frac": 0.08305,
+   "mask_frac": 0.7746,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.48,
+   "near_marks_frac": 0.0228,
+   "class_label": "wardrobe",
+   "class_label_score": 0.404
+  },
+  {
+   "k": 7,
+   "src": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/wardrobe-1/image_08.jpg",
+   "png": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r5/april_prep/wardrobe-1/07.png",
+   "size": [
+    125,
+    125
+   ],
+   "class_score": 0.321,
+   "mask_source": "sam",
+   "touches_edge": [
+    "left",
+    "right"
+   ],
+   "aspect_wh": 1.3021,
+   "bbox": [
+    0,
+    16,
+    125,
+    112
+   ],
+   "clutter_n": 0,
+   "clutter_frac": 0.0,
+   "mask_frac": 0.5786,
+   "main_comp_frac": 1.0,
+   "dup_of": null,
+   "usable": false,
+   "sec": 1.29,
+   "near_marks_frac": 0.0,
+   "class_label": "wardrobe",
+   "class_label_score": 0.212
+  }
+ ]
+}

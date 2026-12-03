@@ -1,0 +1,43 @@
+{
+  "name": "shelf#1",
+  "url": "https://www.amazon.com/gp/aw/d/B0CGRGFR4C/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=ef7fb16861f9dbbd611ed9c848f3858b&hsa_cr_id=0&qid=1775549164&sr=1-3-f02f01d6-adaf-4bef-9a7c-29308eff9043&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=jFsU0&content-id=amzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9%3Aamzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_p=d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_r=4JA7AK0781RYWFDCNH1N&pd_rd_wg=Zb46y&pd_rd_r=73b06671-57a5-4128-9abb-b5ba9136f624&th=1",
+  "object_type": "shelf",
+  "site": "amazon",
+  "page_title": "Amazon.com: FOTOSOK 6 Tier Tall Bookshelf Bookcase with Open Display Shelves, Light Oak | Industrial Tall Bookcases with Storage, Freestanding Book Shelf for Home Office, School Library , Living Room, Narrow Space : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:23:15",
+  "runtime_seconds": 6.85,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/816qNjWwDvL._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/415GmGdR4ZL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51RQfbxZKAL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41jIql89ZKL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51A1m5wTqML.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/511Q4FseX7L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51F040RaaHL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/81j6Crz8PTL.SS125_PKplay-button-mb-image-grid-small_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/shelf#1/images/image_08.jpg"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+ "meshes": [
+  {
+   "object_type": "bed",
+   "name": "bed#1",
+   "standardized_dimensions": {
+    "l": 79.9,
+    "w": 57.1,
+    "h": 35.4
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/bed-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "bed",
+   "name": "bed#2",
+   "standardized_dimensions": {
+    "l": 77.5,
+    "w": 39.8,
+    "h": 39.3
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/bed-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "bed",
+   "name": "bed#3",
+   "standardized_dimensions": {
+    "l": 78.23,
+    "w": 57.17,
+    "h": 45.08
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/bed-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "bed",
+   "name": "bed#4",
+   "standardized_dimensions": {
+    "l": 81.69,
+    "w": 59.45,
+    "h": 47.2
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/bed-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "bed",
+   "name": "bed#5",
+   "standardized_dimensions": {
+    "l": 83.125,
+    "w": 63.375,
+    "h": 45.625
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/bed-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "cabinet",
+   "name": "cabinet#1",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 38.9,
+    "h": 20.6
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/cabinet-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "cabinet",
+   "name": "cabinet#2",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 23.6,
+    "h": 31.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/cabinet-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "cabinet",
+   "name": "cabinet#3",
+   "standardized_dimensions": {
+    "l": 15.75,
+    "w": 31.5,
+    "h": 31.7
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/cabinet-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "cabinet",
+   "name": "cabinet#4",
+   "standardized_dimensions": {
+    "l": 14.9,
+    "w": 30.0,
+    "h": 31.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/cabinet-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "cabinet",
+   "name": "cabinet#5",
+   "standardized_dimensions": {
+    "l": 19.625,
+    "w": 40.125,
+    "h": 39.625
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/cabinet-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "chair",
+   "name": "chair#1",
+   "standardized_dimensions": {
+    "l": 29.0,
+    "w": 24.0,
+    "h": 34.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/chair-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "chair",
+   "name": "chair#2",
+   "standardized_dimensions": {
+    "l": 21.7,
+    "w": 21.1,
+    "h": 33.1
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/chair-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "chair",
+   "name": "chair#3",
+   "standardized_dimensions": {
+    "l": 22.8,
+    "w": 22.2,
+    "h": 40.4
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/chair-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "chair",
+   "name": "chair#4",
+   "standardized_dimensions": {
+    "l": 17.9,
+    "w": 18.3,
+    "h": 30.4
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/chair-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "chair",
+   "name": "chair#5",
+   "standardized_dimensions": {
+    "l": 21.625,
+    "w": 19.25,
+    "h": 31.875
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/chair-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "couch",
+   "name": "couch#1",
+   "standardized_dimensions": {
+    "l": 30.0,
+    "w": 68.0,
+    "h": 35.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/couch-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "couch",
+   "name": "couch#2",
+   "standardized_dimensions": {
+    "l": 31.0,
+    "w": 62.0,
+    "h": 33.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/couch-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "couch",
+   "name": "couch#3",
+   "standardized_dimensions": {
+    "l": 32.3,
+    "w": 66.1,
+    "h": 30.7
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/couch-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "couch",
+   "name": "couch#4",
+   "standardized_dimensions": {
+    "l": 100.5,
+    "w": 29.5,
+    "h": 33.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/couch-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "couch",
+   "name": "couch#5",
+   "standardized_dimensions": {
+    "l": 31.125,
+    "w": 57.875,
+    "h": 30.375
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/couch-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "desk",
+   "name": "desk#1",
+   "standardized_dimensions": {
+    "l": 19.7,
+    "w": 39.3,
+    "h": 30.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/desk-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "desk",
+   "name": "desk#2",
+   "standardized_dimensions": {
+    "l": 24.0,
+    "w": 48.0,
+    "h": 28.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/desk-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "desk",
+   "name": "desk#3",
+   "standardized_dimensions": {
+    "l": 46.0,
+    "w": 23.5,
+    "h": 29.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/desk-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "desk",
+   "name": "desk#4",
+   "standardized_dimensions": {
+    "l": 63.0,
+    "w": 31.5,
+    "h": 29.52
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/desk-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "desk",
+   "name": "desk#5",
+   "standardized_dimensions": {
+    "l": 55.125,
+    "w": 23.625,
+    "h": 28.75
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/desk-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "lamp",
+   "name": "lamp#1",
+   "standardized_dimensions": {
+    "l": 4.5,
+    "w": 4.5,
+    "h": 9.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/lamp-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "lamp",
+   "name": "lamp#2",
+   "standardized_dimensions": {
+    "l": 7.87,
+    "w": 7.87,
+    "h": 14.2
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/lamp-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "lamp",
+   "name": "lamp#3",
+   "standardized_dimensions": {
+    "l": 5.9,
+    "w": 5.9,
+    "h": 9.6
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/lamp-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "lamp",
+   "name": "lamp#4",
+   "standardized_dimensions": {
+    "l": 13.0,
+    "w": 13.0,
+    "h": 60.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/lamp-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "lamp",
+   "name": "lamp#5",
+   "standardized_dimensions": {
+    "l": 9.0,
+    "w": 9.0,
+    "h": 22.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/lamp-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "shelf",
+   "name": "shelf#1",
+   "standardized_dimensions": {
+    "l": 9.3,
+    "w": 23.6,
+    "h": 70.9
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/shelf-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "shelf",
+   "name": "shelf#2",
+   "standardized_dimensions": {
+    "l": 10.2,
+    "w": 23.6,
+    "h": 63.4
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/shelf-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "shelf",
+   "name": "shelf#3",
+   "standardized_dimensions": {
+    "l": 6.0,
+    "w": 8.0,
+    "h": 42.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/shelf-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "shelf",
+   "name": "shelf#4",
+   "standardized_dimensions": {
+    "l": 35.2,
+    "w": 12.5,
+    "h": 69.9
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/shelf-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "shelf",
+   "name": "shelf#5",
+   "standardized_dimensions": {
+    "l": 9.125,
+    "w": 14.5,
+    "h": 39.625
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/shelf-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "stool",
+   "name": "stool#1",
+   "standardized_dimensions": {
+    "l": 9.3,
+    "w": 9.3,
+    "h": 9.3
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/stool-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "stool",
+   "name": "stool#2",
+   "standardized_dimensions": {
+    "l": 10.5,
+    "w": 13.0,
+    "h": 11.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/stool-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "stool",
+   "name": "stool#3",
+   "standardized_dimensions": {
+    "l": 11.4,
+    "w": 17.7,
+    "h": 17.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/stool-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "stool",
+   "name": "stool#4",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 11.8,
+    "h": 27.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/stool-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "stool",
+   "name": "stool#5",
+   "standardized_dimensions": {
+    "l": 10.625,
+    "w": 10.625,
+    "h": 11.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/stool-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "table",
+   "name": "table#1",
+   "standardized_dimensions": {
+    "l": 23.62,
+    "w": 39.4,
+    "h": 29.53
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/table-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "table",
+   "name": "table#2",
+   "standardized_dimensions": {
+    "l": 23.6,
+    "w": 63.0,
+    "h": 30.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/table-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "table",
+   "name": "table#3",
+   "standardized_dimensions": {
+    "l": 63.0,
+    "w": 23.6,
+    "h": 29.5
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/table-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "table",
+   "name": "table#4",
+   "standardized_dimensions": {
+    "l": 19.0,
+    "w": 15.0,
+    "h": 19.25
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/table-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "table",
+   "name": "table#5",
+   "standardized_dimensions": {
+    "l": 39.0,
+    "w": 39.0,
+    "h": 29.0
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/table-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "wardrobe",
+   "name": "wardrobe#1",
+   "standardized_dimensions": {
+    "l": 20.0,
+    "w": 38.0,
+    "h": 70.3
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/wardrobe-1_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#1.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "wardrobe",
+   "name": "wardrobe#2",
+   "standardized_dimensions": {
+    "l": 20.98,
+    "w": 40.0,
+    "h": 70.86
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/wardrobe-2_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#2.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "wardrobe",
+   "name": "wardrobe#3",
+   "standardized_dimensions": {
+    "l": 15.79,
+    "w": 31.69,
+    "h": 65.98
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/wardrobe-3_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#3.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "wardrobe",
+   "name": "wardrobe#4",
+   "standardized_dimensions": {
+    "l": 19.625,
+    "w": 31.5,
+    "h": 67.375
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/wardrobe-4_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#4.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  },
+  {
+   "object_type": "wardrobe",
+   "name": "wardrobe#5",
+   "standardized_dimensions": {
+    "l": 30.71,
+    "w": 19.7,
+    "h": 70.87
+   },
+   "path": "/home/davin123/PreviewAR_project/rrmse_study/run8_tests/meshes/gmv/wardrobe-5_6007071.glb",
+   "input_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#5.png",
+   "hunyuan_remove_background": false,
+   "seed": 6007071,
+   "status": "ok"
+  }
+ ]
+}

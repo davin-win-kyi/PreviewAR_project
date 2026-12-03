@@ -1,0 +1,43 @@
+{
+  "name": "desk#2",
+  "url": "https://www.amazon.com/gp/aw/d/B07Q419RSC/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=d0e4236abc194687c132092ddaa02454&hsa_cr_id=0&qid=1775548937&sr=1-3-f02f01d6-adaf-4bef-9a7c-29308eff9043&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=qQ3l4&content-id=amzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9%3Aamzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_p=d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_r=BQ10T5SAVG024CV24ZZR&pd_rd_wg=keB9I&pd_rd_r=5c17af08-126b-43fb-828c-637c25a6ab16&th=1",
+  "object_type": "desk",
+  "site": "amazon",
+  "page_title": "Amazon.com: SHW 48-Inch Commercial-Grade Office Computer Desk, Maple | 10-Year Limited Warranty : Home & Kitchen",
+  "scraped_at": "2026-11-28T12:22:35",
+  "runtime_seconds": 7.35,
+  "images": [
+    {
+      "url": "https://m.media-amazon.com/images/I/71gZtWspXpL._AC_SL1500_.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_01.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41ujguP-MWL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_02.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51ydoWSL7lL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_03.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41-+G0KV97L.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_04.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/41Pm2hmS2VL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_05.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51IaQwsK9hL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_06.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51T6ZAm2etL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_07.jpg"
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51qcgomy+bL.jpg",
+      "local_path": "/home/davin123/PreviewAR_project/rrmse_study/webscrape_run3/desk#2/images/image_08.jpg"
+    }
+  ]
+}

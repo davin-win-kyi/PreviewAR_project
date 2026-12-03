@@ -1,0 +1,314 @@
+{
+ "bed_mvfront_135": {
+  "object": "bed",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   60,
+   80,
+   40
+  ],
+  "cam_dist_m": 7.913330316543524
+ },
+ "bed_mvleft_135": {
+  "object": "bed",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   60,
+   80,
+   40
+  ],
+  "cam_dist_m": 11.130870342254607
+ },
+ "bed_mvback_135": {
+  "object": "bed",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   60,
+   80,
+   40
+  ],
+  "cam_dist_m": 7.565730333328105
+ },
+ "bed_mvright_135": {
+  "object": "bed",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   60,
+   80,
+   40
+  ],
+  "cam_dist_m": 11.130870342254607
+ },
+ "wardrobe_mvfront_135": {
+  "object": "wardrobe",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   32,
+   20,
+   68
+  ],
+  "cam_dist_m": 10.136441707611208
+ },
+ "wardrobe_mvleft_135": {
+  "object": "wardrobe",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   32,
+   20,
+   68
+  ],
+  "cam_dist_m": 10.069414615631
+ },
+ "wardrobe_mvback_135": {
+  "object": "wardrobe",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   32,
+   20,
+   68
+  ],
+  "cam_dist_m": 9.938415050506421
+ },
+ "wardrobe_mvright_135": {
+  "object": "wardrobe",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   32,
+   20,
+   68
+  ],
+  "cam_dist_m": 10.159570217132678
+ },
+ "dresser_mvfront_135": {
+  "object": "dresser",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   39,
+   12,
+   21
+  ],
+  "cam_dist_m": 6.8556993007661475
+ },
+ "dresser_mvleft_135": {
+  "object": "dresser",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   39,
+   12,
+   21
+  ],
+  "cam_dist_m": 5.144365072250313
+ },
+ "dresser_mvback_135": {
+  "object": "dresser",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   39,
+   12,
+   21
+  ],
+  "cam_dist_m": 6.73551726341257
+ },
+ "dresser_mvright_135": {
+  "object": "dresser",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   39,
+   12,
+   21
+  ],
+  "cam_dist_m": 4.90222334861752
+ },
+ "bookcase_mvfront_135": {
+  "object": "bookcase",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   24,
+   10,
+   70
+  ],
+  "cam_dist_m": 10.324951648712005
+ },
+ "bookcase_mvleft_135": {
+  "object": "bookcase",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   24,
+   10,
+   70
+  ],
+  "cam_dist_m": 10.411329746246377
+ },
+ "bookcase_mvback_135": {
+  "object": "bookcase",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   24,
+   10,
+   70
+  ],
+  "cam_dist_m": 10.324952602386464
+ },
+ "bookcase_mvright_135": {
+  "object": "bookcase",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   24,
+   10,
+   70
+  ],
+  "cam_dist_m": 10.411329746246377
+ },
+ "table_mvfront_135": {
+  "object": "table",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   40,
+   24,
+   30
+  ],
+  "cam_dist_m": 6.964250802993748
+ },
+ "table_mvleft_135": {
+  "object": "table",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   40,
+   24,
+   30
+  ],
+  "cam_dist_m": 5.18995070457469
+ },
+ "table_mvback_135": {
+  "object": "table",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   40,
+   24,
+   30
+  ],
+  "cam_dist_m": 6.7767126560210045
+ },
+ "table_mvright_135": {
+  "object": "table",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   40,
+   24,
+   30
+  ],
+  "cam_dist_m": 5.182729959487853
+ },
+ "sofa_mvfront_135": {
+  "object": "sofa",
+  "view": "mvfront",
+  "lens": 135,
+  "az": 0,
+  "el": 0,
+  "dims_in": [
+   84,
+   35,
+   33
+  ],
+  "cam_dist_m": 11.717385768890491
+ },
+ "sofa_mvleft_135": {
+  "object": "sofa",
+  "view": "mvleft",
+  "lens": 135,
+  "az": 90,
+  "el": 0,
+  "dims_in": [
+   84,
+   35,
+   33
+  ],
+  "cam_dist_m": 6.798609495163005
+ },
+ "sofa_mvback_135": {
+  "object": "sofa",
+  "view": "mvback",
+  "lens": 135,
+  "az": 180,
+  "el": 0,
+  "dims_in": [
+   84,
+   35,
+   33
+  ],
+  "cam_dist_m": 11.663630962371894
+ },
+ "sofa_mvright_135": {
+  "object": "sofa",
+  "view": "mvright",
+  "lens": 135,
+  "az": 270,
+  "el": 0,
+  "dims_in": [
+   84,
+   35,
+   33
+  ],
+  "cam_dist_m": 6.326573133468786
+ }
+}

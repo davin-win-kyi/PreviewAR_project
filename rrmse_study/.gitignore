@@ -1,0 +1,12 @@
+# Only the study's code, notes and result tables go into git. The meshes (.glb),
+# images (.png/.jpg) and symlinks add up to about 4.5 GB and stay on the
+# machine that ran the study.
+*
+!*/
+!.gitignore
+!*.md
+!*.py
+!*.sh
+!*.json
+!*.jsonl
+!*.part

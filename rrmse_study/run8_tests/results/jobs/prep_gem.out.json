@@ -1,0 +1,702 @@
+{
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0181,
+  "object_aspect_wh": 1.3033,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0456,
+  "object_aspect_wh": 2.0023,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0166,
+  "object_aspect_wh": 1.9705,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0204,
+  "object_aspect_wh": 1.7525,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0299,
+  "object_aspect_wh": 1.6262,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0445,
+  "object_aspect_wh": 1.616,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0355,
+  "object_aspect_wh": 1.5337,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.052,
+  "object_aspect_wh": 1.6309,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0165,
+  "object_aspect_wh": 1.5043,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/bed-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0317,
+  "object_aspect_wh": 1.6959,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0145,
+  "object_aspect_wh": 1.7888,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0199,
+  "object_aspect_wh": 1.1451,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0101,
+  "object_aspect_wh": 0.731,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0155,
+  "object_aspect_wh": 0.3831,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0077,
+  "object_aspect_wh": 1.0224,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0225,
+  "object_aspect_wh": 0.4947,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0146,
+  "object_aspect_wh": 0.97,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0144,
+  "object_aspect_wh": 0.5998,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.012,
+  "object_aspect_wh": 0.9591,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/cabinet-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0126,
+  "object_aspect_wh": 0.4224,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0169,
+  "object_aspect_wh": 0.7186,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0265,
+  "object_aspect_wh": 0.7829,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0213,
+  "object_aspect_wh": 0.6188,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0299,
+  "object_aspect_wh": 0.6621,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0204,
+  "object_aspect_wh": 0.5871,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0238,
+  "object_aspect_wh": 0.5876,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0258,
+  "object_aspect_wh": 0.5317,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0221,
+  "object_aspect_wh": 0.5783,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0301,
+  "object_aspect_wh": 0.5293,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/chair-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.024,
+  "object_aspect_wh": 0.588,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.014,
+  "object_aspect_wh": 1.9072,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.014,
+  "object_aspect_wh": 0.8294,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0136,
+  "object_aspect_wh": 1.6822,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0171,
+  "object_aspect_wh": 0.7716,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0159,
+  "object_aspect_wh": 2.2199,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0142,
+  "object_aspect_wh": 0.9833,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0133,
+  "object_aspect_wh": 2.625,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0133,
+  "object_aspect_wh": 0.9117,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0137,
+  "object_aspect_wh": 1.7233,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/couch-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0131,
+  "object_aspect_wh": 0.8681,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0287,
+  "object_aspect_wh": 1.3612,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.017,
+  "object_aspect_wh": 0.8229,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0685,
+  "object_aspect_wh": 1.6986,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0368,
+  "object_aspect_wh": 0.7874,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0633,
+  "object_aspect_wh": 1.5113,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0499,
+  "object_aspect_wh": 0.7052,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0402,
+  "object_aspect_wh": 2.2843,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0464,
+  "object_aspect_wh": 1.2703,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0232,
+  "object_aspect_wh": 1.6899,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/desk-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0272,
+  "object_aspect_wh": 0.8453,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0235,
+  "object_aspect_wh": 0.4684,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0174,
+  "object_aspect_wh": 0.4689,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0273,
+  "object_aspect_wh": 0.5225,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0194,
+  "object_aspect_wh": 0.5213,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0227,
+  "object_aspect_wh": 0.5606,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0265,
+  "object_aspect_wh": 0.5588,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0422,
+  "object_aspect_wh": 0.2367,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.049,
+  "object_aspect_wh": 0.2353,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0236,
+  "object_aspect_wh": 0.4021,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/lamp-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0233,
+  "object_aspect_wh": 0.4021,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0237,
+  "object_aspect_wh": 0.3972,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0188,
+  "object_aspect_wh": 0.2857,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0456,
+  "object_aspect_wh": 0.4026,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0442,
+  "object_aspect_wh": 0.2141,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0414,
+  "object_aspect_wh": 0.3302,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0253,
+  "object_aspect_wh": 0.2532,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0191,
+  "object_aspect_wh": 0.5046,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0221,
+  "object_aspect_wh": 0.2647,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0396,
+  "object_aspect_wh": 0.3965,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/shelf-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0334,
+  "object_aspect_wh": 0.2572,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0369,
+  "object_aspect_wh": 0.9377,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0367,
+  "object_aspect_wh": 0.9377,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0148,
+  "object_aspect_wh": 1.1612,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0144,
+  "object_aspect_wh": 1.1789,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0493,
+  "object_aspect_wh": 0.9714,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0444,
+  "object_aspect_wh": 0.756,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.054,
+  "object_aspect_wh": 0.5397,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0597,
+  "object_aspect_wh": 0.5397,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.057,
+  "object_aspect_wh": 0.8044,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/stool-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.075,
+  "object_aspect_wh": 0.7949,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0608,
+  "object_aspect_wh": 1.8745,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.056,
+  "object_aspect_wh": 1.3298,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0241,
+  "object_aspect_wh": 2.4971,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0523,
+  "object_aspect_wh": 0.9317,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0435,
+  "object_aspect_wh": 2.0637,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0313,
+  "object_aspect_wh": 0.9261,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0398,
+  "object_aspect_wh": 0.9379,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0359,
+  "object_aspect_wh": 1.0046,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0369,
+  "object_aspect_wh": 1.3838,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/table-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0359,
+  "object_aspect_wh": 1.3822,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-1_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0156,
+  "object_aspect_wh": 0.5795,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-1_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0151,
+  "object_aspect_wh": 0.3494,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-2_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0179,
+  "object_aspect_wh": 0.5642,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-2_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0168,
+  "object_aspect_wh": 0.4284,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-3_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.015,
+  "object_aspect_wh": 0.4636,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-3_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0194,
+  "object_aspect_wh": 0.2494,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-4_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0126,
+  "object_aspect_wh": 0.5017,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-4_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0154,
+  "object_aspect_wh": 0.2898,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-5_front.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0211,
+  "object_aspect_wh": 0.4683,
+  "touches_edge": []
+ },
+ "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/r8/prep_gem/wardrobe-5_side.png": {
+  "status": "ok",
+  "mask_source": "sam",
+  "keyed_pixels_dropped": 0.0207,
+  "object_aspect_wh": 0.3226,
+  "touches_edge": []
+ }
+}

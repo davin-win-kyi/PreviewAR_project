@@ -1,0 +1,463 @@
+<div class="wrap">
+  <header>
+    <span class="label">PreviewAR · run 7 · depth-first photo choice and Hunyuan3D-2.1 · run 3's 50 products</span>
+    <h1 id="title"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="facts" id="facts"></div>
+  </header>
+
+  <section aria-labelledby="h-answer">
+    <div class="sec-head">
+      <span class="label">1 · The short answer</span>
+      <h2 id="h-answer">What choosing photos for depth did to the mean</h2>
+    </div>
+    <div class="prose" id="answer-prose"></div>
+    <div class="panel">
+      <h3>Change in mean RRMSE against run 6, same 50 products and same seed</h3>
+      <div class="legend" id="lg-arms"></div>
+      <div class="chart" id="ch-arms"></div>
+      <p class="note" id="arms-note"></p>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-arms"></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-pick">
+    <div class="sec-head">
+      <span class="label">2 · Choosing photos for depth</span>
+      <h2 id="h-pick">What the listings offer, and what the new ranking picked</h2>
+    </div>
+    <div class="prose" id="pick-prose"></div>
+    <div class="panel">
+      <h3>The bed listings' photos, with each bed's current image first (C)</h3>
+      <img class="wideimg" src="assets/img/sheet_bed.jpg" alt="Contact sheet of the five bed listings' photos: room scenes with bedding, close-ups, infographics, and a dimension drawing of the bare frame for beds 1, 3 and 4. Bed 2 has no photos." loading="lazy">
+      <p class="note" id="sheet-note"></p>
+    </div>
+    <div class="panel">
+      <h3>The 22 products whose image changed: current image, then the depth-first pick</h3>
+      <div class="picks" id="picks"></div>
+      <p class="note" id="picks-note"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cats">
+    <div class="sec-head">
+      <span class="label">3 · By category</span>
+      <h2 id="h-cats">Beds improved; tables, stools and cabinets got worse</h2>
+    </div>
+    <div class="prose" id="cats-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>Mean RRMSE of the products that changed, by category</h3>
+        <div class="legend" id="lg-cats"></div>
+        <div class="chart" id="ch-cats"></div>
+        <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-cats"></div></details>
+      </div>
+      <div class="panel">
+        <h3>The two redraws that misled Hunyuan most, and the listing's drawings</h3>
+        <img class="wideimg" src="assets/img/beds_redraw.jpg" alt="bed 1 as Gemini redrew it, at eye level with a footboard, next to the listing's drawing of the bare platform frame from above a corner; then the same pair for bed 4." loading="lazy">
+        <p class="note" id="redraw-note"></p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Every product that changed image</h3>
+      <div class="legend" id="lg-prods"></div>
+      <div class="chart" id="ch-prods"></div>
+      <details class="tv"><summary>Show as a table</summary><div class="table-wrap" id="tb-prods"></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-3d">
+    <div class="sec-head">
+      <span class="label">4 · The meshes</span>
+      <h2 id="h-3d">Every product in 3D</h2>
+    </div>
+    <div class="prose" id="bench-prose"></div>
+    <div class="bench" id="bench">
+      <nav class="picker" id="picker" aria-label="Products"></nav>
+      <article class="detail panel" id="detail" aria-live="polite">
+        <div class="detail-head"><h3 id="d-name"></h3><span class="meta" id="d-meta"></span></div>
+        <div class="meshes">
+          <div class="inputs"><img id="d-photo" alt=""><span class="figcap" id="d-photo-cap"></span><img id="d-pick" alt="" hidden><span class="figcap" id="d-pick-cap" hidden></span></div>
+          <div class="mesh"><div class="stage" id="st-a" role="img" aria-label="Run 6 mesh"><span class="stage-msg">Loading 3D…</span></div><span class="figcap" id="cap-a"></span></div>
+          <div class="mesh"><div class="stage" id="st-b" role="img" aria-label="Run 7 mesh"><span class="stage-msg">Loading 3D…</span></div><span class="figcap" id="cap-b"></span>
+            <div class="tabs btabs" role="group" aria-label="Right-hand mesh" id="btabs"><button type="button" data-v="r7" aria-pressed="true">Run 7</button><button type="button" data-v="df" aria-pressed="false">Depth-first test</button></div>
+          </div>
+        </div>
+        <div class="tools">
+          <label><input type="checkbox" id="link" checked> Move both views together</label>
+          <label><input type="checkbox" id="bbox" checked> Show bounding box</label>
+          <label><input type="checkbox" id="untex"> Hide texture</label>
+          <button type="button" id="reset">Reset view</button>
+          <span>Drag to orbit, scroll or pinch to zoom.</span>
+        </div>
+        <div class="table-wrap" id="d-table"></div>
+      </article>
+    </div>
+    <p class="note" id="bench-note"></p>
+  </section>
+
+  <section aria-labelledby="h-draw">
+    <div class="sec-head">
+      <span class="label">5 · Drawings</span>
+      <h2 id="h-draw">Dimension lines become part of the mesh unless they're erased</h2>
+    </div>
+    <div class="prose" id="draw-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>table#1 and desk#3: cut out as before (left), with strokes erased (right)</h3>
+        <img class="wideimg" src="assets/img/strokes.jpg" alt="The table 1 and desk 3 drawings cut out with their dimension lines and labels still attached, then the same drawings with those strokes erased." loading="lazy">
+        <p class="note" id="strokes-note"></p>
+      </div>
+      <div class="panel">
+        <h3>Meshes from the first cutouts: input, mesh, mesh from the front, run 6's mesh</h3>
+        <img class="wideimg" src="assets/img/fails.jpg" alt="Four rows: lamp 5 with its cord built into the base, table 1 and desk 3 with thin plates where the dimension lines were, and stool 5, each beside run 6's mesh." loading="lazy">
+        <p class="note" id="fails-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-floor">
+    <div class="sec-head">
+      <span class="label">6 · Floor slabs</span>
+      <h2 id="h-floor">Drawings make Hunyuan3D-2.1 build floors more often</h2>
+    </div>
+    <div class="prose" id="floor-prose"></div>
+    <div class="panel">
+      <h3>couch#1 at the second seed: input, mesh with a raised slab, side view, and after the clean-up (from above and below)</h3>
+      <img class="wideimg" src="assets/img/odd1.jpg" alt="couch 1's drawing, then its mesh standing in a large thin square slab at the height of its base, with the legs poking through underneath." loading="lazy">
+      <img class="wideimg" src="assets/img/couch1_fixed.jpg" alt="couch 1's mesh after the clean-up, the slab gone apart from a patch under the seat, seen from above, the side and below." loading="lazy">
+      <p class="note" id="floor-note"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-run7">
+    <div class="sec-head">
+      <span class="label">7 · Run 7</span>
+      <h2 id="h-run7">The pipeline end to end with Hunyuan3D-2.1</h2>
+    </div>
+    <div class="prose" id="run7-prose"></div>
+    <div class="split">
+      <div class="panel">
+        <h3>Commands</h3>
+        <pre class="cmd" id="cmd"></pre>
+        <p class="note" id="cmd-note"></p>
+      </div>
+      <div class="panel">
+        <h3>Run 7 by category</h3>
+        <div class="table-wrap" id="tb-run7"></div>
+        <p class="note" id="run7-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-left">
+    <div class="sec-head">
+      <span class="label">8 · What is left</span>
+      <h2 id="h-left">Where the remaining error is</h2>
+    </div>
+    <div class="prose" id="left-prose"></div>
+    <div class="panel">
+      <div class="table-wrap" id="tb-left"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-next">
+    <div class="sec-head">
+      <span class="label">9 · Next steps</span>
+      <h2 id="h-next">What to try next</h2>
+    </div>
+    <ol class="recs" id="recs"></ol>
+  </section>
+
+  <section aria-labelledby="h-files">
+    <div class="sec-head">
+      <span class="label">10 · Files</span>
+      <h2 id="h-files">Where everything is saved</h2>
+    </div>
+    <ul class="files" id="files"></ul>
+  </section>
+  <footer id="footer"></footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const $ = id => document.getElementById(id);
+  const NS = "http://www.w3.org/2000/svg";
+  const pct = v => v == null ? "–" : v.toFixed(2) + "%";
+  const pts = v => Math.abs(v) < 0.005 ? "0.00" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(2);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function txt(parent, x, y, s, attrs) { const t = el("text", Object.assign({ x, y }, attrs || {}), parent); t.textContent = s; return t; }
+  const tip = $("tip");
+  function showTip(html, ev) {
+    tip.innerHTML = html; tip.hidden = false;
+    const r = tip.getBoundingClientRect();
+    let x, y;
+    if (ev && ev.clientX != null && ev.type !== "focus") { x = ev.clientX + 14; y = ev.clientY + 14; }
+    else { const b = ev.target.getBoundingClientRect(); x = b.right + 8; y = b.top; }
+    if (x + r.width > innerWidth - 8) x = Math.max(8, x - r.width - 28);
+    if (y + r.height > innerHeight - 8) y = Math.max(8, innerHeight - r.height - 8);
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+  function hover(node, html) {
+    node.setAttribute("tabindex", "0");
+    node.addEventListener("mousemove", e => showTip(html(), e));
+    node.addEventListener("mouseleave", hideTip);
+    node.addEventListener("focus", e => showTip(html(), e));
+    node.addEventListener("blur", hideTip);
+  }
+  function mount(container, draw) {
+    let last = 0, raf = 0;
+    const go = () => { raf = 0; const w = Math.round(container.clientWidth); if (!w || w === last) return; last = w; container.innerHTML = ""; container.appendChild(draw(Math.max(280, w))); };
+    new ResizeObserver(() => { if (!raf) raf = requestAnimationFrame(go); }).observe(container);
+    go();
+  }
+  const prose = (id, arr) => { if ($(id)) $(id).innerHTML = (arr || []).map(p => `<p>${p}</p>`).join(""); };
+  function table(id, head, rows, num) {
+    const isNum = i => num ? num[i] : i > 0;
+    $(id).innerHTML = `<table><thead><tr>${head.map((h, i) => `<th class="${isNum(i) ? "" : "txt"}">${h}</th>`).join("")}</tr></thead><tbody>` +
+      rows.map(r => `<tr>${r.map((c, i) => `<td class="${isNum(i) ? "num" : "txt"}">${c === "" ? "–" : c}</td>`).join("")}</tr>`).join("") + `</tbody></table>`;
+  }
+  const cls = d => d < -0.25 ? "good" : d > 0.25 ? "bad" : "flat";
+  const T = D.text;
+
+  // ---------- header and prose
+  $("title").textContent = T.title;
+  $("lede").innerHTML = T.lede;
+  $("facts").innerHTML = D.facts.map(f => `<div class="fact"><span class="label">${f.label}</span><span class="value">${f.value}</span><p>${f.note}</p></div>`).join("");
+  for (const k of ["answer", "pick", "cats", "bench", "draw", "floor", "run7", "left"]) prose(k + "-prose", T[k]);
+  for (const k of ["arms", "sheet", "picks", "redraw", "bench", "strokes", "fails", "floor", "cmd", "run7"]) if ($(k + "-note")) $(k + "-note").innerHTML = T[k + "_note"] || "";
+  $("cmd").textContent = T.cmd;
+  $("recs").innerHTML = T.recs.map(r => `<li>${r}</li>`).join("");
+  $("files").innerHTML = T.files.map(f => `<li>${f}</li>`).join("");
+  $("footer").innerHTML = T.footer.map(p => `<p>${p}</p>`).join("");
+  document.querySelectorAll("img.wideimg").forEach(i => { i.style.width = "100%"; i.style.maxWidth = "100%"; i.style.height = "auto"; i.style.border = "1px solid var(--line)"; i.style.borderRadius = "8px"; i.style.background = "#fff"; i.style.display = "block"; });
+
+  // ---------- 1: change in mean RRMSE with 95% intervals
+  (function () {
+    const rows = D.arms;
+    $("lg-arms").innerHTML = `<span class="k"><span class="dot" style="background:var(--s1)"></span>change in the mean (50 products)</span>` +
+      `<span class="k"><span class="bar" style="background:var(--axis);height:3px"></span>95% interval (bootstrap over products)</span>` +
+      `<span class="k"><span class="dot" style="background:var(--faint)"></span>reference: a different seed, nothing else changed</span>`;
+    mount($("ch-arms"), W => {
+      const narrow = W < 560;
+      const rowH = narrow ? 44 : 30, top = 30, left = narrow ? 12 : 330, right = narrow ? 12 : 150, H = top + rows.length * rowH + 24;
+      const lo = Math.min(-1, ...rows.map(r => r.lo)), hi = Math.max(0.5, ...rows.map(r => r.hi));
+      const xMin = Math.floor(lo * 2) / 2, xMax = Math.ceil(hi * 2) / 2;
+      const x = v => left + (W - left - right) * (v - xMin) / (xMax - xMin);
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Change in mean RRMSE for each test, with 95% intervals" });
+      const step = (xMax - xMin) > 4 ? 1 : 0.5;
+      for (let v = xMin; v <= xMax + 1e-9; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 8, y2: H - 6, class: Math.abs(v) < 1e-9 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 16, (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(step < 1 ? 1 : 0), { "text-anchor": "middle", class: "t-data" });
+      }
+      txt(svg, x(0) - 6, H - 2, "← lower error", { "text-anchor": "end", class: "" });
+      rows.forEach((r, i) => {
+        const y0 = top + i * rowH, y = narrow ? y0 + 30 : y0 + rowH / 2;
+        const g = el("g", { class: "ci-row" }, svg);
+        el("rect", { x: 0, y: y0 + 1, width: W, height: rowH - 2, class: "hl", fill: "transparent", rx: 3 }, g);
+        const label = r.label + " · " + r.seed_label;
+        if (narrow) txt(g, left, y0 + 14, label, { "text-anchor": "start", class: "t-ink" });
+        else txt(g, left - 12, y + 4, label, { "text-anchor": "end", class: "t-ink" });
+        const col = r.ref ? "var(--faint)" : "var(--s1)";
+        el("line", { x1: x(r.lo), x2: x(r.hi), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 3, "stroke-linecap": "round" }, g);
+        el("circle", { cx: x(r.diff), cy: y, r: 5.5, fill: col, stroke: "var(--surface)", "stroke-width": 2 }, g);
+        if (!narrow) txt(g, W - right + 12, y + 4, `${pts(r.diff)} [${pts(r.lo)}, ${pts(r.hi)}]`, { "text-anchor": "start", class: "t-data" });
+        hover(g, () => `<b>${esc(r.label)}</b> · ${esc(r.seed_label)}<br>Mean RRMSE <span class="num">${pct(r.a)}</span> vs <span class="num">${pct(r.b)}</span> ${r.ref ? "at seed A" : "for run 6 at the same seed"}<br>` +
+          `Change <span class="num">${pts(r.diff)}</span> points, 95% interval <span class="num">[${pts(r.lo)}, ${pts(r.hi)}]</span>` +
+          (r.better != null ? `<br><span class="muted">${r.better} products better and ${r.worse} worse by more than 0.25 points</span>` : ""));
+      });
+      return svg;
+    });
+    table("tb-arms", ["Test", "Seed", "Mean RRMSE", "Run 6, same seed", "Change (points)", "95% interval", "Better / worse"],
+      rows.map(r => [esc(r.label), r.seed_label, pct(r.a), pct(r.b), `<span class="${cls(r.diff)}">${pts(r.diff)}</span>`, `${pts(r.lo)} to ${pts(r.hi)}`, r.better != null ? `${r.better} / ${r.worse}` : "–"]));
+  })();
+
+  // ---------- 2: the picks
+  $("picks").innerHTML = D.picks.map(p => {
+    const dA = p.d2A - p.r6A, dB = p.d2B - p.r6B;
+    return `<figure class="pickcard"><div class="head"><b>${esc(p.name)}</b><span class="pill ${p.depth === "more" ? "" : "flat"}" style="color:${p.depth === "more" ? "var(--accent)" : "var(--muted)"}">${p.kind === "drawing" ? "drawing" : "listing photo"}${p.depth === "more" ? " · more depth" : ""}</span></div>` +
+      `<div class="minilabels"><span>Current</span><span>Depth-first pick</span></div>` +
+      `<div class="imgs"><img src="${p.cur}" alt="${esc(p.name)}'s current image" loading="lazy"><img src="${p.pick}" alt="${esc(p.name)}'s depth-first pick, prepared" loading="lazy"></div>` +
+      `<figcaption class="cap"><span class="nums">Seed A <span class="${cls(dA)}">${pct(p.r6A)} → ${pct(p.d2A)}</span></span><span class="nums">Seed B <span class="${cls(dB)}">${pct(p.r6B)} → ${pct(p.d2B)}</span></span><span>${esc(p.reason)}</span></figcaption></figure>`;
+  }).join("");
+
+  // ---------- dumbbell: rows with two values (a = orange, b = blue)
+  function dumbbell(id, rows, A, B, tipFn, opts) {
+    opts = opts || {};
+    $("lg-" + id).innerHTML = `<span class="k"><span class="dot" style="background:var(--s2)"></span>${A}</span>` +
+      `<span class="k"><span class="dot" style="background:var(--s1)"></span>${B}</span>`;
+    mount($("ch-" + id), W => {
+      const rowH = opts.rowH || 17, top = 26, left = opts.left || 92, right = 22, H = top + rows.length * rowH + 10;
+      const maxV = Math.max(...rows.map(r => Math.max(r.a, r.b ?? 0)));
+      const xMax = Math.max(5, Math.ceil(maxV / 5) * 5);
+      const x = v => left + (W - left - right) * v / xMax;
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `RRMSE, ${A} and ${B}` });
+      const step = W < 520 && xMax > 10 ? 10 : (xMax > 10 ? 5 : 1);
+      for (let v = 0; v <= xMax; v += step) {
+        el("line", { x1: x(v), x2: x(v), y1: top - 6, y2: H - 6, class: v === 0 ? "axis" : "grid" }, svg);
+        txt(svg, x(v), 14, v + "%", { "text-anchor": "middle", class: "t-data" });
+      }
+      rows.forEach((r, i) => {
+        const y = top + i * rowH + rowH / 2;
+        const g = el("g", { class: "row" }, svg);
+        el("rect", { x: 0, y: y - rowH / 2, width: W, height: rowH, class: "hl", fill: "transparent", rx: 3 }, g);
+        txt(g, left - 10, y + 4, r.name, { "text-anchor": "end", class: "t-ink" });
+        if (r.b != null) el("line", { x1: x(Math.min(r.a, r.b)), x2: x(Math.max(r.a, r.b)), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 2, "stroke-linecap": "round" }, g);
+        el("circle", { cx: x(r.a), cy: y, r: 4.5, fill: "var(--s2)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        if (r.b != null) el("circle", { cx: x(r.b), cy: y, r: 4.5, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+        hover(g, () => tipFn(r));
+      });
+      return svg;
+    });
+  }
+
+  // ---------- 3: by category and by product (changed products only)
+  const LA = "Run 6 (current image)", LB = "Depth-first pick";
+  dumbbell("cats", D.cats.slice().sort((a, b) => b.r6A - a.r6A).map(c => ({ name: `${c.name} (${c.n})`, a: c.r6A, b: c.d2A, c })), LA, LB, r =>
+    `<b>${esc(r.c.name)}</b> · ${r.c.n} product${r.c.n > 1 ? "s" : ""} changed<br>Seed A: <span class="num">${pct(r.c.r6A)} → ${pct(r.c.d2A)}</span><br>Seed B: <span class="num">${pct(r.c.r6B)} → ${pct(r.c.d2B)}</span>`, { rowH: 26, left: 110 });
+  table("tb-cats", ["Category", "Changed", "Run 6, seed A", "Depth-first, seed A", "Run 6, seed B", "Depth-first, seed B"],
+    D.cats.map(c => [esc(c.name), c.n, pct(c.r6A), pct(c.d2A), pct(c.r6B), pct(c.d2B)]));
+  dumbbell("prods", D.picks.slice().sort((x, y) => (y.d2A - y.r6A) - (x.d2A - x.r6A)).map(p => ({ name: p.name, a: p.r6A, b: p.d2A, p })), LA, LB, r =>
+    `<b>${esc(r.p.name)}</b> · ${r.p.kind === "drawing" ? "listing drawing" : "listing photo"}<br>Seed A: <span class="num">${pct(r.p.r6A)} → ${pct(r.p.d2A)}</span><br>Seed B: <span class="num">${pct(r.p.r6B)} → ${pct(r.p.d2B)}</span>` +
+    (r.p.mismatch ? `<br><span class="muted">Listing doesn't describe the photo</span>` : ""), { rowH: 20, left: 96 });
+  table("tb-prods", ["Product", "Pick", "Run 6, seed A", "Depth-first, seed A", "Run 6, seed B", "Depth-first, seed B"],
+    D.picks.map(p => [esc(p.name), p.kind, pct(p.r6A), pct(p.d2A), pct(p.r6B), pct(p.d2B)]), [false, false, true, true, true, true]);
+
+  // ---------- 4: the 3D bench
+  const has3D = !!(window.THREE && THREE.OrbitControls);
+  const meshCache = new Map();
+  function b64(s) { const bin = atob(s); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function fetchMesh(url) {
+    if (!meshCache.has(url)) meshCache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    return meshCache.get(url);
+  }
+  function makeViewer(stage) {
+    const msg = stage.querySelector(".stage-msg");
+    if (!has3D) { msg.textContent = "3D needs WebGL and three.js, which didn't load here."; return null; }
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    stage.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 0.95));
+    const key = new THREE.DirectionalLight(0xffffff, 0.85); key.position.set(-2, 3, 2.5); scene.add(key);
+    const fill = new THREE.DirectionalLight(0xffffff, 0.3); fill.position.set(2.5, 1, -1.5); scene.add(fill);
+    const camera = new THREE.PerspectiveCamera(30, 4 / 3, 0.01, 100);
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.dampingFactor = 0.12;
+    const v = { renderer, scene, camera, controls, msg, mesh: null, box: null, center: new THREE.Vector3(), radius: 1, token: 0, stage, texMat: null, plainMat: null };
+    new ResizeObserver(() => { const w = stage.clientWidth, h = stage.clientHeight; if (w && h) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); } }).observe(stage);
+    (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+    return v;
+  }
+  function frame(v) {
+    const th = THREE.MathUtils.degToRad(-30), ph = THREE.MathUtils.degToRad(72);
+    const dist = v.radius / Math.sin(THREE.MathUtils.degToRad(v.camera.fov) / 2) * 1.05;
+    v.controls.target.copy(v.center);
+    v.camera.position.set(v.center.x + dist * Math.sin(ph) * Math.sin(th), v.center.y + dist * Math.cos(ph), v.center.z + dist * Math.sin(ph) * Math.cos(th));
+    v.camera.near = dist / 100; v.camera.far = dist * 10; v.camera.updateProjectionMatrix(); v.controls.update();
+  }
+  async function show(v, url) {
+    if (!v) return;
+    const token = ++v.token;
+    v.msg.textContent = "Loading 3D…"; v.msg.hidden = false;
+    if (v.mesh) { v.scene.remove(v.mesh); v.mesh.geometry.dispose(); if (v.texMat) { if (v.texMat.map) v.texMat.map.dispose(); v.texMat.dispose(); } if (v.plainMat) v.plainMat.dispose(); v.mesh = null; v.texMat = null; }
+    if (v.box) { v.scene.remove(v.box); v.box = null; }
+    if (!url) { v.msg.textContent = "No mesh for this view."; return; }
+    try {
+      const m = await fetchMesh(url);
+      const tex = m.tex ? await new Promise((res, rej) => new THREE.TextureLoader().load(m.tex, res, undefined, rej)) : null;
+      if (token !== v.token) return;
+      const q = new Uint16Array(b64(m.pos.b64).buffer), lo = m.pos.min, hi = m.pos.max;
+      const pos = new Float32Array(q.length);
+      for (let i = 0; i < q.length; i++) { const c = i % 3; pos[i] = lo[c] + (hi[c] - lo[c]) * q[i] / 65535; }
+      const n8 = new Int8Array(b64(m.nrm).buffer), nrm = new Float32Array(n8.length);
+      for (let i = 0; i < n8.length; i++) nrm[i] = n8[i] / 127;
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      g.setAttribute("normal", new THREE.BufferAttribute(nrm, 3));
+      if (m.uv) { const u16 = new Uint16Array(b64(m.uv).buffer), uv = new Float32Array(u16.length); for (let i = 0; i < u16.length; i++) uv[i] = u16[i] / 65535; g.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); }
+      const ib = b64(m.idx).buffer;
+      g.setIndex(new THREE.BufferAttribute(m.idx32 ? new Uint32Array(ib) : new Uint16Array(ib), 1));
+      v.plainMat = new THREE.MeshStandardMaterial({ color: 0xc9ced4, roughness: 0.9, metalness: 0 });
+      if (tex) { tex.flipY = false; tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 4; v.texMat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85, metalness: 0 }); }
+      v.mesh = new THREE.Mesh(g, (v.texMat && !$("untex").checked) ? v.texMat : v.plainMat);
+      v.scene.add(v.mesh);
+      g.computeBoundingBox(); g.computeBoundingSphere();
+      g.boundingBox.getCenter(v.center); v.radius = g.boundingSphere.radius;
+      const bh = new THREE.Box3Helper(g.boundingBox, 0x8a939d); bh.material.transparent = true; bh.material.opacity = $("bbox").checked ? 0.7 : 0; v.box = bh; v.scene.add(bh);
+      v.msg.hidden = true;
+      frame(v);
+    } catch (e) {
+      if (token === v.token) { v.msg.textContent = "This mesh couldn't be loaded."; v.msg.hidden = false; }
+    }
+  }
+  let linking = false;
+  function follow(src, dst) {
+    src.controls.addEventListener("change", () => {
+      if (linking || !$("link").checked || !dst.mesh || !src.mesh) return;
+      linking = true;
+      const s = new THREE.Spherical().setFromVector3(src.camera.position.clone().sub(src.controls.target));
+      const d = new THREE.Spherical().setFromVector3(dst.camera.position.clone().sub(dst.controls.target));
+      d.theta = s.theta; d.phi = s.phi; d.radius = s.radius * dst.radius / src.radius;
+      dst.camera.position.copy(dst.controls.target).add(new THREE.Vector3().setFromSpherical(d));
+      dst.controls.update();
+      linking = false;
+    });
+  }
+  const va = makeViewer($("st-a")), vb = makeViewer($("st-b"));
+  if (va && vb) { follow(va, vb); follow(vb, va); }
+  $("reset").addEventListener("click", () => { for (const v of [va, vb]) if (v && v.mesh) frame(v); });
+  $("bbox").addEventListener("change", e => { for (const v of [va, vb]) if (v && v.box) v.box.material.opacity = e.target.checked ? 0.7 : 0; });
+  $("untex").addEventListener("change", e => { for (const v of [va, vb]) if (v && v.mesh) v.mesh.material = (v.texMat && !e.target.checked) ? v.texMat : v.plainMat; });
+  const items = D.items;
+  const grp = p => p.in_run7 ? 0 : p.df ? 1 : 2;
+  const order = items.slice().sort((x, y) => grp(x) - grp(y) || y.r6.rrmse - x.r6.rrmse);
+  $("picker").innerHTML = order.map(p => {
+    const d = p.r7.rrmse - p.r6.rrmse, same = Math.abs(d) < 0.005;
+    return `<button type="button" class="pick" data-slug="${p.slug}" aria-pressed="false"><span class="name">${esc(p.name)}</span>` +
+      `<span class="delta ${cls(d)}">${same ? "same" : pts(d) + " pts"}</span><span class="sub">${same ? pct(p.r7.rrmse) : pct(p.r6.rrmse) + " → " + pct(p.r7.rrmse)}${p.df ? " · tested a new image" : ""}</span></button>`;
+  }).join("");
+  let cur = null, bview = "r7";
+  function setB(view) {
+    const p = cur; if (!p) return;
+    bview = view === "df" && p.df ? "df" : "r7";
+    $("btabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === bview)));
+    const m = bview === "df" ? p.df : p.r7;
+    $("cap-b").innerHTML = (bview === "df" ? `<span class="tag r5">Depth-first test</span>` : `<span class="tag r6">Run 7</span>`) +
+      `<span class="num">RRMSE ${pct(m.rrmse)}</span>` + (m.tex ? ` <span class="muted">· textured</span>` : ` <span class="muted">· shape only</span>`);
+    show(vb, m.mesh);
+  }
+  $("btabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !b.disabled) setB(b.dataset.v); });
+  function select(slug) {
+    const p = items.find(i => i.slug === slug); if (!p) return;
+    cur = p;
+    $("picker").querySelectorAll(".pick").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.slug === slug)));
+    $("d-name").textContent = p.name;
+    $("d-meta").textContent = `listing ${p.listing.join(" × ")} in` + (p.mismatch ? " · listing doesn't describe the photo" : "");
+    $("d-photo").src = p.cur; $("d-photo").alt = `${p.name}'s current image`;
+    $("d-photo-cap").textContent = p.in_run7 ? "Run 6's image" : "Current image (run 5, 6 and 7)";
+    const showPick = !!p.pick;
+    $("d-pick").hidden = !showPick; $("d-pick-cap").hidden = !showPick;
+    if (showPick) { $("d-pick").src = p.pick; $("d-pick").alt = `${p.name}'s depth-first pick`; $("d-pick-cap").textContent = p.in_run7 ? "Run 7's image: the listing drawing" : "Depth-first pick (test only)"; }
+    $("cap-a").innerHTML = `<span class="tag r4b">Run 6</span><span class="num">RRMSE ${pct(p.r6.rrmse)}</span>` + (p.r6.tex ? ` <span class="muted">· 2.1 PBR texture</span>` : ` <span class="muted">· shape only</span>`);
+    const dfBtn = $("btabs").querySelector('[data-v="df"]');
+    dfBtn.disabled = !p.df; dfBtn.title = p.df ? "" : "This product's image didn't change in the test";
+    const row = (label, rel, err) => `<tr><td>${label}</td>${rel.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}<td class="num">${err}</td></tr>`;
+    $("d-table").innerHTML = `<table><thead><tr><th>Bounding box, largest = 1</th><th>Longest</th><th>Middle</th><th>Shortest</th><th>RRMSE</th></tr></thead><tbody>` +
+      row("Listing", p.truth_rel, "–") + row("Run 6", p.r6.rel, pct(p.r6.rrmse)) + (p.df ? row("Depth-first test", p.df.rel, pct(p.df.rrmse)) : "") + row("Run 7", p.r7.rel, pct(p.r7.rrmse)) + `</tbody></table>`;
+    show(va, p.r6.mesh);
+    setB(p.df && !p.in_run7 ? "df" : "r7");
+  }
+  $("picker").addEventListener("click", e => { const b = e.target.closest(".pick"); if (b) select(b.dataset.slug); });
+  select(order[0].slug);
+
+  // ---------- 7 and 8: tables
+  table("tb-run7", ["Category", "Run 6", "Run 7", "Change"], D.run7_cats.map(c => [esc(c.name), pct(c.r6), pct(c.r7), `<span class="${cls(c.r7 - c.r6)}">${pts(c.r7 - c.r6)}</span>`]));
+  table("tb-left", ["Product", "Run 7, seed A", "Run 7, seed B", "Share of run 7's error", "Why"], D.left.map(r => [esc(r.name), pct(r.a), pct(r.b), r.share.toFixed(1) + "%", esc(r.why)]), [false, true, true, true, false]);
+})();
+</script>

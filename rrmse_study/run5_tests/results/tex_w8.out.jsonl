@@ -1,0 +1,2 @@
+{"id": "cabinet#1|T3w8", "pose_elev": 8.0, "pose_iou": 0.9509, "pose_azim": 354.0, "pose_candidates": [[354.0, 0.94, 0.4522], [6.0, 0.944, 0.4711]], "projected": true, "sec_views": 23.9, "sec_sr": 0.1, "sec": 40.1}
+{"id": "wardrobe#4|T3w8", "pose_elev": 8.0, "pose_iou": 0.9667, "pose_azim": 21.0, "pose_candidates": [[21.0, 0.964, 0.3432], [339.0, 0.957, 0.5181]], "projected": true, "sec_views": 20.3, "sec_sr": 0.1, "sec": 32.7}

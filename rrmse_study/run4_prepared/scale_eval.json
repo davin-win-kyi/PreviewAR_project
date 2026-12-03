@@ -1,0 +1,2664 @@
+{
+  "summary": {
+    "n_ok": 50,
+    "n_fail": 0,
+    "mean_mse_absolute_in2": 974.4923924993184,
+    "rmse_absolute_in": 31.21686070858693,
+    "mean_mse_relative_ratio": 0.004634737016185356,
+    "rmse_relative_ratio": 0.06807890287148696,
+    "mean_relative_rmse_normalized": 0.04521036199027164,
+    "mean_relative_rmse_percent": 4.521036199027164
+  },
+  "items": {
+    "bed#1": {
+      "name": "bed#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#1.glb",
+      "glb_absolute": {
+        "a": 78.31436442577933,
+        "b": 71.13744893411952,
+        "c": 44.00057116831382
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9083576104552112,
+        "c": 0.5618454735722763
+      },
+      "actual_absolute": {
+        "a": 79.9,
+        "b": 57.1,
+        "c": 35.4
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7146433041301626,
+        "c": 0.44305381727158943
+      },
+      "metrics": {
+        "mse_absolute_in2": 91.17801239115943,
+        "rmse_absolute_in": 9.54871784016888,
+        "mse_relative_ratio": 0.017212230027218427,
+        "rmse_relative_ratio": 0.13119538874220552,
+        "relative_rmse_normalized": 0.13119538874220552,
+        "relative_rmse_percent": 13.119538874220552
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 79.9,
+          "b": 57.1,
+          "c": 35.4
+        },
+        "raw_glb_dims_in": {
+          "a": 78.31436442577933,
+          "b": 71.13744893411952,
+          "c": 44.00057116831382
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "bed#2": {
+      "name": "bed#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#2.glb",
+      "glb_absolute": {
+        "a": 78.30705229691634,
+        "b": 78.2727444265771,
+        "c": 48.825684494859594
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9995618801968289,
+        "c": 0.6235158017406601
+      },
+      "actual_absolute": {
+        "a": 77.5,
+        "b": 39.8,
+        "c": 39.3
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5135483870967742,
+        "c": 0.5070967741935484
+      },
+      "metrics": {
+        "mse_absolute_in2": 523.8473540727622,
+        "rmse_absolute_in": 22.88771185751783,
+        "mse_relative_ratio": 0.08325416848344402,
+        "rmse_relative_ratio": 0.2885379844724851,
+        "relative_rmse_normalized": 0.2885379844724851,
+        "relative_rmse_percent": 28.853798447248508
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 77.5,
+          "b": 39.8,
+          "c": 39.3
+        },
+        "raw_glb_dims_in": {
+          "a": 78.30705229691634,
+          "b": 78.2727444265771,
+          "c": 48.825684494859594
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "bed#3": {
+      "name": "bed#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#3.glb",
+      "glb_absolute": {
+        "a": 78.27749402504269,
+        "b": 74.89722075424795,
+        "c": 44.79574406240869
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9568167924523324,
+        "c": 0.5722684996542882
+      },
+      "actual_absolute": {
+        "a": 78.23,
+        "b": 57.17,
+        "c": 45.08
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7307938131151732,
+        "c": 0.576249520644254
+      },
+      "metrics": {
+        "mse_absolute_in2": 104.77913759677,
+        "rmse_absolute_in": 10.2361681110057,
+        "mse_relative_ratio": 0.01703407857218948,
+        "rmse_relative_ratio": 0.13051466803462927,
+        "relative_rmse_normalized": 0.13051466803462927,
+        "relative_rmse_percent": 13.051466803462928
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 78.23,
+          "b": 57.17,
+          "c": 45.08
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27749402504269,
+          "b": 74.89722075424795,
+          "c": 44.79574406240869
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "bed#4": {
+      "name": "bed#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#4.glb",
+      "glb_absolute": {
+        "a": 78.2873076716746,
+        "b": 51.31001547565611,
+        "c": 41.588732576745706
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6554065659128646,
+        "c": 0.5312321219572744
+      },
+      "actual_absolute": {
+        "a": 81.69,
+        "b": 59.45,
+        "c": 47.2
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7277512547435427,
+        "c": 0.5777940996449994
+      },
+      "metrics": {
+        "mse_absolute_in2": 36.44132841102585,
+        "rmse_absolute_in": 6.036665338663876,
+        "mse_relative_ratio": 0.002467257256066614,
+        "rmse_relative_ratio": 0.04967149339476934,
+        "relative_rmse_normalized": 0.04967149339476934,
+        "relative_rmse_percent": 4.967149339476934
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 81.69,
+          "b": 59.45,
+          "c": 47.2
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2873076716746,
+          "b": 51.31001547565611,
+          "c": 41.588732576745706
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "bed#5": {
+      "name": "bed#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/bed__bed#5.glb",
+      "glb_absolute": {
+        "a": 78.31740567064661,
+        "b": 76.78445399276853,
+        "c": 49.826282215869334
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9804264241805366,
+        "c": 0.6362095601762795
+      },
+      "actual_absolute": {
+        "a": 83.125,
+        "b": 63.375,
+        "c": 45.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.762406015037594,
+        "c": 0.5488721804511278
+      },
+      "metrics": {
+        "mse_absolute_in2": 73.52573062572894,
+        "rmse_absolute_in": 8.574714608995972,
+        "mse_relative_ratio": 0.018386905566703814,
+        "rmse_relative_ratio": 0.13559832435064903,
+        "relative_rmse_normalized": 0.13559832435064903,
+        "relative_rmse_percent": 13.559832435064903
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 83.125,
+          "b": 63.375,
+          "c": 45.625
+        },
+        "raw_glb_dims_in": {
+          "a": 78.31740567064661,
+          "b": 76.78445399276853,
+          "c": 49.826282215869334
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "cabinet#1": {
+      "name": "cabinet#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#1.glb",
+      "glb_absolute": {
+        "a": 78.27934317701445,
+        "b": 41.57571342047744,
+        "c": 28.223315561850242
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5311198552913449,
+        "c": 0.36054614686825315
+      },
+      "actual_absolute": {
+        "a": 38.9,
+        "b": 20.6,
+        "c": 11.8
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5295629820051414,
+        "c": 0.30334190231362473
+      },
+      "metrics": {
+        "mse_absolute_in2": 753.4795055317281,
+        "rmse_absolute_in": 27.449581154030895,
+        "mse_relative_ratio": 0.001091583149831676,
+        "rmse_relative_ratio": 0.03303911545171384,
+        "relative_rmse_normalized": 0.03303911545171384,
+        "relative_rmse_percent": 3.303911545171384
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 11.8,
+          "b": 38.9,
+          "c": 20.6
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27934317701445,
+          "b": 41.57571342047744,
+          "c": 28.223315561850242
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "cabinet#2": {
+      "name": "cabinet#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#2.glb",
+      "glb_absolute": {
+        "a": 78.2881243022408,
+        "b": 57.14961393611638,
+        "c": 30.682718190621205
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.7299908440197566,
+        "c": 0.39192046640646094
+      },
+      "actual_absolute": {
+        "a": 31.5,
+        "b": 23.6,
+        "c": 11.8
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7492063492063492,
+        "c": 0.3746031746031746
+      },
+      "metrics": {
+        "mse_absolute_in2": 1223.754072416936,
+        "rmse_absolute_in": 34.98219650646506,
+        "mse_relative_ratio": 0.00022304141165871246,
+        "rmse_relative_ratio": 0.014934571023591955,
+        "relative_rmse_normalized": 0.014934571023591955,
+        "relative_rmse_percent": 1.4934571023591956
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 11.8,
+          "b": 23.6,
+          "c": 31.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2881243022408,
+          "b": 57.14961393611638,
+          "c": 30.682718190621205
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "cabinet#3": {
+      "name": "cabinet#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#3.glb",
+      "glb_absolute": {
+        "a": 78.27405854472964,
+        "b": 76.6834217732347,
+        "c": 38.92632450644425
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9796786214862492,
+        "c": 0.49730811497655814
+      },
+      "actual_absolute": {
+        "a": 31.7,
+        "b": 31.5,
+        "c": 15.75
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.9936908517350158,
+        "c": 0.4968454258675079
+      },
+      "metrics": {
+        "mse_absolute_in2": 1582.6088500313108,
+        "rmse_absolute_in": 39.78201666621881,
+        "mse_relative_ratio": 6.551889258536144e-05,
+        "rmse_relative_ratio": 0.008094374131788167,
+        "relative_rmse_normalized": 0.008094374131788167,
+        "relative_rmse_percent": 0.8094374131788167
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 15.75,
+          "b": 31.5,
+          "c": 31.7
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27405854472964,
+          "b": 76.6834217732347,
+          "c": 38.92632450644425
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "cabinet#4": {
+      "name": "cabinet#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#4.glb",
+      "glb_absolute": {
+        "a": 78.29063989984708,
+        "b": 78.27817924379364,
+        "c": 34.04017977827177
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9998408410498448,
+        "c": 0.43479245822766943
+      },
+      "actual_absolute": {
+        "a": 31.0,
+        "b": 30.0,
+        "c": 14.9
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.967741935483871,
+        "c": 0.4806451612903226
+      },
+      "metrics": {
+        "mse_absolute_in2": 1644.5112317258133,
+        "rmse_absolute_in": 40.55257367573374,
+        "mse_relative_ratio": 0.0010442700388950492,
+        "rmse_relative_ratio": 0.0323151673196202,
+        "relative_rmse_normalized": 0.0323151673196202,
+        "relative_rmse_percent": 3.23151673196202
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 14.9,
+          "b": 30.0,
+          "c": 31.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.29063989984708,
+          "b": 78.27817924379364,
+          "c": 34.04017977827177
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "cabinet#5": {
+      "name": "cabinet#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/cabinet__cabinet#5.glb",
+      "glb_absolute": {
+        "a": 78.28583867531124,
+        "b": 78.24364140277773,
+        "c": 42.63227849494754
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9994609846014613,
+        "c": 0.5445720352024835
+      },
+      "actual_absolute": {
+        "a": 40.125,
+        "b": 39.625,
+        "c": 19.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.9875389408099688,
+        "c": 0.48909657320872274
+      },
+      "metrics": {
+        "mse_absolute_in2": 1158.9946453145146,
+        "rmse_absolute_in": 34.04401041761259,
+        "mse_relative_ratio": 0.0010732206705291538,
+        "rmse_relative_ratio": 0.032760046863964554,
+        "relative_rmse_normalized": 0.032760046863964554,
+        "relative_rmse_percent": 3.2760046863964556
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 19.625,
+          "b": 40.125,
+          "c": 39.625
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28583867531124,
+          "b": 78.24364140277773,
+          "c": 42.63227849494754
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "chair#1": {
+      "name": "chair#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#1.glb",
+      "glb_absolute": {
+        "a": 78.07889322596273,
+        "b": 65.74932984479769,
+        "c": 55.96286668552189
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.8420883945487943,
+        "c": 0.7167476942016022
+      },
+      "actual_absolute": {
+        "a": 34.0,
+        "b": 29.0,
+        "c": 24.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.8529411764705882,
+        "c": 0.7058823529411765
+      },
+      "metrics": {
+        "mse_absolute_in2": 1438.3623062746685,
+        "rmse_absolute_in": 37.925747273780495,
+        "mse_relative_ratio": 7.861283871584233e-05,
+        "rmse_relative_ratio": 0.008866388143761941,
+        "relative_rmse_normalized": 0.008866388143761941,
+        "relative_rmse_percent": 0.8866388143761941
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 29.0,
+          "b": 24.0,
+          "c": 34.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.07889322596273,
+          "b": 65.74932984479769,
+          "c": 55.96286668552189
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "chair#2": {
+      "name": "chair#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#2.glb",
+      "glb_absolute": {
+        "a": 78.2324901715977,
+        "b": 51.07629956222895,
+        "c": 50.891539243262585
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6528783559132084,
+        "c": 0.6505166732087323
+      },
+      "actual_absolute": {
+        "a": 33.1,
+        "b": 21.7,
+        "c": 21.1
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.6555891238670695,
+        "c": 0.6374622356495468
+      },
+      "metrics": {
+        "mse_absolute_in2": 1262.4814851806768,
+        "rmse_absolute_in": 35.531415468296174,
+        "mse_relative_ratio": 5.9255534295450596e-05,
+        "rmse_relative_ratio": 0.007697761641896337,
+        "relative_rmse_normalized": 0.007697761641896337,
+        "relative_rmse_percent": 0.7697761641896337
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 21.7,
+          "b": 21.1,
+          "c": 33.1
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2324901715977,
+          "b": 51.07629956222895,
+          "c": 50.891539243262585
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "chair#3": {
+      "name": "chair#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#3.glb",
+      "glb_absolute": {
+        "a": 78.28743439021073,
+        "b": 50.524557669331706,
+        "c": 48.24326732965905
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6453725053435834,
+        "c": 0.6162325755778185
+      },
+      "actual_absolute": {
+        "a": 40.4,
+        "b": 22.8,
+        "c": 22.2
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5643564356435644,
+        "c": 0.5495049504950495
+      },
+      "metrics": {
+        "mse_absolute_in2": 960.7868519455697,
+        "rmse_absolute_in": 30.996561937504772,
+        "mse_relative_ratio": 0.003672059832941636,
+        "rmse_relative_ratio": 0.06059752332349595,
+        "relative_rmse_normalized": 0.06059752332349595,
+        "relative_rmse_percent": 6.059752332349595
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 22.8,
+          "b": 22.2,
+          "c": 40.4
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28743439021073,
+          "b": 50.524557669331706,
+          "c": 48.24326732965905
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "chair#4": {
+      "name": "chair#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#4.glb",
+      "glb_absolute": {
+        "a": 78.25452042376901,
+        "b": 46.82943576902855,
+        "c": 46.286977182223104
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5984246726634412,
+        "c": 0.5914926950106758
+      },
+      "actual_absolute": {
+        "a": 30.4,
+        "b": 18.3,
+        "c": 17.9
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.6019736842105263,
+        "c": 0.5888157894736842
+      },
+      "metrics": {
+        "mse_absolute_in2": 1303.2681012773687,
+        "rmse_absolute_in": 36.100804717864236,
+        "mse_relative_ratio": 6.5871020717732416e-06,
+        "rmse_relative_ratio": 0.002566535032251312,
+        "relative_rmse_normalized": 0.002566535032251312,
+        "relative_rmse_percent": 0.2566535032251312
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 17.9,
+          "b": 18.3,
+          "c": 30.4
+        },
+        "raw_glb_dims_in": {
+          "a": 78.25452042376901,
+          "b": 46.82943576902855,
+          "c": 46.286977182223104
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "chair#5": {
+      "name": "chair#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/chair__chair#5.glb",
+      "glb_absolute": {
+        "a": 78.25689991628091,
+        "b": 53.03396953372505,
+        "c": 43.15499245651125
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6776906520761836,
+        "c": 0.5514528751161671
+      },
+      "actual_absolute": {
+        "a": 31.875,
+        "b": 21.625,
+        "c": 19.25
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.6784313725490196,
+        "c": 0.6039215686274509
+      },
+      "metrics": {
+        "mse_absolute_in2": 1236.417557120076,
+        "rmse_absolute_in": 35.162729659684786,
+        "mse_relative_ratio": 0.0009178374885333044,
+        "rmse_relative_ratio": 0.030295832857561523,
+        "relative_rmse_normalized": 0.030295832857561523,
+        "relative_rmse_percent": 3.029583285756152
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 21.625,
+          "b": 19.25,
+          "c": 31.875
+        },
+        "raw_glb_dims_in": {
+          "a": 78.25689991628091,
+          "b": 53.03396953372505,
+          "c": 43.15499245651125
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#1": {
+      "name": "couch#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#1.glb",
+      "glb_absolute": {
+        "a": 78.25698439530501,
+        "b": 40.634199390261195,
+        "c": 37.43510781310675
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5192405470801533,
+        "c": 0.47836123641064615
+      },
+      "actual_absolute": {
+        "a": 68.0,
+        "b": 35.0,
+        "c": 30.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5147058823529411,
+        "c": 0.4411764705882353
+      },
+      "metrics": {
+        "mse_absolute_in2": 64.07691994909037,
+        "rmse_absolute_in": 8.004806053183948,
+        "mse_relative_ratio": 0.00046775666448525274,
+        "rmse_relative_ratio": 0.02162768282746103,
+        "relative_rmse_normalized": 0.02162768282746103,
+        "relative_rmse_percent": 2.1627682827461028
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 30.0,
+          "b": 68.0,
+          "c": 35.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.25698439530501,
+          "b": 40.634199390261195,
+          "c": 37.43510781310675
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#2": {
+      "name": "couch#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#2.glb",
+      "glb_absolute": {
+        "a": 78.26587815923016,
+        "b": 45.22026054502472,
+        "c": 42.78354288086178
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.577777463290262,
+        "c": 0.5466436189960028
+      },
+      "actual_absolute": {
+        "a": 62.0,
+        "b": 33.0,
+        "c": 31.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.532258064516129,
+        "c": 0.5
+      },
+      "metrics": {
+        "mse_absolute_in2": 184.25514763477227,
+        "rmse_absolute_in": 13.574061574737764,
+        "mse_relative_ratio": 0.001415880952600938,
+        "rmse_relative_ratio": 0.03762819358673677,
+        "relative_rmse_normalized": 0.03762819358673677,
+        "relative_rmse_percent": 3.762819358673677
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 31.0,
+          "b": 62.0,
+          "c": 33.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26587815923016,
+          "b": 45.22026054502472,
+          "c": 42.78354288086178
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#3": {
+      "name": "couch#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#3.glb",
+      "glb_absolute": {
+        "a": 78.24833937517302,
+        "b": 39.543875559108464,
+        "c": 36.03927732452633
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5053637671402791,
+        "c": 0.46057561875825614
+      },
+      "actual_absolute": {
+        "a": 66.1,
+        "b": 32.3,
+        "c": 30.7
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.4886535552193646,
+        "c": 0.4644478063540091
+      },
+      "metrics": {
+        "mse_absolute_in2": 76.18792167947645,
+        "rmse_absolute_in": 8.728569280212906,
+        "mse_relative_ratio": 9.807500640619193e-05,
+        "rmse_relative_ratio": 0.00990328260761006,
+        "relative_rmse_normalized": 0.00990328260761006,
+        "relative_rmse_percent": 0.9903282607610061
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 32.3,
+          "b": 66.1,
+          "c": 30.7
+        },
+        "raw_glb_dims_in": {
+          "a": 78.24833937517302,
+          "b": 39.543875559108464,
+          "c": 36.03927732452633
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#4": {
+      "name": "couch#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#4.glb",
+      "glb_absolute": {
+        "a": 78.27832942872536,
+        "b": 26.775844923154576,
+        "c": 24.428137644069402
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.34205948336614345,
+        "c": 0.3120676925829379
+      },
+      "actual_absolute": {
+        "a": 100.5,
+        "b": 33.5,
+        "c": 29.5
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.3333333333333333,
+        "c": 0.2935323383084577
+      },
+      "metrics": {
+        "mse_absolute_in2": 188.24689741107514,
+        "rmse_absolute_in": 13.720309668920565,
+        "mse_relative_ratio": 0.00013990168415853413,
+        "rmse_relative_ratio": 0.011828004233958243,
+        "relative_rmse_normalized": 0.011828004233958243,
+        "relative_rmse_percent": 1.1828004233958243
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 100.5,
+          "b": 29.5,
+          "c": 33.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27832942872536,
+          "b": 26.775844923154576,
+          "c": 24.428137644069402
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "couch#5": {
+      "name": "couch#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/couch__couch#5.glb",
+      "glb_absolute": {
+        "a": 78.24036549395464,
+        "b": 34.13738228204682,
+        "c": 33.68998137046033
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.43631419749291045,
+        "c": 0.4305959098959403
+      },
+      "actual_absolute": {
+        "a": 57.875,
+        "b": 31.125,
+        "c": 30.375
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5377969762419006,
+        "c": 0.5248380129589633
+      },
+      "metrics": {
+        "mse_absolute_in2": 144.93722006734902,
+        "rmse_absolute_in": 12.038987501752338,
+        "mse_relative_ratio": 0.006393442790785975,
+        "rmse_relative_ratio": 0.07995900693971865,
+        "relative_rmse_normalized": 0.07995900693971865,
+        "relative_rmse_percent": 7.995900693971865
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 31.125,
+          "b": 57.875,
+          "c": 30.375
+        },
+        "raw_glb_dims_in": {
+          "a": 78.24036549395464,
+          "b": 34.13738228204682,
+          "c": 33.68998137046033
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "desk#1": {
+      "name": "desk#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#1.glb",
+      "glb_absolute": {
+        "a": 78.2485083332212,
+        "b": 56.72991745115265,
+        "c": 40.29734866825614
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.7249967911154083,
+        "c": 0.5149919088124968
+      },
+      "actual_absolute": {
+        "a": 39.3,
+        "b": 30.0,
+        "c": 19.7
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7633587786259542,
+        "c": 0.5012722646310432
+      },
+      "metrics": {
+        "mse_absolute_in2": 885.2418534967164,
+        "rmse_absolute_in": 29.753014191787635,
+        "mse_relative_ratio": 0.0005532902407416594,
+        "rmse_relative_ratio": 0.02352212236898829,
+        "relative_rmse_normalized": 0.02352212236898829,
+        "relative_rmse_percent": 2.352212236898829
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 19.7,
+          "b": 39.3,
+          "c": 30.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2485083332212,
+          "b": 56.72991745115265,
+          "c": 40.29734866825614
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "desk#2": {
+      "name": "desk#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#2.glb",
+      "glb_absolute": {
+        "a": 78.27532573009101,
+        "b": 45.33689322434073,
+        "c": 34.176646255132724
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5791977586994835,
+        "c": 0.43662093943857405
+      },
+      "actual_absolute": {
+        "a": 48.0,
+        "b": 28.0,
+        "c": 24.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5833333333333334,
+        "c": 0.5
+      },
+      "metrics": {
+        "mse_absolute_in2": 440.24244791246974,
+        "rmse_absolute_in": 20.981955292881302,
+        "mse_relative_ratio": 0.00134466943173368,
+        "rmse_relative_ratio": 0.036669734546812306,
+        "relative_rmse_normalized": 0.036669734546812306,
+        "relative_rmse_percent": 3.6669734546812305
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 24.0,
+          "b": 48.0,
+          "c": 28.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27532573009101,
+          "b": 45.33689322434073,
+          "c": 34.176646255132724
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "desk#3": {
+      "name": "desk#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#3.glb",
+      "glb_absolute": {
+        "a": 78.28381117873305,
+        "b": 52.62298846808006,
+        "c": 41.14970916838158
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6722077997446281,
+        "c": 0.5256477494999695
+      },
+      "actual_absolute": {
+        "a": 46.0,
+        "b": 29.5,
+        "c": 23.5
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.6413043478260869,
+        "c": 0.5108695652173914
+      },
+      "metrics": {
+        "mse_absolute_in2": 629.4764312158349,
+        "rmse_absolute_in": 25.08936888835259,
+        "mse_relative_ratio": 0.0003911393570571418,
+        "rmse_relative_ratio": 0.019777243414013535,
+        "relative_rmse_normalized": 0.019777243414013535,
+        "relative_rmse_percent": 1.9777243414013534
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 46.0,
+          "b": 23.5,
+          "c": 29.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28381117873305,
+          "b": 52.62298846808006,
+          "c": 41.14970916838158
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "desk#4": {
+      "name": "desk#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#4.glb",
+      "glb_absolute": {
+        "a": 78.27954029473733,
+        "b": 43.17695700277494,
+        "c": 35.363855793720155
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.551573972460818,
+        "c": 0.45176371323296644
+      },
+      "actual_absolute": {
+        "a": 63.0,
+        "b": 31.5,
+        "c": 29.52
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5,
+        "c": 0.4685714285714286
+      },
+      "metrics": {
+        "mse_absolute_in2": 134.65544233365105,
+        "rmse_absolute_in": 11.604113164462463,
+        "mse_relative_ratio": 0.000980791310095995,
+        "rmse_relative_ratio": 0.0313175878716097,
+        "relative_rmse_normalized": 0.0313175878716097,
+        "relative_rmse_percent": 3.1317587871609702
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 63.0,
+          "b": 31.5,
+          "c": 29.52
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27954029473733,
+          "b": 43.17695700277494,
+          "c": 35.363855793720155
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "desk#5": {
+      "name": "desk#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/desk__desk#5.glb",
+      "glb_absolute": {
+        "a": 78.29220276179277,
+        "b": 42.74184309591459,
+        "c": 33.64878376637857
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5459272007706617,
+        "c": 0.4297846091871546
+      },
+      "actual_absolute": {
+        "a": 55.125,
+        "b": 28.75,
+        "c": 23.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5215419501133787,
+        "c": 0.42857142857142855
+      },
+      "metrics": {
+        "mse_absolute_in2": 277.65573267394194,
+        "rmse_absolute_in": 16.66300491129802,
+        "mse_relative_ratio": 0.00019870408560829862,
+        "rmse_relative_ratio": 0.014096243670151939,
+        "relative_rmse_normalized": 0.014096243670151939,
+        "relative_rmse_percent": 1.4096243670151938
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 55.125,
+          "b": 23.625,
+          "c": 28.75
+        },
+        "raw_glb_dims_in": {
+          "a": 78.29220276179277,
+          "b": 42.74184309591459,
+          "c": 33.64878376637857
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "lamp#1": {
+      "name": "lamp#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#1.glb",
+      "glb_absolute": {
+        "a": 78.26951075726608,
+        "b": 40.08922989912859,
+        "c": 39.68339736067404
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5121947168349579,
+        "c": 0.5070096513538009
+      },
+      "actual_absolute": {
+        "a": 9.0,
+        "b": 4.5,
+        "c": 4.5
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5,
+        "c": 0.5
+      },
+      "metrics": {
+        "mse_absolute_in2": 2434.243285067705,
+        "rmse_absolute_in": 49.338051087043404,
+        "mse_relative_ratio": 6.594877692888279e-05,
+        "rmse_relative_ratio": 0.008120885230618814,
+        "relative_rmse_normalized": 0.008120885230618814,
+        "relative_rmse_percent": 0.8120885230618814
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 4.5,
+          "b": 4.5,
+          "c": 9.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26951075726608,
+          "b": 40.08922989912859,
+          "c": 39.68339736067404
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "lamp#2": {
+      "name": "lamp#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#2.glb",
+      "glb_absolute": {
+        "a": 78.28477799423098,
+        "b": 44.505042353952966,
+        "c": 44.2880110477838
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5685018658063087,
+        "c": 0.5657295349428915
+      },
+      "actual_absolute": {
+        "a": 14.2,
+        "b": 7.87,
+        "c": 7.87
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5542253521126761,
+        "c": 0.5542253521126761
+      },
+      "metrics": {
+        "mse_absolute_in2": 2258.418875840767,
+        "rmse_absolute_in": 47.52282478810332,
+        "mse_relative_ratio": 0.00011205502194516695,
+        "rmse_relative_ratio": 0.010585604467632775,
+        "relative_rmse_normalized": 0.010585604467632775,
+        "relative_rmse_percent": 1.0585604467632774
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 7.87,
+          "b": 7.87,
+          "c": 14.2
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28477799423098,
+          "b": 44.505042353952966,
+          "c": 44.2880110477838
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "lamp#3": {
+      "name": "lamp#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#3.glb",
+      "glb_absolute": {
+        "a": 78.2896308448371,
+        "b": 48.527999187079004,
+        "c": 48.426323988306244
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6198521906848311,
+        "c": 0.6185534848705928
+      },
+      "actual_absolute": {
+        "a": 9.6,
+        "b": 5.9,
+        "c": 5.9
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.6145833333333334,
+        "c": 0.6145833333333334
+      },
+      "metrics": {
+        "mse_absolute_in2": 2781.2999774173327,
+        "rmse_absolute_in": 52.73803160355279,
+        "mse_relative_ratio": 1.45076536730784e-05,
+        "rmse_relative_ratio": 0.003808891396860562,
+        "relative_rmse_normalized": 0.003808891396860562,
+        "relative_rmse_percent": 0.3808891396860562
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 5.9,
+          "b": 5.9,
+          "c": 9.6
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2896308448371,
+          "b": 48.527999187079004,
+          "c": 48.426323988306244
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "lamp#4": {
+      "name": "lamp#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#4.glb",
+      "glb_absolute": {
+        "a": 78.23914054810531,
+        "b": 24.117207902622976,
+        "c": 19.580170394867423
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.30824990834088367,
+        "c": 0.25026055063614305
+      },
+      "actual_absolute": {
+        "a": 60.5,
+        "b": 13.0,
+        "c": 13.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.21487603305785125,
+        "c": 0.21487603305785125
+      },
+      "metrics": {
+        "mse_absolute_in2": 160.52268712035547,
+        "rmse_absolute_in": 12.669754816899792,
+        "mse_relative_ratio": 0.003323581556539912,
+        "rmse_relative_ratio": 0.05765051219668314,
+        "relative_rmse_normalized": 0.05765051219668314,
+        "relative_rmse_percent": 5.765051219668314
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 13.0,
+          "b": 13.0,
+          "c": 60.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.23914054810531,
+          "b": 24.117207902622976,
+          "c": 19.580170394867423
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "lamp#5": {
+      "name": "lamp#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/lamp__lamp#5.glb",
+      "glb_absolute": {
+        "a": 78.26396330135076,
+        "b": 33.38556590042715,
+        "c": 32.112349675396295
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.4265764790351596,
+        "c": 0.41030824814927397
+      },
+      "actual_absolute": {
+        "a": 22.0,
+        "b": 9.0,
+        "c": 9.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.4090909090909091,
+        "c": 0.4090909090909091
+      },
+      "metrics": {
+        "mse_absolute_in2": 1431.4900327258704,
+        "rmse_absolute_in": 37.83503710485653,
+        "mse_relative_ratio": 0.00010240902355276557,
+        "rmse_relative_ratio": 0.010119734361768868,
+        "relative_rmse_normalized": 0.010119734361768868,
+        "relative_rmse_percent": 1.0119734361768868
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 9.0,
+          "b": 9.0,
+          "c": 22.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26396330135076,
+          "b": 33.38556590042715,
+          "c": 32.112349675396295
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "shelf#1": {
+      "name": "shelf#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#1.glb",
+      "glb_absolute": {
+        "a": 78.28329491803026,
+        "b": 32.28454843280822,
+        "c": 9.625663203517282
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.41240661199318557,
+        "c": 0.1229593518463451
+      },
+      "actual_absolute": {
+        "a": 70.9,
+        "b": 23.6,
+        "c": 9.3
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.3328631875881523,
+        "c": 0.1311706629055007
+      },
+      "metrics": {
+        "mse_absolute_in2": 43.346827283509434,
+        "rmse_absolute_in": 6.5838307453571,
+        "mse_relative_ratio": 0.0021315273317964838,
+        "rmse_relative_ratio": 0.046168466855598354,
+        "relative_rmse_normalized": 0.046168466855598354,
+        "relative_rmse_percent": 4.616846685559835
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 9.3,
+          "b": 23.6,
+          "c": 70.9
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28329491803026,
+          "b": 32.28454843280822,
+          "c": 9.625663203517282
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "shelf#2": {
+      "name": "shelf#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#2.glb",
+      "glb_absolute": {
+        "a": 78.27882691631167,
+        "b": 32.00413204553559,
+        "c": 17.560809616028795
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.40884787504226894,
+        "c": 0.22433664769661346
+      },
+      "actual_absolute": {
+        "a": 63.4,
+        "b": 23.6,
+        "c": 10.2
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.3722397476340694,
+        "c": 0.1608832807570978
+      },
+      "metrics": {
+        "mse_absolute_in2": 115.39681468259364,
+        "rmse_absolute_in": 10.742290942000857,
+        "mse_relative_ratio": 0.0017888282560985964,
+        "rmse_relative_ratio": 0.04229454168209648,
+        "relative_rmse_normalized": 0.04229454168209648,
+        "relative_rmse_percent": 4.2294541682096485
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 10.2,
+          "b": 23.6,
+          "c": 63.4
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27882691631167,
+          "b": 32.00413204553559,
+          "c": 17.560809616028795
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "shelf#3": {
+      "name": "shelf#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#3.glb",
+      "glb_absolute": {
+        "a": 78.2889925588773,
+        "b": 24.749681236237052,
+        "c": 18.563531045838605
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.3161323249577396,
+        "c": 0.2371154671824125
+      },
+      "actual_absolute": {
+        "a": 42.0,
+        "b": 8.0,
+        "c": 6.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.19047619047619047,
+        "c": 0.14285714285714285
+      },
+      "metrics": {
+        "mse_absolute_in2": 585.0950382645179,
+        "rmse_absolute_in": 24.1887378394268,
+        "mse_relative_ratio": 0.008224698612484291,
+        "rmse_relative_ratio": 0.09069012411770254,
+        "relative_rmse_normalized": 0.09069012411770254,
+        "relative_rmse_percent": 9.069012411770254
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 6.0,
+          "b": 8.0,
+          "c": 42.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2889925588773,
+          "b": 24.749681236237052,
+          "c": 18.563531045838605
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "shelf#4": {
+      "name": "shelf#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#4.glb",
+      "glb_absolute": {
+        "a": 78.2779070336049,
+        "b": 39.63125972297248,
+        "c": 16.525263392080472
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5062892101338208,
+        "c": 0.2111101844481628
+      },
+      "actual_absolute": {
+        "a": 69.9,
+        "b": 35.2,
+        "c": 12.5
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5035765379113019,
+        "c": 0.17882689556509299
+      },
+      "metrics": {
+        "mse_absolute_in2": 35.34271145726259,
+        "rmse_absolute_in": 5.944973629652413,
+        "mse_relative_ratio": 0.0003498564438981881,
+        "rmse_relative_ratio": 0.018704449842168257,
+        "relative_rmse_normalized": 0.018704449842168257,
+        "relative_rmse_percent": 1.8704449842168256
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 35.2,
+          "b": 12.5,
+          "c": 69.9
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2779070336049,
+          "b": 39.63125972297248,
+          "c": 16.525263392080472
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "shelf#5": {
+      "name": "shelf#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/shelf__shelf#5.glb",
+      "glb_absolute": {
+        "a": 78.2547785541204,
+        "b": 29.798875174184484,
+        "c": 18.44997833094259
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.3807930419683676,
+        "c": 0.23576807284915802
+      },
+      "actual_absolute": {
+        "a": 39.625,
+        "b": 14.5,
+        "c": 9.125
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.3659305993690852,
+        "c": 0.2302839116719243
+      },
+      "metrics": {
+        "mse_absolute_in2": 604.4235312027361,
+        "rmse_absolute_in": 24.585026565019938,
+        "mse_relative_ratio": 8.365607461161422e-05,
+        "rmse_relative_ratio": 0.009146369477099327,
+        "relative_rmse_normalized": 0.009146369477099327,
+        "relative_rmse_percent": 0.9146369477099326
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 9.125,
+          "b": 14.5,
+          "c": 39.625
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2547785541204,
+          "b": 29.798875174184484,
+          "c": 18.44997833094259
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "stool#1": {
+      "name": "stool#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#1.glb",
+      "glb_absolute": {
+        "a": 78.28370792659248,
+        "b": 78.27475315003883,
+        "c": 75.51273023049663
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9998856112364779,
+        "c": 0.9646033923342743
+      },
+      "actual_absolute": {
+        "a": 9.3,
+        "b": 9.3,
+        "c": 9.3
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 1.0,
+        "c": 1.0
+      },
+      "metrics": {
+        "mse_absolute_in2": 4633.464725328912,
+        "rmse_absolute_in": 68.06955799275408,
+        "mse_relative_ratio": 0.00041764430634351094,
+        "rmse_relative_ratio": 0.02043634767622412,
+        "relative_rmse_normalized": 0.02043634767622412,
+        "relative_rmse_percent": 2.043634767622412
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 9.3,
+          "b": 9.3,
+          "c": 9.3
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28370792659248,
+          "b": 78.27475315003883,
+          "c": 75.51273023049663
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "stool#2": {
+      "name": "stool#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#2.glb",
+      "glb_absolute": {
+        "a": 78.33707989670161,
+        "b": 72.9080776529988,
+        "c": 63.30807377972941
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9306969030392541,
+        "c": 0.8081495233573929
+      },
+      "actual_absolute": {
+        "a": 13.0,
+        "b": 11.0,
+        "c": 10.5
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.8461538461538461,
+        "c": 0.8076923076923077
+      },
+      "metrics": {
+        "mse_absolute_in2": 3630.078914814348,
+        "rmse_absolute_in": 60.250136222371715,
+        "mse_relative_ratio": 0.0023825791712312424,
+        "rmse_relative_ratio": 0.04881167044090217,
+        "relative_rmse_normalized": 0.04881167044090217,
+        "relative_rmse_percent": 4.881167044090217
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 10.5,
+          "b": 13.0,
+          "c": 11.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.33707989670161,
+          "b": 72.9080776529988,
+          "c": 63.30807377972941
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "stool#3": {
+      "name": "stool#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#3.glb",
+      "glb_absolute": {
+        "a": 78.28265663207047,
+        "b": 75.49434196291946,
+        "c": 54.08908438494825
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9643814506416648,
+        "c": 0.6909459478255531
+      },
+      "actual_absolute": {
+        "a": 17.7,
+        "b": 17.5,
+        "c": 11.4
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.9887005649717514,
+        "c": 0.6440677966101696
+      },
+      "metrics": {
+        "mse_absolute_in2": 2951.986636645542,
+        "rmse_absolute_in": 54.332187850716466,
+        "mse_relative_ratio": 0.0009296601277240624,
+        "rmse_relative_ratio": 0.030490328429258716,
+        "relative_rmse_normalized": 0.030490328429258716,
+        "relative_rmse_percent": 3.0490328429258717
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 11.4,
+          "b": 17.7,
+          "c": 17.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28265663207047,
+          "b": 75.49434196291946,
+          "c": 54.08908438494825
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "stool#4": {
+      "name": "stool#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#4.glb",
+      "glb_absolute": {
+        "a": 78.28509713721088,
+        "b": 42.629706577991875,
+        "c": 42.59018447455459
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5445443403266712,
+        "c": 0.5440394919598356
+      },
+      "actual_absolute": {
+        "a": 27.5,
+        "b": 11.8,
+        "c": 11.8
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.42909090909090913,
+        "c": 0.42909090909090913
+      },
+      "metrics": {
+        "mse_absolute_in2": 1492.5441196327076,
+        "rmse_absolute_in": 38.63345855127014,
+        "mse_relative_ratio": 0.008847557162561763,
+        "rmse_relative_ratio": 0.09406145418056093,
+        "relative_rmse_normalized": 0.09406145418056093,
+        "relative_rmse_percent": 9.406145418056093
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 11.8,
+          "b": 11.8,
+          "c": 27.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28509713721088,
+          "b": 42.629706577991875,
+          "c": 42.59018447455459
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "stool#5": {
+      "name": "stool#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/stool__stool#5.glb",
+      "glb_absolute": {
+        "a": 78.19137235326092,
+        "b": 76.23687973172646,
+        "c": 68.98364682835857
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.975003730428157,
+        "c": 0.8822411572046243
+      },
+      "actual_absolute": {
+        "a": 11.0,
+        "b": 10.625,
+        "c": 10.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.9659090909090909,
+        "c": 0.9659090909090909
+      },
+      "metrics": {
+        "mse_absolute_in2": 4075.1103134273926,
+        "rmse_absolute_in": 63.836590709618825,
+        "mse_relative_ratio": 0.00236101186611893,
+        "rmse_relative_ratio": 0.04859024455710148,
+        "relative_rmse_normalized": 0.04859024455710148,
+        "relative_rmse_percent": 4.8590244557101485
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 10.625,
+          "b": 10.625,
+          "c": 11.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.19137235326092,
+          "b": 76.23687973172646,
+          "c": 68.98364682835857
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "table#1": {
+      "name": "table#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#1.glb",
+      "glb_absolute": {
+        "a": 78.26935587905524,
+        "b": 43.415760430764024,
+        "c": 42.97951544363668
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5546967896075662,
+        "c": 0.5491231524895931
+      },
+      "actual_absolute": {
+        "a": 39.4,
+        "b": 29.53,
+        "c": 23.62
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.7494923857868021,
+        "c": 0.5994923857868021
+      },
+      "metrics": {
+        "mse_absolute_in2": 692.8106691352083,
+        "rmse_absolute_in": 26.321296874113333,
+        "mse_relative_ratio": 0.013494127984590874,
+        "rmse_relative_ratio": 0.1161642285068466,
+        "relative_rmse_normalized": 0.1161642285068466,
+        "relative_rmse_percent": 11.61642285068466
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 23.62,
+          "b": 39.4,
+          "c": 29.53
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26935587905524,
+          "b": 43.415760430764024,
+          "c": 42.97951544363668
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "table#2": {
+      "name": "table#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#2.glb",
+      "glb_absolute": {
+        "a": 78.3001344034991,
+        "b": 33.66310530760157,
+        "c": 28.880205680066208
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.4299239785991634,
+        "c": 0.3688397970205221
+      },
+      "actual_absolute": {
+        "a": 63.0,
+        "b": 30.0,
+        "c": 23.6
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.47619047619047616,
+        "c": 0.3746031746031746
+      },
+      "metrics": {
+        "mse_absolute_in2": 91.79767509450632,
+        "rmse_absolute_in": 9.581110326810057,
+        "mse_relative_ratio": 0.0007246017735090562,
+        "rmse_relative_ratio": 0.02691842813964174,
+        "relative_rmse_normalized": 0.02691842813964174,
+        "relative_rmse_percent": 2.691842813964174
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 23.6,
+          "b": 63.0,
+          "c": 30.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.3001344034991,
+          "b": 33.66310530760157,
+          "c": 28.880205680066208
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "table#3": {
+      "name": "table#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#3.glb",
+      "glb_absolute": {
+        "a": 78.24937189657858,
+        "b": 38.45023123298105,
+        "c": 33.00923531449686
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.4913807012253125,
+        "c": 0.42184664891783213
+      },
+      "actual_absolute": {
+        "a": 63.0,
+        "b": 29.5,
+        "c": 23.6
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.46825396825396826,
+        "c": 0.3746031746031746
+      },
+      "metrics": {
+        "mse_absolute_in2": 133.7278971891883,
+        "rmse_absolute_in": 11.564077878896713,
+        "mse_relative_ratio": 0.0009222638810825225,
+        "rmse_relative_ratio": 0.03036879782083121,
+        "relative_rmse_normalized": 0.03036879782083121,
+        "relative_rmse_percent": 3.0368797820831213
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 63.0,
+          "b": 23.6,
+          "c": 29.5
+        },
+        "raw_glb_dims_in": {
+          "a": 78.24937189657858,
+          "b": 38.45023123298105,
+          "c": 33.00923531449686
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "table#4": {
+      "name": "table#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#4.glb",
+      "glb_absolute": {
+        "a": 78.2725942416454,
+        "b": 77.20537073030246,
+        "c": 41.08465562655231
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.986365297819973,
+        "c": 0.5248919628205319
+      },
+      "actual_absolute": {
+        "a": 19.25,
+        "b": 19.0,
+        "c": 15.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.987012987012987,
+        "c": 0.7792207792207793
+      },
+      "metrics": {
+        "mse_absolute_in2": 2517.313690673897,
+        "rmse_absolute_in": 50.172838176386804,
+        "mse_relative_ratio": 0.0215611887842805,
+        "rmse_relative_ratio": 0.14683728676422927,
+        "relative_rmse_normalized": 0.14683728676422927,
+        "relative_rmse_percent": 14.683728676422927
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 19.0,
+          "b": 15.0,
+          "c": 19.25
+        },
+        "raw_glb_dims_in": {
+          "a": 78.2725942416454,
+          "b": 77.20537073030246,
+          "c": 41.08465562655231
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "table#5": {
+      "name": "table#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/table__table#5.glb",
+      "glb_absolute": {
+        "a": 78.26542291115588,
+        "b": 78.23645599245087,
+        "c": 62.08337198092243
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.9996298886835647,
+        "c": 0.7932413787809881
+      },
+      "actual_absolute": {
+        "a": 39.0,
+        "b": 39.0,
+        "c": 29.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 1.0,
+        "c": 0.7435897435897436
+      },
+      "metrics": {
+        "mse_absolute_in2": 1391.9274722891807,
+        "rmse_absolute_in": 37.30854422634553,
+        "mse_relative_ratio": 0.0008218072865169941,
+        "rmse_relative_ratio": 0.02866718134935826,
+        "relative_rmse_normalized": 0.02866718134935826,
+        "relative_rmse_percent": 2.866718134935826
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 39.0,
+          "b": 39.0,
+          "c": 29.0
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26542291115588,
+          "b": 78.23645599245087,
+          "c": 62.08337198092243
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "wardrobe#1": {
+      "name": "wardrobe#1",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#1.glb",
+      "glb_absolute": {
+        "a": 78.26466729321818,
+        "b": 48.93756288243091,
+        "c": 25.972982091227856
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.6252829606888454,
+        "c": 0.3318608893323498
+      },
+      "actual_absolute": {
+        "a": 70.3,
+        "b": 38.0,
+        "c": 20.0
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5405405405405406,
+        "c": 0.2844950213371266
+      },
+      "metrics": {
+        "mse_absolute_in2": 72.91424065363951,
+        "rmse_absolute_in": 8.538983584340674,
+        "mse_relative_ratio": 0.0031416010745109074,
+        "rmse_relative_ratio": 0.05604998728377115,
+        "relative_rmse_normalized": 0.05604998728377115,
+        "relative_rmse_percent": 5.604998728377115
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 20.0,
+          "b": 38.0,
+          "c": 70.3
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26466729321818,
+          "b": 48.93756288243091,
+          "c": 25.972982091227856
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "wardrobe#2": {
+      "name": "wardrobe#2",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#2.glb",
+      "glb_absolute": {
+        "a": 78.28019735381359,
+        "b": 44.056928063940816,
+        "c": 27.234521437817673
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.5628106411741755,
+        "c": 0.34791074062731503
+      },
+      "actual_absolute": {
+        "a": 70.86,
+        "b": 40.0,
+        "c": 20.98
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.5644933672029354,
+        "c": 0.2960767710979396
+      },
+      "metrics": {
+        "mse_absolute_in2": 36.87901083388455,
+        "rmse_absolute_in": 6.072809138601719,
+        "mse_relative_ratio": 0.0008965306546866949,
+        "rmse_relative_ratio": 0.02994212174657459,
+        "relative_rmse_normalized": 0.02994212174657459,
+        "relative_rmse_percent": 2.994212174657459
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 20.98,
+          "b": 40.0,
+          "c": 70.86
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28019735381359,
+          "b": 44.056928063940816,
+          "c": 27.234521437817673
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "wardrobe#3": {
+      "name": "wardrobe#3",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#3.glb",
+      "glb_absolute": {
+        "a": 78.28273172453633,
+        "b": 37.188992256254664,
+        "c": 16.130253555267814
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.4750599709156347,
+        "c": 0.20605123505433412
+      },
+      "actual_absolute": {
+        "a": 65.98,
+        "b": 31.69,
+        "c": 15.79
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.48029705971506514,
+        "c": 0.2393149439224007
+      },
+      "metrics": {
+        "mse_absolute_in2": 60.57063206737792,
+        "rmse_absolute_in": 7.782713669882628,
+        "mse_relative_ratio": 0.0003779671422508707,
+        "rmse_relative_ratio": 0.019441377066732456,
+        "relative_rmse_normalized": 0.019441377066732456,
+        "relative_rmse_percent": 1.9441377066732455
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 15.79,
+          "b": 31.69,
+          "c": 65.98
+        },
+        "raw_glb_dims_in": {
+          "a": 78.28273172453633,
+          "b": 37.188992256254664,
+          "c": 16.130253555267814
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "wardrobe#4": {
+      "name": "wardrobe#4",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#4.glb",
+      "glb_absolute": {
+        "a": 78.27829188249243,
+        "b": 35.83867484190333,
+        "c": 23.136012197479488
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.45783670006114346,
+        "c": 0.29556102517170596
+      },
+      "actual_absolute": {
+        "a": 67.375,
+        "b": 31.5,
+        "c": 19.625
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.4675324675324675,
+        "c": 0.2912801484230056
+      },
+      "metrics": {
+        "mse_absolute_in2": 50.01102663647993,
+        "rmse_absolute_in": 7.071847469825684,
+        "mse_relative_ratio": 3.744460419851638e-05,
+        "rmse_relative_ratio": 0.006119199637086241,
+        "relative_rmse_normalized": 0.006119199637086241,
+        "relative_rmse_percent": 0.6119199637086241
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 19.625,
+          "b": 31.5,
+          "c": 67.375
+        },
+        "raw_glb_dims_in": {
+          "a": 78.27829188249243,
+          "b": 35.83867484190333,
+          "c": 23.136012197479488
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    },
+    "wardrobe#5": {
+      "name": "wardrobe#5",
+      "description": null,
+      "url": null,
+      "path_to_glb": "/home/davin123/PreviewAR_project/rrmse_study/run4_prepared/glbs/wardrobe__wardrobe#5.glb",
+      "glb_absolute": {
+        "a": 78.26252246466208,
+        "b": 34.764005443242596,
+        "c": 21.245172173958125
+      },
+      "glb_relative": {
+        "a": 1.0,
+        "b": 0.4441973546014902,
+        "c": 0.2714603555431141
+      },
+      "actual_absolute": {
+        "a": 70.87,
+        "b": 30.71,
+        "c": 19.7
+      },
+      "actual_relative": {
+        "a": 1.0,
+        "b": 0.4333286298857062,
+        "c": 0.2779737547622407
+      },
+      "metrics": {
+        "mse_absolute_in2": 24.49063519051619,
+        "rmse_absolute_in": 4.948801389277629,
+        "mse_relative_ratio": 5.351784877840413e-05,
+        "rmse_relative_ratio": 0.0073155894347895255,
+        "relative_rmse_normalized": 0.0073155894347895255,
+        "relative_rmse_percent": 0.7315589434789526
+      },
+      "matching": "sorted_desc",
+      "debug": {
+        "raw_gt_dims_in": {
+          "a": 30.71,
+          "b": 19.7,
+          "c": 70.87
+        },
+        "raw_glb_dims_in": {
+          "a": 78.26252246466208,
+          "b": 34.764005443242596,
+          "c": 21.245172173958125
+        },
+        "blender_json_keys": [
+          "largest_mesh_name",
+          "glb_absolute",
+          "debug"
+        ],
+        "gt_parse_source": "dimensions_or_text_description"
+      }
+    }
+  }
+}

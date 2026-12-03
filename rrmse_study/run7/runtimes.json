@@ -1,0 +1,354 @@
+{
+  "runtimes": [
+    {
+      "description": "bed",
+      "runtime_sec": 345.48715376853943,
+      "shape_sec": 60.23,
+      "texture_sec": 282.56,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 340.3020145893097,
+      "shape_sec": 56.01,
+      "texture_sec": 282.39,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 283.36546635627747,
+      "shape_sec": 63.57,
+      "texture_sec": 217.01,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 415.3141837120056,
+      "shape_sec": 65.75,
+      "texture_sec": 346.37,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 254.49203824996948,
+      "shape_sec": 55.71,
+      "texture_sec": 196.37,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 143.09963703155518,
+      "shape_sec": 62.6,
+      "texture_sec": 76.17,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 122.62209725379944,
+      "shape_sec": 62.99,
+      "texture_sec": 55.68,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 134.48377561569214,
+      "shape_sec": 65.98,
+      "texture_sec": 64.96,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 160.44439315795898,
+      "shape_sec": 68.33,
+      "texture_sec": 86.84,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 127.16750001907349,
+      "shape_sec": 69.0,
+      "texture_sec": 53.88,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 155.9046242237091,
+      "shape_sec": 65.03,
+      "texture_sec": 87.76,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 157.02748131752014,
+      "shape_sec": 60.9,
+      "texture_sec": 92.93,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 213.28317260742188,
+      "shape_sec": 62.68,
+      "texture_sec": 147.86,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 279.3504683971405,
+      "shape_sec": 57.68,
+      "texture_sec": 219.08,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 153.86965537071228,
+      "shape_sec": 55.9,
+      "texture_sec": 94.93,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 124.99124217033386,
+      "shape_sec": 59.42,
+      "texture_sec": 60.6,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 138.12183380126953,
+      "shape_sec": 61.46,
+      "texture_sec": 71.83,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 113.03770685195923,
+      "shape_sec": 63.17,
+      "texture_sec": 46.09,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 175.00869345664978,
+      "shape_sec": 57.88,
+      "texture_sec": 114.15,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 139.4902045726776,
+      "shape_sec": 60.42,
+      "texture_sec": 74.88,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 299.3391501903534,
+      "shape_sec": 64.61,
+      "texture_sec": 231.43,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 108.48726797103882,
+      "shape_sec": 56.34,
+      "texture_sec": 49.5,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 255.96670246124268,
+      "shape_sec": 59.73,
+      "texture_sec": 193.75,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 178.5855565071106,
+      "shape_sec": 58.02,
+      "texture_sec": 116.97,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 120.96327948570251,
+      "shape_sec": 54.77,
+      "texture_sec": 63.34,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 257.3542239665985,
+      "shape_sec": 66.09,
+      "texture_sec": 188.88,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 198.33946776390076,
+      "shape_sec": 60.99,
+      "texture_sec": 134.3,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 128.0476040840149,
+      "shape_sec": 65.4,
+      "texture_sec": 60.96,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 292.4095447063446,
+      "shape_sec": 50.71,
+      "texture_sec": 239.09,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 243.83109188079834,
+      "shape_sec": 56.44,
+      "texture_sec": 185.55,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 129.75804591178894,
+      "shape_sec": 58.6,
+      "texture_sec": 68.16,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 309.5015621185303,
+      "shape_sec": 58.54,
+      "texture_sec": 249.25,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 142.51160836219788,
+      "shape_sec": 57.53,
+      "texture_sec": 82.78,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 217.6202199459076,
+      "shape_sec": 61.32,
+      "texture_sec": 153.02,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 139.21116280555725,
+      "shape_sec": 57.31,
+      "texture_sec": 80.01,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 143.627423286438,
+      "shape_sec": 71.61,
+      "texture_sec": 68.17,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 262.91414284706116,
+      "shape_sec": 85.07,
+      "texture_sec": 175.6,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 370.48100757598877,
+      "shape_sec": 68.85,
+      "texture_sec": 298.17,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 178.25874161720276,
+      "shape_sec": 57.64,
+      "texture_sec": 118.12,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 182.41578459739685,
+      "shape_sec": 65.64,
+      "texture_sec": 113.76,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 338.58570170402527,
+      "shape_sec": 58.44,
+      "texture_sec": 277.13,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 332.46252632141113,
+      "shape_sec": 54.04,
+      "texture_sec": 275.42,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 242.16124820709229,
+      "shape_sec": 56.2,
+      "texture_sec": 183.23,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 265.3892078399658,
+      "shape_sec": 71.05,
+      "texture_sec": 191.28,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 189.1462059020996,
+      "shape_sec": 60.71,
+      "texture_sec": 124.18,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 127.6444959640503,
+      "shape_sec": 59.92,
+      "texture_sec": 63.61,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 132.76195168495178,
+      "shape_sec": 59.1,
+      "texture_sec": 68.5,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 222.56084179878235,
+      "shape_sec": 56.83,
+      "texture_sec": 161.27,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 129.1438159942627,
+      "shape_sec": 57.42,
+      "texture_sec": 67.37,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 177.36389803886414,
+      "shape_sec": 57.01,
+      "texture_sec": 116.35,
+      "status": "ok"
+    }
+  ]
+}

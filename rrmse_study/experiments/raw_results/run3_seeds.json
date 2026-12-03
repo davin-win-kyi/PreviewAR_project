@@ -1,0 +1,452 @@
+{
+ "bed#1": {
+  "seed": 7429659,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "bed#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "bed#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "bed#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "bed#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "cabinet#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "cabinet#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "cabinet#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "cabinet#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "cabinet#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "chair#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "chair#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "chair#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "chair#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "chair#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "couch#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "couch#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "couch#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "couch#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "couch#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "desk#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "desk#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "desk#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "desk#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "desk#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "lamp#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "lamp#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "lamp#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "lamp#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "lamp#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "shelf#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "shelf#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "shelf#3": {
+  "seed": 8467240,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "shelf#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "shelf#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "stool#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "stool#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "stool#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "stool#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "stool#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "table#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "table#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "table#3": {
+  "seed": 8467240,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "table#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "table#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "wardrobe#1": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "wardrobe#2": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "wardrobe#3": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "wardrobe#4": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ },
+ "wardrobe#5": {
+  "seed": 6007071,
+  "steps": 30,
+  "guidance_scale": 5,
+  "octree_resolution": 256,
+  "num_chunks": 8000,
+  "check_box_rembg": true,
+  "model": "tencent/Hunyuan3D-2/hunyuan3d-dit-v2-0"
+ }
+}

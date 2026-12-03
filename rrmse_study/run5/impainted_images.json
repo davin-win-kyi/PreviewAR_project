@@ -1,0 +1,2566 @@
+{
+ "impainted_images": [
+  {
+   "url": "https://www.amazon.com/dp/B0DKND9NVW",
+   "object_type": "bed",
+   "site": "amazon",
+   "name": "bed#1",
+   "standardized_dimensions": {
+    "l": 79.9,
+    "w": 57.1,
+    "h": 35.4
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/bed#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9809
+    },
+    "keyed_pixels_dropped": 0.1723,
+    "object_bbox_xyxy": [
+     72,
+     67,
+     1332,
+     727
+    ],
+    "object_aspect_wh": 1.9091,
+    "output_object_wh": [
+     870,
+     456
+    ],
+    "output_aspect_wh": 1.9079,
+    "scale": 0.6908,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 3.5758
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/365318948490?_skw=bed+frame&itmmeta=01KNN8KBJNHM12Y3JP062A092A&hash=item550eb4c68a:g:J7UAAOSw8lRndmYh&itmprp=enc%3AAQALAAAA8GfYFPkwiKCW4ZNSs2u11xCNQqMyJyJeQ5dJie8r%2FjeskJcUZqBzj9uqXURXN2KYqmyuUH%2ByUsy%2BYcTgaH1PR5iOq4rW%2FLlP5VJWIaaVPTvmKMW%2Bn9oLak9IoxJmEjmksc1pniwhayhSZayZ%2BQ0tRC%2BfHx0EVRE0EI2%2FmB6Cn5B0FeGbC06EZIw%2FcD1mhVuz%2BHqZR6f74ePpGd0OEne6Ed7pjDHw3GPs5CdOZYdoiO2aRMhK96yIVBK0LD4vwyEdu2ABa2t4XKuPnF2J8aHM1VP%2BF5HfrspWZuDcQJ0QQnYB2zFrm21QpVIEjGQ5fqPGXg%3D%3D%7Ctkp%3ABk9SR_65zaitZw",
+   "object_type": "bed",
+   "site": "ebay",
+   "name": "bed#2",
+   "standardized_dimensions": {
+    "l": 77.5,
+    "w": 39.8,
+    "h": 39.3
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/bed#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9609,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9876
+    },
+    "keyed_pixels_dropped": 0.0125,
+    "object_bbox_xyxy": [
+     117,
+     12,
+     1297,
+     748
+    ],
+    "object_aspect_wh": 1.6033,
+    "output_object_wh": [
+     870,
+     543
+    ],
+    "output_aspect_wh": 1.6022,
+    "scale": 0.7376,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1461
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0G4V5V7W9",
+   "object_type": "bed",
+   "site": "amazon",
+   "name": "bed#3",
+   "standardized_dimensions": {
+    "l": 78.23,
+    "w": 57.17,
+    "h": 45.08
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/bed#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9864
+    },
+    "keyed_pixels_dropped": 0.03,
+    "object_bbox_xyxy": [
+     4,
+     3,
+     1275,
+     815
+    ],
+    "object_aspect_wh": 1.5653,
+    "output_object_wh": [
+     870,
+     556
+    ],
+    "output_aspect_wh": 1.5647,
+    "scale": 0.6848,
+    "touches_edge": [
+     "right",
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1441
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GM174X5R",
+   "object_type": "bed",
+   "site": "amazon",
+   "name": "bed#4",
+   "standardized_dimensions": {
+    "l": 81.69,
+    "w": 59.45,
+    "h": 47.2
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/bed#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9832
+    },
+    "keyed_pixels_dropped": 0.0249,
+    "object_bbox_xyxy": [
+     230,
+     133,
+     1105,
+     686
+    ],
+    "object_aspect_wh": 1.5823,
+    "output_object_wh": [
+     870,
+     550
+    ],
+    "output_aspect_wh": 1.5818,
+    "scale": 0.9947,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2472
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/tonstad-bed-frame-with-storage-oak-veneer-10489146/",
+   "object_type": "bed",
+   "site": "ikea",
+   "name": "bed#5",
+   "standardized_dimensions": {
+    "l": 83.125,
+    "w": 63.375,
+    "h": 45.625
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/bed#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/bed#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     250,
+     251,
+     250
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9838
+    },
+    "keyed_pixels_dropped": 0.2581,
+    "object_bbox_xyxy": [
+     216,
+     140,
+     1079,
+     716
+    ],
+    "object_aspect_wh": 1.4983,
+    "output_object_wh": [
+     870,
+     581
+    ],
+    "output_aspect_wh": 1.4974,
+    "scale": 1.0086,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0384
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0F995LVQV",
+   "object_type": "cabinet",
+   "site": "amazon",
+   "name": "cabinet#1",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 38.9,
+    "h": 20.6
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/cabinet#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9903
+    },
+    "keyed_pixels_dropped": 0.0134,
+    "object_bbox_xyxy": [
+     10,
+     8,
+     1326,
+     797
+    ],
+    "object_aspect_wh": 1.6679,
+    "output_object_wh": [
+     870,
+     522
+    ],
+    "output_aspect_wh": 1.6667,
+    "scale": 0.6614,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 0.9715
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-1/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0C3H36NVJ",
+   "object_type": "cabinet",
+   "site": "amazon",
+   "name": "cabinet#2",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 23.6,
+    "h": 31.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/cabinet#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     255,
+     255,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9931
+    },
+    "keyed_pixels_dropped": 0.0124,
+    "object_bbox_xyxy": [
+     7,
+     8,
+     871,
+     1212
+    ],
+    "object_aspect_wh": 0.7176,
+    "output_object_wh": [
+     625,
+     870
+    ],
+    "output_aspect_wh": 0.7184,
+    "scale": 0.7229,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2089
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-2/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B09W5L6KMY",
+   "object_type": "cabinet",
+   "site": "amazon",
+   "name": "cabinet#3",
+   "standardized_dimensions": {
+    "l": 15.75,
+    "w": 31.5,
+    "h": 31.7
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/cabinet#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     255,
+     255,
+     255
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9957
+    },
+    "keyed_pixels_dropped": 0.0083,
+    "object_bbox_xyxy": [
+     4,
+     8,
+     1022,
+     1026
+    ],
+    "object_aspect_wh": 1.0,
+    "output_object_wh": [
+     870,
+     870
+    ],
+    "output_aspect_wh": 1.0,
+    "scale": 0.855,
+    "touches_edge": [
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1266
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/cabinet-3/image_06.jpg",
+    "photo_index": 5,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/406125802283?_skw=wooden+cabinet&itmmeta=01KNNA4M1AE5XXR337JBVGRACY&hash=item5e8efbf32b:g:YPwAAeSwNQ9omug7&itmprp=enc%3AAQALAAAA0GfYFPkwiKCW4ZNSs2u11xCf2YiKWQ7CdrzhfL3uBLqcUoi1iI95frKh5d9cnTO%2Bwi6%2F%2BgK5GDgVkNJikRA0H%2FBK832qAZeVuyqqe8YD0eEEtMirLuptCFROB9CV1VdJzqt7KKQyDmA7nq75pzh0gW9uzIHXZ7GsUUGPwAy0oncv4yqBukh9PmenzllSw%2FLARgW3R6IC2lTR4u6S4sulnMDtN7pLkR1Ik4Ayto2unaJBY3x8vHixbePCLahjr9q3Dq6VUMBD8c07YWC2tZWuVOQ%3D%7Ctkp%3ABk9SR6LBkqqtZw",
+   "object_type": "cabinet",
+   "site": "ebay",
+   "name": "cabinet#4",
+   "standardized_dimensions": {
+    "l": 14.9,
+    "w": 30.0,
+    "h": 31.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/cabinet#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     253,
+     251,
+     249
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9912
+    },
+    "keyed_pixels_dropped": 0.176,
+    "object_bbox_xyxy": [
+     4,
+     4,
+     1018,
+     1049
+    ],
+    "object_aspect_wh": 0.9703,
+    "output_object_wh": [
+     845,
+     870
+    ],
+    "output_aspect_wh": 0.9713,
+    "scale": 0.8329,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2408
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/lommarp-cabinet-dark-blue-green-90483027/",
+   "object_type": "cabinet",
+   "site": "ikea",
+   "name": "cabinet#5",
+   "standardized_dimensions": {
+    "l": 19.625,
+    "w": 40.125,
+    "h": 39.625
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/cabinet#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/cabinet#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9931
+    },
+    "keyed_pixels_dropped": 0.0084,
+    "object_bbox_xyxy": [
+     6,
+     3,
+     1006,
+     1061
+    ],
+    "object_aspect_wh": 0.9452,
+    "output_object_wh": [
+     823,
+     870
+    ],
+    "output_aspect_wh": 0.946,
+    "scale": 0.8227,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2387
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0CPJ5HD19",
+   "object_type": "chair",
+   "site": "amazon",
+   "name": "chair#1",
+   "standardized_dimensions": {
+    "l": 29.0,
+    "w": 24.0,
+    "h": 34.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/chair#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9862
+    },
+    "keyed_pixels_dropped": 0.026,
+    "object_bbox_xyxy": [
+     9,
+     9,
+     959,
+     1117
+    ],
+    "object_aspect_wh": 0.8574,
+    "output_object_wh": [
+     746,
+     870
+    ],
+    "output_aspect_wh": 0.8575,
+    "scale": 0.7856,
+    "touches_edge": [
+     "right"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0954
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B07R658RDF",
+   "object_type": "chair",
+   "site": "amazon",
+   "name": "chair#2",
+   "standardized_dimensions": {
+    "l": 21.7,
+    "w": 21.1,
+    "h": 33.1
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/chair#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9837
+    },
+    "keyed_pixels_dropped": 0.0262,
+    "object_bbox_xyxy": [
+     7,
+     10,
+     876,
+     1206
+    ],
+    "object_aspect_wh": 0.7266,
+    "output_object_wh": [
+     632,
+     870
+    ],
+    "output_aspect_wh": 0.7264,
+    "scale": 0.7278,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2196
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B08C7F3251",
+   "object_type": "chair",
+   "site": "amazon",
+   "name": "chair#3",
+   "standardized_dimensions": {
+    "l": 22.8,
+    "w": 22.2,
+    "h": 40.4
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/chair#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9844,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9819
+    },
+    "keyed_pixels_dropped": 0.0296,
+    "object_bbox_xyxy": [
+     8,
+     12,
+     823,
+     1267
+    ],
+    "object_aspect_wh": 0.6494,
+    "output_object_wh": [
+     565,
+     870
+    ],
+    "output_aspect_wh": 0.6494,
+    "scale": 0.6935,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0593
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-3/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/198223786486?_skw=chair&itmmeta=01KNARNN3RYHMTDASG5AE7FF5N&hash=item2e270ef1f6:g:24UAAeSw4TBpw6vG&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xAJj91aGaDWKxdABVF1H2U1lAeb0F89D5aeh6xWPq%2F8EYn7LWjMO5ul3k5nNiSusM%2B1RAgV5RKE6VzAKlB4VJzTlrKhhHcbDMI8ZA0xZVTN3BD5c9lbSUc3Hf0xXQqrFwdLe2JsKYTe7V3M4Wvjb6EbrNdfU5d6S0md3g3gJTBxiZvlaKxCp7tJHV6HWd9OgBwHqXsJXfHUEGYgGrtbHd6nuP2y8%2Ba7w3CvVeHmGKiwxWEP72oLAQ40GpWHl%2BwdDizShwyDyMPJYwSzukGeaPmW%7Ctkp%3ABk9SR6rS1tiqZw",
+   "object_type": "chair",
+   "site": "ebay",
+   "name": "chair#4",
+   "standardized_dimensions": {
+    "l": 17.9,
+    "w": 18.3,
+    "h": 30.4
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/chair#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9805,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9855
+    },
+    "keyed_pixels_dropped": 0.0277,
+    "object_bbox_xyxy": [
+     4,
+     10,
+     828,
+     1288
+    ],
+    "object_aspect_wh": 0.6448,
+    "output_object_wh": [
+     561,
+     870
+    ],
+    "output_aspect_wh": 0.6448,
+    "scale": 0.6811,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 0.9341
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/chair-4/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/vihals-chair-green-tibbleby-gray-green-90595124/",
+   "object_type": "chair",
+   "site": "ikea",
+   "name": "chair#5",
+   "standardized_dimensions": {
+    "l": 21.625,
+    "w": 19.25,
+    "h": 31.875
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/chair#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/chair#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9849
+    },
+    "keyed_pixels_dropped": 0.0262,
+    "object_bbox_xyxy": [
+     0,
+     4,
+     799,
+     1301
+    ],
+    "object_aspect_wh": 0.616,
+    "output_object_wh": [
+     536,
+     870
+    ],
+    "output_aspect_wh": 0.6161,
+    "scale": 0.6711,
+    "touches_edge": [
+     "left",
+     "right",
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0928
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0D8T1PYLD",
+   "object_type": "couch",
+   "site": "amazon",
+   "name": "couch#1",
+   "standardized_dimensions": {
+    "l": 30.0,
+    "w": 68.0,
+    "h": 35.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/couch#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9899
+    },
+    "keyed_pixels_dropped": 0.1647,
+    "object_bbox_xyxy": [
+     11,
+     13,
+     1389,
+     766
+    ],
+    "object_aspect_wh": 1.83,
+    "output_object_wh": [
+     870,
+     476
+    ],
+    "output_aspect_wh": 1.8277,
+    "scale": 0.6316,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.3735
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0F9FB8PGJ",
+   "object_type": "couch",
+   "site": "amazon",
+   "name": "couch#2",
+   "standardized_dimensions": {
+    "l": 31.0,
+    "w": 62.0,
+    "h": 33.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/couch#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9924
+    },
+    "keyed_pixels_dropped": 0.013,
+    "object_bbox_xyxy": [
+     10,
+     14,
+     1319,
+     791
+    ],
+    "object_aspect_wh": 1.6847,
+    "output_object_wh": [
+     870,
+     517
+    ],
+    "output_aspect_wh": 1.6828,
+    "scale": 0.6649,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0286
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GK1KQ5TJ",
+   "object_type": "couch",
+   "site": "amazon",
+   "name": "couch#3",
+   "standardized_dimensions": {
+    "l": 32.3,
+    "w": 66.1,
+    "h": 30.7
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/couch#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9905
+    },
+    "keyed_pixels_dropped": 0.0148,
+    "object_bbox_xyxy": [
+     10,
+     9,
+     1397,
+     749
+    ],
+    "object_aspect_wh": 1.8743,
+    "output_object_wh": [
+     870,
+     464
+    ],
+    "output_aspect_wh": 1.875,
+    "scale": 0.6275,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1745
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/316843501663?_skw=couch&itmmeta=01KNB7EKRMMES72FQDMXZC96NY&hash=item49c558285f:g:RhkAAeSwiwJpzs0J&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xCyO5FmrkP2RVS91Rxq5Zsr0wIjLBwz0RZQlj7Ri7kgOOdYh5jaw2mwKyzD%2FcxB1H2iBBRM6lQtnFQiOHVbS%2FHeghS89Rb146lKOM4iGQJpmC%2FepDPHUtpDbjnyxozU9AlvTmAi5wPpcgzvQvpWKxURqsGccaVfSKHJBdwXHlOIsw4M5B7kWPmhoBvLIB1vUFsiyZ8gz1jz9W1kVYApwY6EGiPhhscBrI4zsYphY5M4yLBV2o%2BkVozP%2BMYwwboU317y9Noq4960YTLdJ57V87mZ%7Ctkp%3ABk9SR-S8uueqZw",
+   "object_type": "couch",
+   "site": "ebay",
+   "name": "couch#4",
+   "standardized_dimensions": {
+    "l": 100.5,
+    "w": 29.5,
+    "h": 33.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/couch#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     253,
+     253,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box+points (single)",
+     "sam_score": 0.9609,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9932
+    },
+    "keyed_pixels_dropped": 0.1996,
+    "object_bbox_xyxy": [
+     4,
+     9,
+     1426,
+     730
+    ],
+    "object_aspect_wh": 1.9723,
+    "output_object_wh": [
+     870,
+     441
+    ],
+    "output_aspect_wh": 1.9728,
+    "scale": 0.6121,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.3504
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/saltmyran-loveseat-oereryd-gray-beige-80618531/",
+   "object_type": "couch",
+   "site": "ikea",
+   "name": "couch#5",
+   "standardized_dimensions": {
+    "l": 31.125,
+    "w": 57.875,
+    "h": 30.375
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/couch#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/couch#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     243,
+     244,
+     243
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9909
+    },
+    "keyed_pixels_dropped": 0.2061,
+    "object_bbox_xyxy": [
+     7,
+     11,
+     1362,
+     763
+    ],
+    "object_aspect_wh": 1.8019,
+    "output_object_wh": [
+     870,
+     483
+    ],
+    "output_aspect_wh": 1.8012,
+    "scale": 0.6424,
+    "touches_edge": [
+     "right"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.158
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/couch-5/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GHQVF5N4",
+   "object_type": "desk",
+   "site": "amazon",
+   "name": "desk#1",
+   "standardized_dimensions": {
+    "l": 19.7,
+    "w": 39.3,
+    "h": 30.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/desk#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9841
+    },
+    "keyed_pixels_dropped": 0.0217,
+    "object_bbox_xyxy": [
+     15,
+     8,
+     1073,
+     987
+    ],
+    "object_aspect_wh": 1.0807,
+    "output_object_wh": [
+     870,
+     805
+    ],
+    "output_aspect_wh": 1.0807,
+    "scale": 0.8227,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2444
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/gp/aw/d/B07Q419RSC/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=d0e4236abc194687c132092ddaa02454&hsa_cr_id=0&qid=1775548937&sr=1-3-f02f01d6-adaf-4bef-9a7c-29308eff9043&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=qQ3l4&content-id=amzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9%3Aamzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_p=d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_r=BQ10T5SAVG024CV24ZZR&pd_rd_wg=keB9I&pd_rd_r=5c17af08-126b-43fb-828c-637c25a6ab16&th=1",
+   "object_type": "desk",
+   "site": "amazon",
+   "name": "desk#2",
+   "standardized_dimensions": {
+    "l": 24.0,
+    "w": 48.0,
+    "h": 28.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/desk#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9844,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9833
+    },
+    "keyed_pixels_dropped": 0.0248,
+    "object_bbox_xyxy": [
+     1,
+     8,
+     1171,
+     892
+    ],
+    "object_aspect_wh": 1.3235,
+    "output_object_wh": [
+     870,
+     658
+    ],
+    "output_aspect_wh": 1.3222,
+    "scale": 0.7439,
+    "touches_edge": [
+     "left",
+     "right"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0477
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B08DK1WS6S",
+   "object_type": "desk",
+   "site": "amazon",
+   "name": "desk#3",
+   "standardized_dimensions": {
+    "l": 46.0,
+    "w": 23.5,
+    "h": 29.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/desk#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     253,
+     253,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9219,
+     "far_spill": 0.0,
+     "u2net_recall": null
+    },
+    "keyed_pixels_dropped": 0.4442,
+    "object_bbox_xyxy": [
+     8,
+     8,
+     1210,
+     872
+    ],
+    "object_aspect_wh": 1.3912,
+    "output_object_wh": [
+     870,
+     626
+    ],
+    "output_aspect_wh": 1.3898,
+    "scale": 0.7241,
+    "touches_edge": [
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0455
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/198238314392?_skw=desk&itmmeta=01KNMZ2PPBKQWE6EARCVZK1WZ9&hash=item2e27ec9f98:g:IEgAAeSwXsFpyfzi&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xCQkuo4chM2ce6rHRz45pTOJyHGVIYhB8l8azIRqwLfcoW5RoeOvo0%2F99aJT2A9dbpiuj6%2F4JQnCcrpcxw8WrqWhLsxIhR3DCNoPdZOGvUCfmf4YxYAssdJmN%2B70sOG0sOLkEqgcA3UXZQpvKRJ5BDVJA0SXwyrdgKPQF2v3FN7WyGXnCLRSY3osRB2Cj0QdAsbMwJrr%2Fopz%2Fa9ulXYpgYFBM6kozc9uBY%2FAvhQvCyzAnfxKroXauI5M8aIGHxHfsVmYW%2F9RPQCXkhWO7RSfim2%7Ctkp%3ABFBM2uuKn61n",
+   "object_type": "desk",
+   "site": "ebay",
+   "name": "desk#4",
+   "standardized_dimensions": {
+    "l": 63.0,
+    "w": 31.5,
+    "h": 29.52
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/desk#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.979
+    },
+    "keyed_pixels_dropped": 0.0347,
+    "object_bbox_xyxy": [
+     9,
+     3,
+     1415,
+     735
+    ],
+    "object_aspect_wh": 1.9208,
+    "output_object_wh": [
+     870,
+     453
+    ],
+    "output_aspect_wh": 1.9205,
+    "scale": 0.6191,
+    "touches_edge": [
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1004
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/lagkapten-adils-desk-gray-wood-effect-black-s79585372/",
+   "object_type": "desk",
+   "site": "ikea",
+   "name": "desk#5",
+   "standardized_dimensions": {
+    "l": 55.125,
+    "w": 23.625,
+    "h": 28.75
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/desk#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/desk#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9805,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9916
+    },
+    "keyed_pixels_dropped": 0.036,
+    "object_bbox_xyxy": [
+     19,
+     8,
+     1280,
+     813
+    ],
+    "object_aspect_wh": 1.5665,
+    "output_object_wh": [
+     870,
+     556
+    ],
+    "output_aspect_wh": 1.5647,
+    "scale": 0.6902,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1154
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/desk-5/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0DZD1X83N",
+   "object_type": "lamp",
+   "site": "amazon",
+   "name": "lamp#1",
+   "standardized_dimensions": {
+    "l": 4.5,
+    "w": 4.5,
+    "h": 9.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/lamp#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9866
+    },
+    "keyed_pixels_dropped": 0.019,
+    "object_bbox_xyxy": [
+     6,
+     9,
+     700,
+     1491
+    ],
+    "object_aspect_wh": 0.4683,
+    "output_object_wh": [
+     408,
+     870
+    ],
+    "output_aspect_wh": 0.469,
+    "scale": 0.5873,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2519
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0BZTT3MKR",
+   "object_type": "lamp",
+   "site": "amazon",
+   "name": "lamp#2",
+   "standardized_dimensions": {
+    "l": 7.87,
+    "w": 7.87,
+    "h": 14.2
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/lamp#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9865
+    },
+    "keyed_pixels_dropped": 0.0232,
+    "object_bbox_xyxy": [
+     12,
+     11,
+     746,
+     1418
+    ],
+    "object_aspect_wh": 0.5217,
+    "output_object_wh": [
+     454,
+     870
+    ],
+    "output_aspect_wh": 0.5218,
+    "scale": 0.6186,
+    "touches_edge": [
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1411
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B09Z7YWHRY",
+   "object_type": "lamp",
+   "site": "amazon",
+   "name": "lamp#3",
+   "standardized_dimensions": {
+    "l": 5.9,
+    "w": 5.9,
+    "h": 9.6
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/lamp#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9835
+    },
+    "keyed_pixels_dropped": 0.0198,
+    "object_bbox_xyxy": [
+     7,
+     11,
+     766,
+     1369
+    ],
+    "object_aspect_wh": 0.5589,
+    "output_object_wh": [
+     486,
+     870
+    ],
+    "output_aspect_wh": 0.5586,
+    "scale": 0.6409,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1612
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/lamp-3/image_05.jpg",
+    "photo_index": 4,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/336475314873?_skw=floor+lamp&itmmeta=01KNKEX3B8377Q0JJAQ51AH001&hash=item4e577ddab9:g:R~AAAeSwykppsndo&itmprp=enc%3AAQALAAAA8GfYFPkwiKCW4ZNSs2u11xCOjr53pdeL%2BC8djJXgSWYHOGkAEzo33cf1wPFOVQYaBiDR8N1pmKNMEn7%2FNiBtxLnoJZNXMmxD7DQ0sAq2%2FUpjl1BmxbbMgznVar%2Fbc%2BaBklsprU9tjR6nlHdrGp2Q6q2hf48quwEhFPwoZPnsRecpWPnPxI1nHRuWsHqfPOmfw9BdKRbc%2BdW0C4%2B19atYU8mQJ4PonnRP68kv7fuhcsOVl3mqDAuHV7Bw6Fgj3Y97rNuyIP816lvhDwNZ8ibID50DlUkOPgASJx3GnbJlYt6mIlmEf0%2BJtYw8PcsrJkiJng%3D%3D%7Ctkp%3ABk9SR_S19O6sZw",
+   "object_type": "lamp",
+   "site": "ebay",
+   "name": "lamp#4",
+   "standardized_dimensions": {
+    "l": 13.0,
+    "w": 13.0,
+    "h": 60.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/lamp#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9805,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9855
+    },
+    "keyed_pixels_dropped": 0.0389,
+    "object_bbox_xyxy": [
+     133,
+     57,
+     491,
+     1288
+    ],
+    "object_aspect_wh": 0.2908,
+    "output_object_wh": [
+     253,
+     870
+    ],
+    "output_aspect_wh": 0.2908,
+    "scale": 0.7071,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0602
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/arstid-table-lamp-brass-white-80321380/",
+   "object_type": "lamp",
+   "site": "ikea",
+   "name": "lamp#5",
+   "standardized_dimensions": {
+    "l": 9.0,
+    "w": 9.0,
+    "h": 22.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/lamp#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/lamp#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9855
+    },
+    "keyed_pixels_dropped": 0.0187,
+    "object_bbox_xyxy": [
+     3,
+     4,
+     653,
+     1600
+    ],
+    "object_aspect_wh": 0.4073,
+    "output_object_wh": [
+     354,
+     870
+    ],
+    "output_aspect_wh": 0.4069,
+    "scale": 0.5454,
+    "touches_edge": [
+     "bottom"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1797
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/gp/aw/d/B0CGRGFR4C/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=ef7fb16861f9dbbd611ed9c848f3858b&hsa_cr_id=0&qid=1775549164&sr=1-3-f02f01d6-adaf-4bef-9a7c-29308eff9043&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=jFsU0&content-id=amzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9%3Aamzn1.sym.d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_p=d3360101-5266-4e0e-8e4a-de7eb0be6ed9&pf_rd_r=4JA7AK0781RYWFDCNH1N&pd_rd_wg=Zb46y&pd_rd_r=73b06671-57a5-4128-9abb-b5ba9136f624&th=1",
+   "object_type": "shelf",
+   "site": "amazon",
+   "name": "shelf#1",
+   "standardized_dimensions": {
+    "l": 9.3,
+    "w": 23.6,
+    "h": 70.9
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/shelf#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     255,
+     254,
+     251
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.995
+    },
+    "keyed_pixels_dropped": 0.0158,
+    "object_bbox_xyxy": [
+     5,
+     3,
+     651,
+     1617
+    ],
+    "object_aspect_wh": 0.4002,
+    "output_object_wh": [
+     348,
+     870
+    ],
+    "output_aspect_wh": 0.4,
+    "scale": 0.5393,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2053
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B09WKN7477",
+   "object_type": "shelf",
+   "site": "amazon",
+   "name": "shelf#2",
+   "standardized_dimensions": {
+    "l": 10.2,
+    "w": 23.6,
+    "h": 63.4
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/shelf#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     255,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (multi 2)",
+     "sam_score": 0.9258,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9804
+    },
+    "keyed_pixels_dropped": 0.034,
+    "object_bbox_xyxy": [
+     7,
+     8,
+     653,
+     1576
+    ],
+    "object_aspect_wh": 0.412,
+    "output_object_wh": [
+     359,
+     870
+    ],
+    "output_aspect_wh": 0.4126,
+    "scale": 0.5551,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1231
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0F213BBJY",
+   "object_type": "shelf",
+   "site": "amazon",
+   "name": "shelf#3",
+   "standardized_dimensions": {
+    "l": 6.0,
+    "w": 8.0,
+    "h": 42.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/shelf#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (multi 2)",
+     "sam_score": 0.9805,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9648
+    },
+    "keyed_pixels_dropped": 0.0388,
+    "object_bbox_xyxy": [
+     3,
+     10,
+     622,
+     1683
+    ],
+    "object_aspect_wh": 0.37,
+    "output_object_wh": [
+     322,
+     870
+    ],
+    "output_aspect_wh": 0.3701,
+    "scale": 0.5203,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1953
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/134904705154?_skw=shelf&itmmeta=01KNKG153XHA3MP1PW2T165175&hash=item1f68f27082:g:~4IAAOSwggFlsNYq&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xBkekYYL1c%2FZ4f6IFFg9i4gznPGs%2BI2WyxX1BhhbCfPeumQaYvo%2FABE5RrSPZ%2BWew0JwGXxwfVi6UTYGlBqT%2FueIon7LW%2F8KmQNVkyP4aDP1BVZux%2BCNdQubXEM2cA7XX6T6r8xQIzWzp%2FZgpz%2Bhkb4X1QRvYGtjHRcyjrXGNS%2FhqOb4qgoP%2B2%2Bb8BuJHPCuLRqhqwaLd%2FgF2vA2DQxQTsyz7EOC5R%2BcCAKt4Ogx90RQiIKLfyGEw%2Fxjp4fHcQ5Da94qVtCkC7J8TOGLbxZexp4%7Ctkp%3ABk9SR7TShPCsZw",
+   "object_type": "shelf",
+   "site": "ebay",
+   "name": "shelf#4",
+   "standardized_dimensions": {
+    "l": 35.2,
+    "w": 12.5,
+    "h": 69.9
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/shelf#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9939
+    },
+    "keyed_pixels_dropped": 0.0136,
+    "object_bbox_xyxy": [
+     6,
+     5,
+     731,
+     1428
+    ],
+    "object_aspect_wh": 0.5095,
+    "output_object_wh": [
+     443,
+     870
+    ],
+    "output_aspect_wh": 0.5092,
+    "scale": 0.6117,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.261
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/vesken-shelf-unit-white-40307866/",
+   "object_type": "shelf",
+   "site": "ikea",
+   "name": "shelf#5",
+   "standardized_dimensions": {
+    "l": 9.125,
+    "w": 14.5,
+    "h": 39.625
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/shelf#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/shelf#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9805,
+     "far_spill": 0.0,
+     "u2net_recall": null
+    },
+    "keyed_pixels_dropped": 0.0279,
+    "object_bbox_xyxy": [
+     8,
+     9,
+     649,
+     1625
+    ],
+    "object_aspect_wh": 0.3967,
+    "output_object_wh": [
+     345,
+     870
+    ],
+    "output_aspect_wh": 0.3966,
+    "scale": 0.5386,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0754
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/shelf-5/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0DHZ72KQD",
+   "object_type": "stool",
+   "site": "amazon",
+   "name": "stool#1",
+   "standardized_dimensions": {
+    "l": 9.3,
+    "w": 9.3,
+    "h": 9.3
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/stool#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.968
+    },
+    "keyed_pixels_dropped": 0.034,
+    "object_bbox_xyxy": [
+     3,
+     8,
+     1020,
+     1047
+    ],
+    "object_aspect_wh": 0.9788,
+    "output_object_wh": [
+     852,
+     870
+    ],
+    "output_aspect_wh": 0.9793,
+    "scale": 0.8377,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0721
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-1/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B06XSDF7MP",
+   "object_type": "stool",
+   "site": "amazon",
+   "name": "stool#2",
+   "standardized_dimensions": {
+    "l": 10.5,
+    "w": 13.0,
+    "h": 11.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/stool#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (multi 2)",
+     "sam_score": 0.9766,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9716
+    },
+    "keyed_pixels_dropped": 0.1342,
+    "object_bbox_xyxy": [
+     5,
+     10,
+     1076,
+     986
+    ],
+    "object_aspect_wh": 1.0973,
+    "output_object_wh": [
+     870,
+     793
+    ],
+    "output_aspect_wh": 1.0971,
+    "scale": 0.8127,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1287
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-2/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B089SM7X9Q",
+   "object_type": "stool",
+   "site": "amazon",
+   "name": "stool#3",
+   "standardized_dimensions": {
+    "l": 11.4,
+    "w": 17.7,
+    "h": 17.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/stool#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     246,
+     246,
+     246
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9766,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9641
+    },
+    "keyed_pixels_dropped": 0.4236,
+    "object_bbox_xyxy": [
+     9,
+     7,
+     988,
+     1086
+    ],
+    "object_aspect_wh": 0.9073,
+    "output_object_wh": [
+     790,
+     870
+    ],
+    "output_aspect_wh": 0.908,
+    "scale": 0.8067,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0983
+   },
+   "run5_input": {
+    "source": "listing photo",
+    "photo": "/tmp/claude-1000/-home-davin123-PreviewAR-project/ee4925eb-eca9-41ec-924b-c5df1d052fe8/scratchpad/april/stool-3/image_01.jpg",
+    "photo_index": 0,
+    "why": "the listing photo is already a clean product shot, so Gemini's redraw is skipped"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/227273894784?_skw=stool&itmmeta=01KNBKVXD87H0ZFWR3001PF2PK&hash=item34ea946b80:g:-ysAAeSwHpVpxQZ8&itmprp=enc%3AAQALAAAAwGfYFPkwiKCW4ZNSs2u11xBoOO68IyWCF0wRKbQm2o4GO9mHZiL4djKfcZM615Or7nVVv6ALbAsIA5ZREXG85IIPFv%2FIkg9zSnMvk6u3vhJxnZEbELrfONGZllwqlI0i7BritmKS5g%2Fbyc6Nh6JgNtXUDxz87v1Hl01IUKFx6sS1U8vwNagMfh7XbKAadjfEMc0EvBIb9Yh7w7bb0Cl7iHpPNkPmlUPt3F2J9oCsZwYE0nUrvyl1RhhQQh6hEGPh2A%3D%3D%7Ctkp%3ABk9SR_DW7_OqZw",
+   "object_type": "stool",
+   "site": "ebay",
+   "name": "stool#4",
+   "standardized_dimensions": {
+    "l": 11.8,
+    "w": 11.8,
+    "h": 27.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/stool#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9922,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9745
+    },
+    "keyed_pixels_dropped": 0.0425,
+    "object_bbox_xyxy": [
+     2,
+     6,
+     799,
+     1305
+    ],
+    "object_aspect_wh": 0.6135,
+    "output_object_wh": [
+     534,
+     870
+    ],
+    "output_aspect_wh": 0.6138,
+    "scale": 0.6701,
+    "touches_edge": [
+     "right"
+    ],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1502
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/grejsimojs-childrens-stool-wood-orange-60598973/",
+   "object_type": "stool",
+   "site": "ikea",
+   "name": "stool#5",
+   "standardized_dimensions": {
+    "l": 10.625,
+    "w": 10.625,
+    "h": 11.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/stool#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/stool#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9626
+    },
+    "keyed_pixels_dropped": 0.0575,
+    "object_bbox_xyxy": [
+     5,
+     5,
+     1005,
+     1068
+    ],
+    "object_aspect_wh": 0.9407,
+    "output_object_wh": [
+     819,
+     870
+    ],
+    "output_aspect_wh": 0.9414,
+    "scale": 0.8188,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1881
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0G2QJ1GMS",
+   "object_type": "table",
+   "site": "amazon",
+   "name": "table#1",
+   "standardized_dimensions": {
+    "l": 23.62,
+    "w": 39.4,
+    "h": 29.53
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/table#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     253,
+     253,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9596
+    },
+    "keyed_pixels_dropped": 0.3709,
+    "object_bbox_xyxy": [
+     123,
+     219,
+     1047,
+     804
+    ],
+    "object_aspect_wh": 1.5795,
+    "output_object_wh": [
+     870,
+     551
+    ],
+    "output_aspect_wh": 1.5789,
+    "scale": 0.942,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0271
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0FYF9ZRY6",
+   "object_type": "table",
+   "site": "amazon",
+   "name": "table#2",
+   "standardized_dimensions": {
+    "l": 23.6,
+    "w": 63.0,
+    "h": 30.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/table#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9863
+    },
+    "keyed_pixels_dropped": 0.0369,
+    "object_bbox_xyxy": [
+     12,
+     4,
+     1227,
+     845
+    ],
+    "object_aspect_wh": 1.4447,
+    "output_object_wh": [
+     870,
+     602
+    ],
+    "output_aspect_wh": 1.4452,
+    "scale": 0.7164,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0148
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B085PVV9RH",
+   "object_type": "table",
+   "site": "amazon",
+   "name": "table#3",
+   "standardized_dimensions": {
+    "l": 63.0,
+    "w": 23.6,
+    "h": 29.5
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/table#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9923
+    },
+    "keyed_pixels_dropped": 0.0238,
+    "object_bbox_xyxy": [
+     15,
+     16,
+     1203,
+     868
+    ],
+    "object_aspect_wh": 1.3944,
+    "output_object_wh": [
+     870,
+     624
+    ],
+    "output_aspect_wh": 1.3942,
+    "scale": 0.7327,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1621
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/406839227908?_skw=table&itmmeta=01KNP9T5N2YMHZWVSY23NE4ZY9&hash=item5eb981f604:g:kbEAAeSwv5dp1iO9&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xDhwaGgDRXow6billr9QpDLw2fjKW3zbjFCaZbANJ4TW8AwGjScjwSjNbVlNfuVrYLFqDHeYHzLTFjbqNVVX%2FY3pP6hqWp9KesBk1jU%2FY8frO9PInJ2UST9jsGUMF4reoCoE%2BkdUtdmNHTfWzT8tD2CLRAvgJG2ejI0ZcgdtyXOLWlIa8YTa%2FrQTb0%2BKdhtaFwDaGSqINub009o1DGWFDJz%2B16hVNBD18qCSFKUmbDfU%2BaFQsKrmUthFCt1iIB4SIg0mZC5%2FGqBi81UjRTJMdhl%7Ctkp%3ABk9SR_za6MmtZw",
+   "object_type": "table",
+   "site": "ebay",
+   "name": "table#4",
+   "standardized_dimensions": {
+    "l": 19.0,
+    "w": 15.0,
+    "h": 19.25
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/table#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9883,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9868
+    },
+    "keyed_pixels_dropped": 0.1713,
+    "object_bbox_xyxy": [
+     4,
+     7,
+     989,
+     1081
+    ],
+    "object_aspect_wh": 0.9171,
+    "output_object_wh": [
+     798,
+     870
+    ],
+    "output_aspect_wh": 0.9172,
+    "scale": 0.8104,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1862
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/316843552370?_skw=dinning+table&epid=18061978894&itmmeta=01KNKFB3AEZV0RRZAHHQM1YD6D&hash=item49c558ee72:g:52kAAeSwT7ppgtgs&itmprp=enc%3AAQALAAAA0GfYFPkwiKCW4ZNSs2u11xCy3QfI9DgBojQKqqOjHOOrjt48N5YmaQgLf3TDcmdXfv2HDW5LJLNDHkkzcdHkr01Y1gCK%2BDHJ0oterPvby2HEOvITFS2s%2BH85LX4y2yuC0GuhHJXgygT1G106jDLLF5DeStL7ILW8HXjfQMj%2B%2BT3PM8CPR8rQ1zbiPxpkm9bJ4BB3oZcvF7tauTpNGFx1MEmdIpQru%2Fdrn%2F8wymH5s6wQ0ZUhWG4vNuCG3kCbxygIEuy7Ei9LP%2FGqKLJpNfM5568%3D%7Ctkp%3ABk9SR_y2rO-sZw",
+   "object_type": "table",
+   "site": "ebay",
+   "name": "table#5",
+   "standardized_dimensions": {
+    "l": 39.0,
+    "w": 39.0,
+    "h": 29.0
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/table#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/table#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9818
+    },
+    "keyed_pixels_dropped": 0.0241,
+    "object_bbox_xyxy": [
+     4,
+     5,
+     1128,
+     937
+    ],
+    "object_aspect_wh": 1.206,
+    "output_object_wh": [
+     870,
+     722
+    ],
+    "output_aspect_wh": 1.205,
+    "scale": 0.7744,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1446
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0GJZJJG2P",
+   "object_type": "wardrobe",
+   "site": "amazon",
+   "name": "wardrobe#1",
+   "standardized_dimensions": {
+    "l": 20.0,
+    "w": 38.0,
+    "h": 70.3
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/wardrobe#1.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#1.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9908
+    },
+    "keyed_pixels_dropped": 0.0132,
+    "object_bbox_xyxy": [
+     16,
+     10,
+     798,
+     1323
+    ],
+    "object_aspect_wh": 0.5956,
+    "output_object_wh": [
+     518,
+     870
+    ],
+    "output_aspect_wh": 0.5954,
+    "scale": 0.6629,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2294
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B0DWXBL7FC",
+   "object_type": "wardrobe",
+   "site": "amazon",
+   "name": "wardrobe#2",
+   "standardized_dimensions": {
+    "l": 20.98,
+    "w": 40.0,
+    "h": 70.86
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/wardrobe#2.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#2.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9925
+    },
+    "keyed_pixels_dropped": 0.0135,
+    "object_bbox_xyxy": [
+     8,
+     10,
+     791,
+     1331
+    ],
+    "object_aspect_wh": 0.5927,
+    "output_object_wh": [
+     516,
+     870
+    ],
+    "output_aspect_wh": 0.5931,
+    "scale": 0.6589,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.1991
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.amazon.com/dp/B098KC4QWF",
+   "object_type": "wardrobe",
+   "site": "amazon",
+   "name": "wardrobe#3",
+   "standardized_dimensions": {
+    "l": 15.79,
+    "w": 31.69,
+    "h": 65.98
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/wardrobe#3.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#3.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9937
+    },
+    "keyed_pixels_dropped": 0.0116,
+    "object_bbox_xyxy": [
+     12,
+     7,
+     712,
+     1452
+    ],
+    "object_aspect_wh": 0.4844,
+    "output_object_wh": [
+     422,
+     870
+    ],
+    "output_aspect_wh": 0.4851,
+    "scale": 0.6024,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.2274
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ikea.com/us/en/p/sundvik-wardrobe-white-90576700/",
+   "object_type": "wardrobe",
+   "site": "ikea",
+   "name": "wardrobe#4",
+   "standardized_dimensions": {
+    "l": 19.625,
+    "w": 31.5,
+    "h": 67.375
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/wardrobe#4.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#4.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     254
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.996
+    },
+    "keyed_pixels_dropped": 0.0087,
+    "object_bbox_xyxy": [
+     8,
+     4,
+     727,
+     1453
+    ],
+    "object_aspect_wh": 0.4962,
+    "output_object_wh": [
+     432,
+     870
+    ],
+    "output_aspect_wh": 0.4966,
+    "scale": 0.6007,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0829
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  },
+  {
+   "url": "https://www.ebay.com/itm/397422421987?_skw=wardrobe&itmmeta=01KNN04PX1V3X5HTTENH48J6DT&hash=item5c8838e7e3:g:qZsAAeSw6z9pSohj&itmprp=enc%3AAQALAAAA4GfYFPkwiKCW4ZNSs2u11xAYLM83BFQkPefQDOkaAkMZ574uLzgUZ7TQ2eGkvkl6q3hNWdtGwUZsHVKWNKjVQ%2FSiKjqrEOXkAc8GJKeKxssMnvjJJqYSvTrjccg6SZVVUBB%2FxscfS0U6%2BIhq9eeZTmr4L7SXmQXSkN69U12W5OBQkOEIhHy%2FgdyaDvuLG3H4ssRE9ybXRM26BuHnqNrNHqCtDRca4aDZ931Xhe6NXBZqyrzmu1oz4xbN8kKI%2FWO5KOL7T6aNwsJ7EMI%2F3VyhtnIbsGByTO%2FGVljweX52L8qD%7Ctkp%3ABFBMgO-SoK1n",
+   "object_type": "wardrobe",
+   "site": "ebay",
+   "name": "wardrobe#5",
+   "standardized_dimensions": {
+    "l": 30.71,
+    "w": 19.7,
+    "h": 70.87
+   },
+   "impainted_image_path": "/home/davin123/PreviewAR_project/cache/outputs_preprocessing/impainted_images/wardrobe#5.png",
+   "status": "ok",
+   "hunyuan_ready_image_path": "/home/davin123/PreviewAR_project/rrmse_study/run5/hunyuan_ready/wardrobe#5.png",
+   "hunyuan_prep": {
+    "status": "ok",
+    "background_rgb": [
+     254,
+     254,
+     253
+    ],
+    "mask_source": "sam",
+    "sam": {
+     "prompt": "box (single)",
+     "sam_score": 0.9961,
+     "far_spill": 0.0,
+     "u2net_recall": 0.9902
+    },
+    "keyed_pixels_dropped": 0.0143,
+    "object_bbox_xyxy": [
+     8,
+     6,
+     696,
+     1490
+    ],
+    "object_aspect_wh": 0.4636,
+    "output_object_wh": [
+     404,
+     870
+    ],
+    "output_aspect_wh": 0.4644,
+    "scale": 0.5865,
+    "touches_edge": [],
+    "output_size": 1024,
+    "border_ratio": 0.15,
+    "runtime_sec": 1.0334
+   },
+   "run5_input": {
+    "source": "run 3 Gemini image (as run 4)"
+   }
+  }
+ ]
+}

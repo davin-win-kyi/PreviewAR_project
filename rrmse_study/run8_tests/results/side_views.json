@@ -1,0 +1,202 @@
+{
+ "bed#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "bed#2": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "bed#3": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "bed#4": {
+  "side_slot": "right",
+  "side_three_quarter": false
+ },
+ "bed#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "cabinet#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "cabinet#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "cabinet#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "cabinet#4": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "cabinet#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "chair#1": {
+  "side_slot": "right",
+  "side_three_quarter": false
+ },
+ "chair#2": {
+  "side_slot": "right",
+  "side_three_quarter": false
+ },
+ "chair#3": {
+  "side_slot": "right",
+  "side_three_quarter": false
+ },
+ "chair#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "chair#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "couch#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "couch#2": {
+  "side_slot": "right",
+  "side_three_quarter": true
+ },
+ "couch#3": {
+  "side_slot": "right",
+  "side_three_quarter": true
+ },
+ "couch#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "couch#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "desk#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "desk#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "desk#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "desk#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "desk#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "lamp#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "lamp#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "lamp#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "lamp#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "lamp#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "shelf#1": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "shelf#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "shelf#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "shelf#4": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "shelf#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "stool#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "stool#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "stool#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "stool#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "stool#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "table#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "table#2": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "table#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "table#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "table#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "wardrobe#1": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "wardrobe#2": {
+  "side_slot": "left",
+  "side_three_quarter": true
+ },
+ "wardrobe#3": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "wardrobe#4": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ },
+ "wardrobe#5": {
+  "side_slot": "left",
+  "side_three_quarter": false
+ }
+}

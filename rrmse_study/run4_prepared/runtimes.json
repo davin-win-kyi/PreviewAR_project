@@ -1,0 +1,254 @@
+{
+  "runtimes": [
+    {
+      "description": "bed",
+      "runtime_sec": 62.39511013031006,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 152.84800124168396,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 141.4335720539093,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 90.88342833518982,
+      "status": "ok"
+    },
+    {
+      "description": "bed",
+      "runtime_sec": 158.64617896080017,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 77.26002287864685,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 83.39913439750671,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 78.87634038925171,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 77.64144015312195,
+      "status": "ok"
+    },
+    {
+      "description": "cabinet",
+      "runtime_sec": 96.80322360992432,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 94.03733897209167,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 107.51229238510132,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 119.92322850227356,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 111.42553877830505,
+      "status": "ok"
+    },
+    {
+      "description": "chair",
+      "runtime_sec": 79.65874338150024,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 73.93128871917725,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 80.8111526966095,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 73.8132700920105,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 80.96572804450989,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 77.19805335998535,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 102.97712707519531,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 69.43225407600403,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 133.97239589691162,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 107.11616802215576,
+      "status": "ok"
+    },
+    {
+      "description": "desk",
+      "runtime_sec": 73.96262311935425,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 126.15462899208069,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 89.25029492378235,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 125.84038257598877,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 106.41094064712524,
+      "status": "ok"
+    },
+    {
+      "description": "lamp",
+      "runtime_sec": 117.1778519153595,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 68.12794828414917,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 103.31152534484863,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 67.91745638847351,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 86.58430552482605,
+      "status": "ok"
+    },
+    {
+      "description": "shelf",
+      "runtime_sec": 99.29300808906555,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 89.81176137924194,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 150.87886333465576,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 126.16181826591492,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 101.97088718414307,
+      "status": "ok"
+    },
+    {
+      "description": "stool",
+      "runtime_sec": 102.24042391777039,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 121.69842171669006,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 171.02656960487366,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 87.03911018371582,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 138.71041893959045,
+      "status": "ok"
+    },
+    {
+      "description": "table",
+      "runtime_sec": 111.25477600097656,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 115.24174809455872,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 97.04589319229126,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 89.6470079421997,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 70.6490695476532,
+      "status": "ok"
+    },
+    {
+      "description": "wardrobe",
+      "runtime_sec": 83.8417592048645,
+      "status": "ok"
+    }
+  ]
+}

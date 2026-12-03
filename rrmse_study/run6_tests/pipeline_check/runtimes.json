@@ -1,0 +1,18 @@
+{
+  "runtimes": [
+    {
+      "description": "bed",
+      "runtime_sec": 255.74558210372925,
+      "shape_sec": 55.53,
+      "texture_sec": 197.79,
+      "status": "ok"
+    },
+    {
+      "description": "couch",
+      "runtime_sec": 118.51132321357727,
+      "shape_sec": 66.34,
+      "texture_sec": 48.38,
+      "status": "ok"
+    }
+  ]
+}
