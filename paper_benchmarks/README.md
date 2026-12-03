@@ -13,6 +13,8 @@ Results from three complete runs of the pipeline on the same 50 products: five e
 
 The GLBs from these runs are in [backblaze_glbs/](../backblaze_glbs/), and run 3's complete outputs are in [cache/](../cache/).
 
+These runs predate stage 1's preparation step ([Hunyuan_Prep/](../Hunyuan_Prep/)): stage 2 uploaded Gemini's inpainted images, and Hunyuan3D-2 removed their backgrounds itself. The main README's [Running](../README.md#running) section explains how to reproduce that.
+
 ## Results
 
 From `benchmark_summary.json`:
