@@ -208,6 +208,9 @@ __marimo__/
 
 
 
-# enviornment file:
-.envoutputs/test_scene/*.blend1
+# Environment files hold the API keys; keep every one of them out of git.
+.env
+.env.*
+!.env.example
+outputs/test_scene/*.blend1
 outputs/
